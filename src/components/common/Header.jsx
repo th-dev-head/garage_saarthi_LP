@@ -147,6 +147,7 @@ const Header = () => {
     { name: "Australia", href: "/locations/australia/", code: "au", currency: "AUD", tax: "10% GST" },
     { name: "Canada", href: "/locations/canada/", code: "ca", currency: "CAD", tax: "GST / HST" },
     { name: "New Zealand", href: "/locations/new-zealand/", code: "nz", currency: "NZD", tax: "15% GST" },
+    { name: "Japan", href: "/locations/japan/", code: "jp", currency: "JPY", tax: "10% JCT" },
   ];
 
   const resourcesMenu = [
@@ -293,7 +294,7 @@ const Header = () => {
             </div>
 
             {/* Nav Links */}
-            <ul className="flex items-center gap-2 xl:gap-5 2xl:gap-8">
+            <ul className="flex items-center gap-5 xl:gap-7 2xl:gap-9">
               {navLinks.map((link) => {
                 const isActive = active === link.name;
                 if (link.isDropdown) {
@@ -375,6 +376,7 @@ const Header = () => {
                                       <Link
                                         key={res.name}
                                         href={res.href}
+                                        prefetch={false}
                                         onClick={() => handleDropdownItemClick(res.href)}
                                         className={`w-full text-left px-2.5 py-1.5 text-xs font-semibold rounded-xl transition-colors cursor-pointer flex items-start gap-2 ${
                                           isCurrent
@@ -406,6 +408,7 @@ const Header = () => {
                                       <Link
                                         key={ind.name}
                                         href={ind.href}
+                                        prefetch={false}
                                         onClick={() => handleDropdownItemClick(ind.href)}
                                         className={`w-full text-left px-2 py-1.5 h-8 text-[11.5px] font-semibold rounded-xl transition-colors cursor-pointer flex items-center gap-1.5 ${
                                           isCurrent
@@ -437,6 +440,7 @@ const Header = () => {
                                       <Link
                                         key={loc.name}
                                         href={loc.href}
+                                        prefetch={false}
                                         onClick={() => handleDropdownItemClick(loc.href)}
                                         className={`w-full text-left px-2.5 py-1.5 h-8 text-xs font-semibold rounded-xl transition-colors cursor-pointer flex items-center justify-between gap-1.5 ${
                                           isCurrent
@@ -484,6 +488,7 @@ const Header = () => {
                                       <Link
                                         key={item.name}
                                         href={item.href}
+                                        prefetch={false}
                                         onClick={() => handleDropdownItemClick(item.href)}
                                         className={`w-full text-left px-2.5 py-1.5 text-xs font-semibold rounded-xl transition-colors cursor-pointer flex items-start gap-2 ${isCurrent
                                           ? "bg-slate-50 text-primary"
@@ -624,6 +629,7 @@ const Header = () => {
                                     <Link
                                       key={res.name}
                                       href={res.href}
+                                      prefetch={false}
                                       onClick={() => handleDropdownItemClick(res.href)}
                                       className={`text-left px-3 py-1.5 rounded-xl text-xs font-semibold active:scale-[0.98] ${
                                         isCurrent ? "bg-slate-50 text-primary" : "text-gray-600 hover:bg-gray-50"
@@ -648,6 +654,7 @@ const Header = () => {
                                     <Link
                                       key={ind.name}
                                       href={ind.href}
+                                      prefetch={false}
                                       onClick={() => handleDropdownItemClick(ind.href)}
                                       className={`text-left px-3 py-1.5 rounded-xl text-xs font-semibold active:scale-[0.98] ${
                                         isCurrent ? "bg-slate-50 text-primary" : "text-gray-600 hover:bg-gray-50"
@@ -672,6 +679,7 @@ const Header = () => {
                                     <Link
                                       key={loc.name}
                                       href={loc.href}
+                                      prefetch={false}
                                       onClick={() => handleDropdownItemClick(loc.href)}
                                       className={`text-left px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center justify-between active:scale-[0.98] ${
                                         isCurrent ? "bg-slate-50 text-primary" : "text-gray-600 hover:bg-gray-50"
@@ -703,6 +711,7 @@ const Header = () => {
                                     <Link
                                       key={item.name}
                                       href={item.href}
+                                      prefetch={false}
                                       onClick={() => handleDropdownItemClick(item.href)}
                                       className={`text-left px-4 py-2 rounded-xl text-xs font-semibold active:scale-[0.98] ${isCurrent
                                         ? "bg-slate-50 text-primary"
