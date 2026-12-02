@@ -547,6 +547,12 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.85,
     },
+    {
+      url: `${baseUrl}/locations/japan/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
 
     // Resources, Blogs & Tools (Phase 1)
     {

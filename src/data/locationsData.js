@@ -728,6 +728,96 @@ export const LOCATIONS_DATA = {
         answer: "Yes, GarageSaarthi is fully cloud-based and optimized for tablets, allowing mechanics to inspect vehicles and tick off checklists directly in the bay."
       }
     ]
+  },
+  "japan": {
+    slug: "japan",
+    aliasSlugs: ["jp"],
+    countryName: "Japan",
+    shortName: "Japan",
+    flag: "🇯🇵",
+    code: "JP",
+    currency: "JPY",
+    currencySymbol: "¥",
+    taxType: "10% JCT",
+    taxAuthority: "National Tax Agency (NTA)",
+    locale: "en_JP",
+    seo: {
+      title: "Garage Management Software Japan | Tokyo & Osaka Auto Workshop App",
+      description: "Cloud-based auto workshop & garage management software in Japan. 10% Consumption Tax (JCT) invoicing in JPY, Shaken inspection reminders, digital job cards & spare parts tracking.",
+      keywords: "garage management software Japan, auto repair shop software Tokyo, car workshop software Osaka, Shaken inspection reminder app, JPY garage billing software, consumption tax invoice auto repair Japan"
+    },
+    hero: {
+      badge: "Auto Workshop Management Software in Japan",
+      titlePrefix: "Precision Cloud Platform for",
+      highlightText: "Auto Workshops & Garages in Japan",
+      description: "Streamline your auto repair shop, Shaken inspection center, or detailing studio across Tokyo, Osaka, Yokohama, and Nagoya. Generate 10% Consumption Tax (JCT) invoices in JPY, manage parts inventory, and automate periodic vehicle inspection alerts."
+    },
+    taxCompliance: {
+      headline: "10% JCT Compliant Invoicing in JPY",
+      description: "Generate accurate Japanese Yen (¥ / JPY) tax invoices supporting Japan's Qualified Invoice System (Invoice Seido) with 10% Consumption Tax breakdowns and registration numbers.",
+      features: [
+        "10% Consumption Tax (JCT) breakdown & Qualified Invoice support",
+        "Zero-decimal Japanese Yen (¥ / JPY) precision",
+        "Clean digital PDF estimates & receipts for customers",
+        "Exportable tax summaries for Japanese accounting workflows"
+      ]
+    },
+    capabilities: [
+      {
+        badge: "JCT Billing",
+        title: "10% Consumption Tax Invoicing in JPY",
+        desc: "Calculate 10% JCT automatically across labor and OEM/aftermarket parts with clean, audit-ready JPY receipts."
+      },
+      {
+        badge: "Shaken & Inspections",
+        title: "Shaken & Periodic Maintenance Alerts",
+        desc: "Automate 2-year Shaken inspection, 12-month legal checkup, and routine oil-change reminders so customers return on schedule."
+      },
+      {
+        badge: "Digital Job Cards",
+        title: "Multi-Point Inspection & Photo Proofs",
+        desc: "Document undercarriage, brake, hybrid battery, and body condition with high-resolution photos before starting repairs."
+      },
+      {
+        badge: "Parts Control",
+        title: "OEM & Aftermarket Parts Inventory",
+        desc: "Track genuine Toyota, Honda, Nissan, Kei-car, and imported vehicle parts in real time with low-stock alerts."
+      },
+      {
+        badge: "Bay & Staff",
+        title: "Technician Clocking & Bay Scheduling",
+        desc: "Assign bays and mechanics, monitor repair progress live, and track technician productivity across branches."
+      },
+      {
+        badge: "Cloud Access",
+        title: "Multi-Branch & Tablet Ready",
+        desc: "Run workshops across Tokyo, Osaka, Nagoya, or Sapporo from one cloud dashboard on desktop or shop-floor tablets."
+      }
+    ],
+    workshopTypes: [
+      { title: "Shaken Inspection & Maintenance Centers", desc: "Structured 2-year Shaken checklists, defect photo logs, and automated renewal reminders." },
+      { title: "Domestic & Kei-Car Repair Garages", desc: "Fast job card turnaround, parts billing in JPY, and complete vehicle service history." },
+      { title: "Hybrid & EV Specialist Workshops", desc: "Track high-voltage battery checks, inverter diagnostics, and specialized EV service records." },
+      { title: "Car Detailing & Body Coating Studios", desc: "Manage ceramic coating packages, before-after galleries, and scheduled maintenance follow-ups." }
+    ],
+    faqs: [
+      {
+        question: "Does GarageSaarthi support Japanese Yen (JPY) and 10% Consumption Tax?",
+        answer: "Yes, GarageSaarthi supports JPY (¥) pricing without decimals and calculates 10% Japanese Consumption Tax (JCT) across parts and labor on customer invoices."
+      },
+      {
+        question: "Can we automate Shaken (vehicle inspection) reminders for customers?",
+        answer: "Yes, you can record Shaken and 12-month inspection due dates per vehicle and send automated reminders ahead of expiry."
+      },
+      {
+        question: "Can mechanics use tablets directly in the service bay?",
+        answer: "Yes, GarageSaarthi is cloud-based and works smoothly on shop-floor tablets and phones for digital inspections, photo uploads, and job card updates."
+      },
+      {
+        question: "Does it support multi-branch workshops in Japan?",
+        answer: "Yes, owners operating multiple garages across cities like Tokyo, Yokohama, and Osaka can track revenue, inventory, and staff from a single dashboard."
+      }
+    ]
   }
 };
 
