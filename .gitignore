@@ -22,7 +22,7 @@ dist-ssr
 *.sln
 *.sw?
 config.bat
-init
+initOverlapping issue in LP attached ss - UAE ma.
 *.orc
 .next/
 out/
