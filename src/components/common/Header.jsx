@@ -359,10 +359,10 @@ const Header = () => {
                       {isDiscover ? (
                         <div
                           className={`absolute top-full left-1/2 -translate-x-1/2 transition-all duration-200 z-50 ${isOpenDesktop ? "opacity-100 visible" : "opacity-0 invisible group-hover:opacity-100 group-hover:visible"}`}
-                          style={{ width: "960px", maxWidth: "calc(100vw - 32px)" }}
+                          style={{ width: "1040px", maxWidth: "calc(100vw - 32px)" }}
                         >
                           <div className="bg-white border border-gray-100 rounded-xl shadow-2xl p-5">
-                            <div className="grid grid-cols-[200px_1fr_1fr] gap-6 items-start">
+                            <div className="grid grid-cols-[180px_1fr_1.35fr] gap-5 items-start">
                               {/* 1. Workshop Resources Column */}
                               <div className="space-y-2.5">
                                 <span className="text-[11.5px] font-bold text-primary bg-[#EFE9E7] px-3 py-1 rounded-full tracking-wider inline-block">
@@ -444,9 +444,9 @@ const Header = () => {
                                             : "text-slate-700 hover:bg-slate-50 hover:text-primary"
                                         }`}
                                       >
-                                        <div className="flex items-center gap-2 min-w-0">
+                                        <div className="flex items-center gap-2 min-w-0 flex-1">
                                           <CountryFlag code={loc.code} name={loc.name} className="w-4 h-2.5 rounded-[2px] shrink-0" />
-                                          <span className="whitespace-nowrap text-[11.5px]">{loc.name}</span>
+                                          <span className="truncate text-[11.5px]">{loc.name}</span>
                                         </div>
                                         <span className={`text-[10px] font-mono shrink-0 pl-1 ${isCurrent ? "text-primary/70 font-bold" : "text-slate-400"}`}>
                                           {loc.currency}
