@@ -119,7 +119,9 @@ export default function RootLayout({ children }) {
                     "https://www.instagram.com/garagesaarthi/",
                     "https://www.facebook.com/people/GarageSaarthi/61586923957162/",
                     "https://www.youtube.com/@GarageSaarthi",
-                    "https://www.linkedin.com/company/garagesaarthi"
+                    "https://www.linkedin.com/company/garagesaarthi",
+                    "https://help.garagesaarthi.com/",
+                    "https://platform.garagesaarthi.com/"
                   ]
                 },
                 {
