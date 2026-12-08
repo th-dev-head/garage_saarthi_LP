@@ -155,6 +155,9 @@ const Header = () => {
     { name: "Blogs & Articles", href: "/resources/blogs/" },
     { name: "Free Calculators", href: "/resources/tools/" },
     { name: "Templates & Downloads", href: "/resources/templates/" },
+    { name: "Help & Documentation", href: "https://help.garagesaarthi.com/", external: true },
+    { name: "Product Updates", href: "https://help.garagesaarthi.com/updates", external: true },
+    { name: "About Us", href: "https://help.garagesaarthi.com/about", external: true },
   ];
 
   const industriesMenu = [
@@ -377,7 +380,9 @@ const Header = () => {
                                         key={res.name}
                                         href={res.href}
                                         prefetch={false}
-                                        onClick={() => handleDropdownItemClick(res.href)}
+                                        target={res.external ? "_blank" : undefined}
+                                        rel={res.external ? "noopener noreferrer" : undefined}
+                                        onClick={() => !res.external && handleDropdownItemClick(res.href)}
                                         className={`w-full text-left px-2.5 py-1.5 text-xs font-semibold rounded-xl transition-colors cursor-pointer flex items-start gap-2 ${
                                           isCurrent
                                             ? "bg-slate-50 text-primary"

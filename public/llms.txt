@@ -33,6 +33,9 @@ GarageSaarthi is an all-in-one garage management software platform built for aut
 - [Pricing](https://www.garagesaarthi.com/pricing)
 - [Download App](https://www.garagesaarthi.com/download-app)
 - [Contact](https://www.garagesaarthi.com/contact)
+- [Help Center & Documentation](https://help.garagesaarthi.com/)
+- [Product Updates & Changelog](https://help.garagesaarthi.com/updates)
+- [About GarageSaarthi](https://help.garagesaarthi.com/about)
 
 ## About
 

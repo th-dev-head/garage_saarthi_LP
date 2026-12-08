@@ -144,9 +144,18 @@ const Footer = () => {
                 { label: "Features", link: "/feature/" },
                 { label: "Pricing", link: "/pricing/" },
                 { label: "Book Demo", link: "/contact/" },
+                { label: "Help & Documentation", link: "https://help.garagesaarthi.com/", external: true },
+                { label: "Product Updates", link: "https://help.garagesaarthi.com/updates", external: true },
+                { label: "About Us", link: "https://help.garagesaarthi.com/about", external: true },
               ].map((item) => (
                 <li key={item.label}>
-                  <Link href={item.link} scroll={item.link === "/pricing/" || item.link === "/features/"} className="text-sm text-slate-600 hover:text-[#B02E0C] transition-colors font-medium cursor-pointer">
+                  <Link
+                    href={item.link}
+                    target={item.external ? "_blank" : undefined}
+                    rel={item.external ? "noopener noreferrer" : undefined}
+                    scroll={item.link === "/pricing/" || item.link === "/features/"}
+                    className="text-sm text-slate-600 hover:text-[#B02E0C] transition-colors font-medium cursor-pointer"
+                  >
                     {item.label}
                   </Link>
                 </li>
