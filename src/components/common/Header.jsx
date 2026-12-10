@@ -122,6 +122,7 @@ const Header = () => {
       { name: "Loan Management", href: "/features/loans/" },
       { name: "Reports & Analytics", href: "/features/reports/" },
       { name: "CA Access", href: "/features/ca-access/" },
+      { name: "Audit Logs", href: "/features/audit-logs/" },
     ],
     "Team Management": [
       { name: "Mechanic Clocking", href: "/features/mechanic-clocking/" },

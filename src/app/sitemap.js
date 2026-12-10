@@ -435,6 +435,12 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${baseUrl}/features/audit-logs/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
 
     // Team & Branch Management Features
     {
