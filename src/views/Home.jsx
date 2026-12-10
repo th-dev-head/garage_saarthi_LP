@@ -3,6 +3,7 @@ import React from 'react';
 import Hero from '../components/Hero';
 import ProductDefinition from '../components/ProductDefinition';
 import DashboardFeatures from '../components/DashboardFeatures';
+import DemoVideoSection from '../components/DemoVideoSection';
 import IndustrialBenefits from "../components/IndustrialBenefits";
 import DigitalOperations from "../components/DigitalOperations";
 import SmartDashboard from "../components/SmartDashboard";
@@ -23,6 +24,7 @@ const Home = () => {
     <PageLayout className="bg-white">
       <Hero />
       <DashboardFeatures />
+      <DemoVideoSection />
       <IndustrialBenefits />
       <DigitalOperations />
       <SmartDashboard />
