@@ -58,7 +58,7 @@ const Hero = () => {
           </h1>
 
           <p className="text-white/80 text-base md:text-lg max-w-3xl mx-auto mb-10">
-            All-in-one garage management platform to simplify digital job cards, billing, counter sales, inventory, CRM, staff, and service alerts.
+            All-in-one garage management platform for modern workshops to simplify digital job cards, billing, counter sales, inventory, CRM, staff, and service alerts.
           </p>
 
           <div className="flex flex-col min-[430px]:flex-row justify-center gap-4 w-fit mx-auto">
