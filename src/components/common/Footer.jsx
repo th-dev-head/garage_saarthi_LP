@@ -79,14 +79,14 @@ const Footer = () => {
       {/* Bottom Left Shadow Vector */}
       <img
         src={BgVector1}
-        alt=""
+        alt="GarageSaarthi decorative background left"
         className="pointer-events-none select-none absolute -bottom-20 -left-20 w-[700px] max-w-none opacity-80 z-0"
       />
 
       {/* Bottom Right Shadow Vector */}
       <img
         src={BgVector2}
-        alt=""
+        alt="GarageSaarthi decorative background right"
         className="pointer-events-none select-none absolute -bottom-20 -right-20 w-[700px] max-w-none opacity-80 z-0"
       />
 
