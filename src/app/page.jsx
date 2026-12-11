@@ -10,6 +10,7 @@ export const metadata = {
     canonical: "https://www.garagesaarthi.com/",
   },
   openGraph: {
+    type: "website",
     title: "GarageSaarthi - Garage Management Software for Modern Workshops",
     description:
       "Manage your garage from one powerful platform. Handle job cards, inventory, customers, billing, staff, finances and service alerts with GarageSaarthi.",

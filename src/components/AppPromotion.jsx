@@ -34,7 +34,7 @@ const AppPromotion = () => {
             <img 
               src={AppHand} 
               alt="GarageSaarthi garage management software on web and mobile" 
-              className="w-full h-full object-contain lg:-mb-20"
+              className="w-full h-auto object-contain lg:-mb-20"
               loading="lazy"
               width={800}
               height={600}
