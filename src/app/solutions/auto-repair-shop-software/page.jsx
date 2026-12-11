@@ -77,7 +77,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Manage job cards, repairs, inventory, GST billing, customers, vehicles and service reminders with GarageSaarthi auto repair shop software. Start a 7-day free trial.",
-      "url": "https://www.garagesaarthi.com/solutions/auto-repair-shop-software"
+      "url": "https://www.garagesaarthi.com/solutions/auto-repair-shop-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

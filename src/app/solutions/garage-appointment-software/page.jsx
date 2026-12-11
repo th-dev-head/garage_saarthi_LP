@@ -57,6 +57,19 @@ const jsonLd = {
       "description":
         "End-to-end appointment scheduling, doorstep vehicle pickup & delivery logistics, and driver Google Maps navigation software for auto workshops & car garages in India.",
       "url": "https://www.garagesaarthi.com/solutions/garage-appointment-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

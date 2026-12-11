@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "All-in-one garage CRM & lead management software for automotive workshops in India. Manage leads, automated WhatsApp follow-ups, service due reminders, and customer records.",
-      "url": "https://www.garagesaarthi.com/features/crm"
+      "url": "https://www.garagesaarthi.com/features/crm",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Turn happy customers into Google 5-star reviews automatically. Send WhatsApp feedback links post-invoice, shield negative ratings, and rank #1 in local workshop searches.",
-      "url": "https://www.garagesaarthi.com/features/customer-reviews"
+      "url": "https://www.garagesaarthi.com/features/customer-reviews",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

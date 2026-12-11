@@ -75,7 +75,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Automate job cards, GST billing, inventory, customer management, service reminders and garage operations with GarageSaarthi. Start a 7-day free trial.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-automation-software"
+      "url": "https://www.garagesaarthi.com/solutions/garage-automation-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

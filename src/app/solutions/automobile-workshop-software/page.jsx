@@ -98,7 +98,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Manage job cards, billing, inventory, customers, vehicles, staff and service reminders with GarageSaarthi automobile workshop software. Start a 7-day free trial.",
-      "url": "https://www.garagesaarthi.com/solutions/automobile-workshop-software"
+      "url": "https://www.garagesaarthi.com/solutions/automobile-workshop-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

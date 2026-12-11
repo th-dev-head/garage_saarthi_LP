@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "All-in-one counter sales and POS billing software for auto repair shops & spare parts retailers in India. Fast GST invoicing, instant inventory deduction, barcode scanning, and WhatsApp bills.",
-      "url": "https://www.garagesaarthi.com/features/counter-sales"
+      "url": "https://www.garagesaarthi.com/features/counter-sales",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

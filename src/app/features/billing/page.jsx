@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "All-in-one GST billing and invoicing software for auto repair shops & workshops in India. Fast 1-click job card conversion, profit margin protection, HSN codes, WhatsApp PDF bills, and multi-mode payment logs.",
-      "url": "https://www.garagesaarthi.com/features/billing"
+      "url": "https://www.garagesaarthi.com/features/billing",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

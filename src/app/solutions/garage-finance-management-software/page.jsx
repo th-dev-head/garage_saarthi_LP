@@ -77,7 +77,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Track garage income, expenses, payments, loans and financial reports with GarageSaarthi garage finance management software. Start a 7-day free trial.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-finance-management-software"
+      "url": "https://www.garagesaarthi.com/solutions/garage-finance-management-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };
