@@ -118,7 +118,14 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Engage garage customers, share offers, manage follow-ups and send WhatsApp promotions with GarageSaarthi garage marketing software. Start a 7-day free trial.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-marketing-software"
+      "url": "https://www.garagesaarthi.com/solutions/garage-marketing-software",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

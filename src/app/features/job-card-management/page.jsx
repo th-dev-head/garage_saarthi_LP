@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "All-in-one digital job card and mechanic time tracking software for auto workshops, car garages & bike repair centers in India. Create repair orders, track live task stopwatch, log breaks, and send WhatsApp estimates.",
-      "url": "https://www.garagesaarthi.com/features/job-card-management"
+      "url": "https://www.garagesaarthi.com/features/job-card-management",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

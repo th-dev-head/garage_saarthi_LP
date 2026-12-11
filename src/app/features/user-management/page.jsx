@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Secure your garage billing operations and manage mechanic user access. Create staff logins, set role-based permissions, and track daily activity logs.",
-      "url": "https://www.garagesaarthi.com/features/user-management"
+      "url": "https://www.garagesaarthi.com/features/user-management",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

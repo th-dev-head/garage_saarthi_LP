@@ -57,6 +57,19 @@ const jsonLd = {
       "description":
         "Smart appointment scheduling and doorstep vehicle pickup & drop software for auto garages and workshops in India.",
       "url": "https://www.garagesaarthi.com/features/appointments",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

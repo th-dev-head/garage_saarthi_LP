@@ -57,6 +57,19 @@ const jsonLd = {
       description:
         "Track every create, update, and delete action in your garage with user attribution, IP/location details, field-level before-and-after change tracking, filters, and export.",
       url: "https://www.garagesaarthi.com/features/audit-logs/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

@@ -196,7 +196,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Manage bike job cards, spare parts, customers, service records, billing, staff and service alerts with GarageSaarthi bike workshop software. Try it free for 7 days.",
-      "url": "https://www.garagesaarthi.com/solutions/bike-workshop-software"
+      "url": "https://www.garagesaarthi.com/solutions/bike-workshop-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

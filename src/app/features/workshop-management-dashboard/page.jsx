@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "All-in-one workshop management dashboard software for garage owners. Track garage KPIs, live job cards, mechanic efficiency, daily revenue, and inventory stock in real time.",
-      "url": "https://www.garagesaarthi.com/features/workshop-management-dashboard"
+      "url": "https://www.garagesaarthi.com/features/workshop-management-dashboard",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

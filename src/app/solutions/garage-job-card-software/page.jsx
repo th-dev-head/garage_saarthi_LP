@@ -77,7 +77,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Create digital job cards, manage repair work orders and track live mechanic labour & break hours with GarageSaarthi. Built for car, bike and automotive workshops in India.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-job-card-software"
+      "url": "https://www.garagesaarthi.com/solutions/garage-job-card-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

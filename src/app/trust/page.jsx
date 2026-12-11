@@ -57,6 +57,19 @@ const jsonLd = {
       "description":
         "Bank-grade 256-bit SSL encryption, multi-tenant cloud isolation, and zero third-party data monetization for automobile workshops.",
       "url": "https://www.garagesaarthi.com/trust",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

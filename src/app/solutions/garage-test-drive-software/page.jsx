@@ -56,7 +56,20 @@ const jsonLd = {
       "operatingSystem": "Web, Android",
       "description":
         "Complete digital test drive and road test management software for auto repair shops and vehicle service centers in India.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-test-drive-software/"
+      "url": "https://www.garagesaarthi.com/solutions/garage-test-drive-software/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

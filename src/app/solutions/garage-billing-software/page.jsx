@@ -77,7 +77,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Create GST invoices, manage garage billing, track payments and connect job cards with billing using GarageSaarthi. Start your 7-day free trial.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-billing-software"
+      "url": "https://www.garagesaarthi.com/solutions/garage-billing-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

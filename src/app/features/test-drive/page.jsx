@@ -56,7 +56,20 @@ const jsonLd = {
       "operatingSystem": "Web, Android",
       "description":
         "Digital test drive management software for automobile workshops in India. Log odometer kilometers, fuel levels, mark vehicle body scratches on 2D diagrams, and capture digital driver signatures.",
-      "url": "https://www.garagesaarthi.com/features/test-drive/"
+      "url": "https://www.garagesaarthi.com/features/test-drive/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",
