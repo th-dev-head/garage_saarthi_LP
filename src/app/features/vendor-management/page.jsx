@@ -34,6 +34,13 @@ export default function VendorManagementPage() {
           "price": "0",
           "priceCurrency": "INR",
         },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "ratingCount": "1250",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
       },
       {
         "@type": "BreadcrumbList",

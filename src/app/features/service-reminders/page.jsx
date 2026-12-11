@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Never miss a vehicle maintenance due date. Automatically send WhatsApp service reminders, oil change due alerts, and booking links with GarageSaarthi software.",
-      "url": "https://www.garagesaarthi.com/features/service-reminders"
+      "url": "https://www.garagesaarthi.com/features/service-reminders",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

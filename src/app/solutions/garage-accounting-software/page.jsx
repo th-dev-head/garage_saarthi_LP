@@ -77,7 +77,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Manage garage payments, expenses, finances, GST billing and records with GarageSaarthi garage accounting software. Give your CA access and start a free trial.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-accounting-software"
+      "url": "https://www.garagesaarthi.com/solutions/garage-accounting-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };

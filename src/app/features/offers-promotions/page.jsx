@@ -54,7 +54,14 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Design and distribute custom discount coupons, loyalty programs, and promotional campaigns via SMS and WhatsApp notifications with GarageSaarthi.",
-      "url": "https://www.garagesaarthi.com/features/offers-promotions"
+      "url": "https://www.garagesaarthi.com/features/offers-promotions",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

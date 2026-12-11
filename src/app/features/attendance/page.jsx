@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Track mechanic and workshop staff attendance digitally with GarageSaarthi. Live camera selfie punch-in/out, anti-proxy verification, leaves, and mechanic work hours from one platform.",
-      "url": "https://www.garagesaarthi.com/features/attendance"
+      "url": "https://www.garagesaarthi.com/features/attendance",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

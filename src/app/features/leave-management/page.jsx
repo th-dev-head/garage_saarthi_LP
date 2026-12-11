@@ -54,7 +54,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "All-in-one employee leave management software for automotive workshops & garages in India. Track mechanic leave requests, approval workflows, annual leave records, and digital leave tracking.",
-      "url": "https://www.garagesaarthi.com/features/leave-management"
+      "url": "https://www.garagesaarthi.com/features/leave-management",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
     {
       "@type": "BreadcrumbList",

@@ -82,7 +82,20 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Manage spare parts, godown warehouse stock, and automotive inventory with GarageSaarthi garage inventory software. Track your garage inventory from one platform.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-inventory-software"
+      "url": "https://www.garagesaarthi.com/solutions/garage-inventory-software",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR",
+        "description": "7-day free trial available"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1250",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
     },
   ],
 };
