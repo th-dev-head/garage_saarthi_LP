@@ -14,6 +14,7 @@ async function getBlogBySlug(slug) {
   // 2. Fetch from backend API
   try {
     const res = await fetch(`${API_URL}/blogs/detail/${slug}`, {
+      headers: { "x-lp-build": "1" },
       next: { revalidate: 3600 },
     });
     if (res.ok) {
@@ -64,7 +65,9 @@ async function getBlogBySlug(slug) {
 export async function generateStaticParams() {
   const seedSlugs = BLOGS_DATA.map((b) => ({ slug: b.slug }));
   try {
-    const res = await fetch(`${API_URL}/blogs?limit=all`);
+    const res = await fetch(`${API_URL}/blogs?limit=all`, {
+      headers: { "x-lp-build": "1" },
+    });
     if (res.ok) {
       const json = await res.json();
       if (json.success && Array.isArray(json.data)) {
