@@ -15,6 +15,7 @@ import { subscriptionApi } from '../api/subscription';
 export default function PricingPage() {
   const [plans, setPlans] = useState([]);
   const [creditPlans, setCreditPlans] = useState([]);
+  const [aiCreditPlans, setAiCreditPlans] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [selectedPlanId, setSelectedPlanId] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -23,9 +24,10 @@ export default function PricingPage() {
     window.scrollTo(0, 0);
     const fetchData = async () => {
       try {
-        const [plansData, creditsData] = await Promise.all([
+        const [plansData, creditsData, aiCreditsData] = await Promise.all([
           subscriptionApi.getActivePlans(),
-          subscriptionApi.getActiveCreditPlans()
+          subscriptionApi.getActiveCreditPlans(),
+          subscriptionApi.getActiveAiCreditPlans()
         ]);
 
         if (plansData.success) {
@@ -40,6 +42,9 @@ export default function PricingPage() {
         }
         if (creditsData.success) {
           setCreditPlans(creditsData.data);
+        }
+        if (aiCreditsData.success) {
+          setAiCreditPlans(aiCreditsData.data);
         }
       } catch (error) {
         console.error("Error fetching pricing data:", error);
@@ -87,7 +92,9 @@ export default function PricingPage() {
           </div>
 
           <PricingWalletTopup 
-            creditPlans={creditPlans} 
+            creditPlans={creditPlans}
+            aiCreditPlans={aiCreditPlans}
+            handleBuyNow={() => setIsModalOpen(true)}
           />
 
           <PricingComparisonTable plans={plans} />

@@ -26,10 +26,10 @@ export default function Page() {
     name: "GarageSaarthi Complete Platform Demo – Garage Management Software",
     description:
       "Full walkthrough of GarageSaarthi garage management software: workshop setup, digital job cards, spare parts inventory, GST billing, and customer management.",
-    thumbnailUrl: "https://i.ytimg.com/vi/8PuEci6vnLc/hqdefault.jpg",
+    thumbnailUrl: "https://i.ytimg.com/vi/ZdR4eZQX4H4/maxresdefault.jpg",
     uploadDate: "2026-01-15T00:00:00+05:30",
-    contentUrl: "https://www.youtube.com/watch?v=8PuEci6vnLc",
-    embedUrl: "https://www.youtube.com/embed/8PuEci6vnLc",
+    contentUrl: "https://www.youtube.com/watch?v=ZdR4eZQX4H4",
+    embedUrl: "https://www.youtube.com/embed/ZdR4eZQX4H4",
     publisher: {
       "@id": "https://www.garagesaarthi.com/#organization",
     },

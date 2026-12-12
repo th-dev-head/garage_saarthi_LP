@@ -138,14 +138,9 @@ const Footer = () => {
                 { label: "Industries", link: "/industries/" },
                 { label: "Global Locations", link: "/locations/" },
                 { label: "Resources Hub", link: "/resources/" },
-                { label: "Free Calculators", link: "/resources/tools/" },
                 { label: "Customer Stories", link: "/customers/" },
-                { label: "Trust Centre", link: "/trust/" },
-                { label: "Features", link: "/feature/" },
                 { label: "Pricing", link: "/pricing/" },
                 { label: "Book Demo", link: "/contact/" },
-                { label: "Help & Documentation", link: "https://help.garagesaarthi.com/", external: true },
-                { label: "Product Updates", link: "https://help.garagesaarthi.com/updates", external: true },
                 { label: "About Us", link: "https://help.garagesaarthi.com/about", external: true },
               ].map((item) => (
                 <li key={item.label}>
@@ -168,11 +163,14 @@ const Footer = () => {
             <h3 className="text-text-dark font-bold text-sm tracking-wide uppercase">Features</h3>
             <ul className="space-y-2.5">
               {[
+                { label: "All Features", link: "/features/" },
+                { label: "AI Garage Copilot", link: "/features/ai/" },
                 { label: "Job Cards", link: "/features/job-card-management/" },
                 { label: "GST Billing", link: "/features/billing/" },
                 { label: "Inventory", link: "/features/inventory/" },
-                { label: "Reports", link: "/features/reports/" },
+                { label: "Reports & Analytics", link: "/features/reports/" },
                 { label: "Customer History", link: "/features/service-history/" },
+                { label: "Audit Logs", link: "/features/audit-logs/" },
               ].map((item) => (
                 <li key={item.label}>
                   <Link href={item.link} className="text-sm text-slate-600 hover:text-[#B02E0C] transition-colors font-medium">
@@ -183,7 +181,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Col 4: Contact + Social */}
+          {/* Col 4: Contact + Support */}
           <div className="space-y-5">
             <div className="space-y-4">
               <h3 className="text-text-dark font-bold text-sm tracking-wide uppercase">Contact</h3>
@@ -200,6 +198,29 @@ const Footer = () => {
                     {contactEmailText}
                   </Link>
                 </li>
+              </ul>
+            </div>
+
+            <div className="space-y-3 pt-2">
+              <h3 className="text-text-dark font-bold text-sm tracking-wide uppercase">Support &amp; Tools</h3>
+              <ul className="space-y-2.5">
+                {[
+                  { label: "Free Calculators", link: "/resources/tools/" },
+                  { label: "Trust Centre", link: "/trust/" },
+                  { label: "Help & Documentation", link: "https://help.garagesaarthi.com/", external: true },
+                  { label: "Product Updates", link: "https://help.garagesaarthi.com/updates", external: true },
+                ].map((item) => (
+                  <li key={item.label}>
+                    <Link
+                      href={item.link}
+                      target={item.external ? "_blank" : undefined}
+                      rel={item.external ? "noopener noreferrer" : undefined}
+                      className="text-sm text-slate-600 hover:text-[#B02E0C] transition-colors font-medium"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>

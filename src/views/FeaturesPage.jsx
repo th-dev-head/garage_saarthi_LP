@@ -22,6 +22,8 @@ import ReportIcon from "../assets/icons/Report.svg";
 import PayrollIcon from "../assets/icons/Payroll.svg";
 import ClockIcon from "../assets/icons/Clock.svg";
 import GreetingIcon from "../assets/icons/Greeting.svg";
+import AiCopilotIcon from "../assets/icons/AiCopilot.svg";
+import AuditLogIcon from "../assets/icons/AuditLog.svg";
 
 const allFeaturesList = [
   {
@@ -74,10 +76,12 @@ const allFeaturesList = [
   {
     category: "Administration & Control",
     items: [
+      { title: "AI Garage Copilot", description: "Ask natural-language questions over your live job cards, revenue, pending dues, and stock.", icon: AiCopilotIcon, href: "/features/ai/" },
+      { title: "Audit Logs", description: "Track every create, update, and delete action with user, IP, and before-after field diffs.", icon: AuditLogIcon, href: "/features/audit-logs/" },
       { title: "Real-time Dashboard", description: "Monitor operations with live analytics and insights.", icon: DashboardIcon, href: "/features/workshop-management-dashboard/" },
       { title: "Reports & Analytics", description: "Data and insights compilation for analysis and decision-making.", icon: ReportIcon, href: "/features/reports/" },
       { title: "Multi-Branch System", description: "Manage inventory, staff, and analytics across multiple branches.", icon: GarageIcon, href: "/features/branches/" },
-      { title: "Vendor Management", description: "Track vendor performance and identify partners.", icon: PortalIcon, href: "/features/inventory/" }
+      { title: "Vendor Management", description: "Track vendor performance and identify partners.", icon: PortalIcon, href: "/features/vendor-management/" }
     ]
   }
 ];

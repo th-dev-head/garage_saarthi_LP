@@ -1,0 +1,29 @@
+import React from "react";
+import PageLayout from "@/src/components/common/PageLayout";
+import AiHero from "@/src/components/features/ai/AiHero";
+import AiCapabilities from "@/src/components/features/ai/AiCapabilities";
+import AiQuestionsShowcase from "@/src/components/features/ai/AiQuestionsShowcase";
+import AiRoleBenefits from "@/src/components/features/ai/AiRoleBenefits";
+import AiHowItWorks from "@/src/components/features/ai/AiHowItWorks";
+import AiConnectedModules from "@/src/components/features/ai/AiConnectedModules";
+import CloudAccessCommon from "@/src/components/common/CloudAccessCommon";
+import TestimonialsGrid from "@/src/components/common/TestimonialsGrid";
+import AiFAQ from "@/src/components/features/ai/AiFAQ";
+import AiFinalCTA from "@/src/components/features/ai/AiFinalCTA";
+
+export default function AiGarageManagementView() {
+  return (
+    <PageLayout>
+      <AiHero />
+      <AiCapabilities />
+      <AiQuestionsShowcase />
+      <AiRoleBenefits />
+      <AiHowItWorks />
+      <AiConnectedModules />
+      <CloudAccessCommon bgClass="bg-slate-50" />
+      <TestimonialsGrid bgClass="bg-white" />
+      <AiFAQ />
+      <AiFinalCTA />
+    </PageLayout>
+  );
+}
