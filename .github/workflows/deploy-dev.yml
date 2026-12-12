@@ -17,9 +17,10 @@ jobs:
           username: ${{ secrets.DEV_USER }}
           key: ${{ secrets.DEV_SSH_KEY }}
           script: |
+            set -e
             cd /var/www/garage-saarthi/garage_saarthi_LP
             git fetch origin
             git reset --hard origin/development
-            npm install
-            CI=true npm run build
+            npm install --no-audit
+            CI=true npm run build < /dev/null
             sudo systemctl reload nginx
