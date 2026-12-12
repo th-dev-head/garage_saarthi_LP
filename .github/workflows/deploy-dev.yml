@@ -23,4 +23,3 @@ jobs:
             git reset --hard origin/development
             npm install --no-audit
             CI=true npm run build < /dev/null
-            sudo -n systemctl reload nginx || true
