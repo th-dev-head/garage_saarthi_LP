@@ -87,6 +87,17 @@ export default function BlogDetailView({ blog }) {
       {/* 2. Article Body & Table of Contents */}
       <section className="py-16 md:py-20 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
         <div className="mx-auto max-w-full lg:max-w-4xl w-full space-y-10">
+          {/* Cover Image */}
+          {blog.coverImage && (
+            <div className="rounded-2xl overflow-hidden border border-slate-200/80 shadow-xs bg-white">
+              <img
+                src={blog.coverImage}
+                alt={blog.title}
+                className="w-full h-auto max-h-[460px] object-cover"
+              />
+            </div>
+          )}
+
           {/* Table of Contents */}
           {blog.tableOfContents && blog.tableOfContents.length > 0 && (
             <div className="bg-white rounded-2xl p-6 sm:p-7 border border-slate-200/80 shadow-xs">
@@ -162,7 +173,7 @@ export default function BlogDetailView({ blog }) {
               ))
             ) : (
               <div
-                className="prose prose-slate max-w-none text-sm sm:text-base text-slate-700 leading-relaxed space-y-4 whitespace-pre-line"
+                className="max-w-none text-sm sm:text-base text-slate-700 leading-relaxed [&_h2]:text-xl [&_h2]:sm:text-2xl [&_h2]:font-bold [&_h2]:text-slate-900 [&_h2]:tracking-tight [&_h2]:border-b [&_h2]:border-slate-100 [&_h2]:pb-3 [&_h2]:mt-8 [&_h2]:mb-4 [&_h3]:text-base [&_h3]:sm:text-lg [&_h3]:font-bold [&_h3]:text-[#B02E0C] [&_h3]:mt-6 [&_h3]:mb-2 [&_p]:mb-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_ul]:my-4 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-2 [&_ol]:my-4 [&_strong]:font-bold [&_strong]:text-slate-900 [&_a]:text-[#B02E0C] [&_a]:font-semibold [&_a]:underline [&_a]:hover:text-[#8f2509] [&_hr]:my-8 [&_hr]:border-slate-200 [&_blockquote]:bg-[#F5EAE7]/70 [&_blockquote]:border-l-4 [&_blockquote]:border-[#B02E0C] [&_blockquote]:p-4 [&_blockquote]:rounded-r-xl [&_blockquote]:my-4 [&_blockquote]:font-semibold [&_blockquote]:text-slate-900"
                 dangerouslySetInnerHTML={{ __html: blog.content || blog.excerpt || "" }}
               />
             )}
