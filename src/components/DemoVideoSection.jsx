@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import { FaPlayCircle, FaPlay, FaArrowRight } from "react-icons/fa";
 
-const LP_DEMO_VIDEO_ID = "8PuEci6vnLc";
+const LP_DEMO_VIDEO_ID = "ZdR4eZQX4H4";
 
 const DemoVideoSection = () => {
   const [isPlaying, setIsPlaying] = useState(false);
@@ -24,7 +24,7 @@ const DemoVideoSection = () => {
           </p>
         </div>
 
-        <div className="overflow-hidden rounded-2xl border border-gray-200 bg-black shadow-lg">
+        <div className={`overflow-hidden rounded-2xl border border-gray-200 shadow-lg ${isPlaying ? "bg-black" : "bg-white"}`}>
           <div className="relative aspect-video w-full">
             {isPlaying ? (
               <iframe
@@ -47,7 +47,7 @@ const DemoVideoSection = () => {
                   loading="lazy"
                   width={1280}
                   height={720}
-                  className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.02] group-hover:opacity-90"
+                  className="h-full w-full object-cover scale-[1.01] transition duration-300 group-hover:scale-[1.03] group-hover:opacity-90"
                 />
                 <div className="absolute inset-0 flex items-center justify-center bg-black/25 transition group-hover:bg-black/35">
                   <span className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-[#B02E0C] text-white shadow-xl transition duration-200 group-hover:scale-110 sm:h-20 sm:w-20">

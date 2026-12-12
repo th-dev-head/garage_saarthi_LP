@@ -1,10 +1,22 @@
 "use client";
 
-import React from "react";
-import { IndianRupee, Plus } from "lucide-react";
+import React, { useState } from "react";
+import { IndianRupee, MessageSquare, Sparkles } from "lucide-react";
 
-export default function PricingWalletTopup({ creditPlans, handleBuyNow }) {
-  if (!creditPlans || creditPlans.length === 0) return null;
+export default function PricingWalletTopup({
+  creditPlans = [],
+  aiCreditPlans = [],
+  handleBuyNow,
+}) {
+  const hasWhatsapp = creditPlans && creditPlans.length > 0;
+  const hasAi = aiCreditPlans && aiCreditPlans.length > 0;
+  const [activeTab, setActiveTab] = useState(hasWhatsapp ? "whatsapp" : "ai");
+
+  if (!hasWhatsapp && !hasAi) return null;
+
+  const currentTab =
+    activeTab === "ai" && hasAi ? "ai" : hasWhatsapp ? "whatsapp" : "ai";
+  const visiblePlans = currentTab === "ai" ? aiCreditPlans : creditPlans;
 
   return (
     <div className="pt-6 pb-16 px-4 container mx-auto">
@@ -19,10 +31,39 @@ export default function PricingWalletTopup({ creditPlans, handleBuyNow }) {
         <p className="text-slate-500">
           For Garages & Workshops, we've got pricing that grows with you.
         </p>
+
+        {hasWhatsapp && hasAi && (
+          <div className="inline-flex items-center gap-1 p-1 rounded-full bg-[#F0EBE9] mt-3">
+            <button
+              type="button"
+              onClick={() => setActiveTab("whatsapp")}
+              className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold transition-all ${
+                currentTab === "whatsapp"
+                  ? "bg-[#B02E0C] text-white shadow-sm"
+                  : "text-slate-700 hover:text-slate-900"
+              }`}
+            >
+              <MessageSquare className="h-4 w-4" />
+              WhatsApp Credits
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveTab("ai")}
+              className={`inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-sm font-semibold transition-all ${
+                currentTab === "ai"
+                  ? "bg-[#B02E0C] text-white shadow-sm"
+                  : "text-slate-700 hover:text-slate-900"
+              }`}
+            >
+              <Sparkles className="h-4 w-4" />
+              AI Assistant Credits
+            </button>
+          </div>
+        )}
       </div>
       <div className="bg-[#F0EBE9] p-5 rounded-[24px]">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {creditPlans.map((cp) => (
+          {visiblePlans.map((cp) => (
             <button
               key={cp._id}
               onClick={handleBuyNow}
@@ -38,9 +79,10 @@ export default function PricingWalletTopup({ creditPlans, handleBuyNow }) {
                   <div className="h-12 w-12 rounded-[16px] bg-[#F0EBE9] flex-shrink-0 flex items-center justify-center text-[#B02E0C] group-hover:bg-[#B02E0C] group-hover:text-white transition-colors">
                     <IndianRupee className="h-6 w-6" />
                   </div>
-                  <div className="space-y-0">
+                  <div className="space-y-0 text-left">
                     <p className="text-sm text-slate-500 font-medium">
-                      {cp.credits} Credits
+                      {cp.credits}{" "}
+                      {currentTab === "ai" ? "AI Credits" : "Credits"}
                     </p>
                     <div className="flex items-center gap-2">
                       <span className="text-2xl font-black text-slate-900">
@@ -51,18 +93,35 @@ export default function PricingWalletTopup({ creditPlans, handleBuyNow }) {
                 </div>
 
                 <div className="flex flex-col lg:items-end items-start justify-center gap-2 lg:text-right text-left">
-                  <div className="text-xs font-medium">
-                    <span className="text-xs text-slate-500  ">
-                      WhatsApp Message{" "}
-                    </span>
-                    <span>0.50 Credits</span>
-                  </div>
-                  <div className="text-xs text-slate-900 font-medium">
-                    <span className="text-xs text-slate-500">
-                      Promotions{" "}
-                    </span>
-                    <span>1.50 Credits</span>
-                  </div>
+                  {currentTab === "ai" ? (
+                    <>
+                      <div className="text-xs font-medium">
+                        <span className="text-xs text-slate-500">Billing </span>
+                        <span>Token-based</span>
+                      </div>
+                      <div className="text-xs text-slate-900 font-medium">
+                        <span className="text-xs text-slate-500">
+                          Languages{" "}
+                        </span>
+                        <span>EN / GU / HI</span>
+                      </div>
+                    </>
+                  ) : (
+                    <>
+                      <div className="text-xs font-medium">
+                        <span className="text-xs text-slate-500">
+                          WhatsApp Message{" "}
+                        </span>
+                        <span>0.50 Credits</span>
+                      </div>
+                      <div className="text-xs text-slate-900 font-medium">
+                        <span className="text-xs text-slate-500">
+                          Promotions{" "}
+                        </span>
+                        <span>1.50 Credits</span>
+                      </div>
+                    </>
+                  )}
                 </div>
               </div>
             </button>

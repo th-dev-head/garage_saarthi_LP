@@ -65,6 +65,7 @@ const Header = () => {
       { name: "Digital Gate Pass", href: "/solutions/garage-gate-pass-software/" },
       { name: "Test Drive", href: "/solutions/garage-test-drive-software/" },
       { name: "Insurance Claims", href: "/solutions/garage-insurance-claim-software/" },
+      { name: "AI Garage Copilot", href: "/features/ai/" },
     ],
     "Workshop Solutions": [
       { name: "Workshop Management", href: "/solutions/workshop-management-software/" },
@@ -123,6 +124,7 @@ const Header = () => {
       { name: "Reports & Analytics", href: "/features/reports/" },
       { name: "CA Access", href: "/features/ca-access/" },
       { name: "Audit Logs", href: "/features/audit-logs/" },
+      { name: "AI Garage Copilot", href: "/features/ai/" },
     ],
     "Team Management": [
       { name: "Mechanic Clocking", href: "/features/mechanic-clocking/" },

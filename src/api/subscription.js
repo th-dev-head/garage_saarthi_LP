@@ -27,6 +27,19 @@ export const subscriptionApi = {
     }
   },
 
+  getActiveAiCreditPlans: async () => {
+    try {
+      const response = await fetch(`${API_URL}/ai/plans`);
+      if (!response.ok) {
+        return { success: false, data: [] };
+      }
+      return await response.json();
+    } catch (err) {
+      console.error("subscriptionApi.getActiveAiCreditPlans error:", err);
+      return { success: false, data: [] };
+    }
+  },
+
   submitInterest: async (data) => {
     try {
       const response = await fetch(`${API_URL}/public/demo-inquiry`, {

@@ -30,7 +30,7 @@ const SmartDashboard = () => {
           Get centralized visibility into key workshop metrics: active job cards, revenue trends, pending payment collections, and employee working hours.
         </p>
 
-        <div className="flex justify-center mb-6">
+        <div className="flex flex-wrap justify-center items-center gap-3 mb-6">
           <Button
             variant="hero"
             className="!px-8"
@@ -40,6 +40,16 @@ const SmartDashboard = () => {
           >
             Explore Dashboard
             <FaArrowRight className="w-4 h-4 ml-2" />
+          </Button>
+          <Button
+            variant="secondary"
+            className="!px-6"
+            onClick={() => {
+              router.push("/features/ai/");
+            }}
+          >
+            Explore AI Copilot
+            <FaArrowRight className="w-3.5 h-3.5 ml-2" />
           </Button>
         </div>
 

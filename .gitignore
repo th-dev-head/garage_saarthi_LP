@@ -31,3 +31,6 @@ out/
 .env
 .env.*
 !.env.example
+
+# Local docs
+DAILY_BLOG_CALENDAR.md
