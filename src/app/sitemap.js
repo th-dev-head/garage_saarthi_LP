@@ -138,12 +138,6 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/solutions/garage-gate-pass-software/`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
-    {
       url: `${baseUrl}/solutions/garage-crm-software/`,
       lastModified,
       changeFrequency: "monthly",
