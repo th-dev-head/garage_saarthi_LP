@@ -69,7 +69,7 @@ export default function GIAutomation() {
 
         <div className="text-center mt-12 text-xs md:text-sm text-slate-500 flex justify-center items-center gap-1.5 flex-wrap">
           <span>Want to automate all your workshop processes? Check out our</span>
-          <Link href="/garage-automation-software" className="text-primary font-bold hover:underline inline-flex items-center gap-1">
+          <Link href="/solutions/garage-automation-software/" className="text-primary font-bold hover:underline inline-flex items-center gap-1">
             Garage Automation Software <FaArrowRight className="w-3 h-3" />
           </Link>
           <span>capabilities.</span>
