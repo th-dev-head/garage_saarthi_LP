@@ -66,8 +66,8 @@ export default function GCCustomerVehicle() {
               Vehicle Records
             </Link>
             <Link
-              href="/vehicle-service-history-software"
-              onClick={() => handleLinkClick("Vehicle Service History Software", "/vehicle-service-history-software")}
+              href="/solutions/vehicle-service-history-software/"
+              onClick={() => handleLinkClick("Vehicle Service History Software", "/solutions/vehicle-service-history-software/")}
               className="text-xs text-primary font-bold hover:underline"
             >
               Vehicle Service History Software

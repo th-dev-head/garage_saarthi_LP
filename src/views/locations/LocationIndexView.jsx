@@ -183,7 +183,7 @@ export default function LocationIndexView() {
                   <FaArrowRight className="w-4 h-4 ml-2" />
                 </Button>
                 <Link
-                  href="/contact-us"
+                  href="/contact/"
                   className="w-full sm:w-auto px-6 py-3.5 rounded-lg border border-white/20 bg-white/5 hover:bg-white/10 text-white text-sm font-semibold transition-all inline-flex items-center justify-center"
                 >
                   Contact Global Sales
