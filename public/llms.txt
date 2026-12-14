@@ -5,6 +5,7 @@ GarageSaarthi is an all-in-one garage management software platform built for aut
 ## Key Features
 
 - [Job Card Management](https://www.garagesaarthi.com/solutions/garage-job-card-software) – Create, assign, and track vehicle job cards digitally.
+- [Bay Management](https://www.garagesaarthi.com/features/bay-management) – Track live service bay occupancy, assign job cards and mechanics, and eliminate workshop bottlenecks.
 - [GST Billing Software](https://www.garagesaarthi.com/solutions/garage-billing-software) – Auto-generate GST-compliant invoices and estimates.
 - [Inventory Management](https://www.garagesaarthi.com/solutions/garage-inventory-software) – Track spare parts stock levels and reorder alerts.
 - [Service Reminder Software](https://www.garagesaarthi.com/solutions/service-reminder-software) – Auto-send WhatsApp/SMS reminders for next service due.

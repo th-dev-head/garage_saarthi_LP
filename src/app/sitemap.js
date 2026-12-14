@@ -216,6 +216,12 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/solutions/garage-bay-management-software/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/solutions/garage-test-drive-software/`,
       lastModified,
       changeFrequency: "monthly",
@@ -337,6 +343,12 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/features/gate-pass/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/features/bay-management/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
@@ -593,6 +605,18 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/blogs/auto-repair-inventory-management-guide/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/resources/blogs/stop-job-card-leakage-busy-garage-profit-india/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/resources/blogs/reduce-spare-parts-dead-stock-indian-garage/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,

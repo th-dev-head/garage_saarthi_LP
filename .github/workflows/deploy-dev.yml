@@ -22,5 +22,5 @@ jobs:
             git fetch origin
             git reset --hard origin/development
             npm install --no-audit
-            CI=true npm run build < /dev/null
-            sudo -n systemctl reload nginx || true
+            CI=true ./node_modules/.bin/next build --webpack < /dev/null
+            node scripts/postbuild.js
