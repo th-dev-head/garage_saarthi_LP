@@ -24,12 +24,14 @@ import ClockIcon from "../assets/icons/Clock.svg";
 import GreetingIcon from "../assets/icons/Greeting.svg";
 import AiCopilotIcon from "../assets/icons/AiCopilot.svg";
 import AuditLogIcon from "../assets/icons/AuditLog.svg";
+import BayManagerIcon from "../assets/icons/BayManager.svg";
 
 const allFeaturesList = [
   {
     category: "Repairs & Operations",
     items: [
       { title: "Job Management", description: "Track repairs from start to finish with digital job cards.", icon: JobIcon, href: "/features/job-card-management/" },
+      { title: "Bay Manager", description: "Track live service bay occupancy, assign job cards and mechanics, and eliminate floor bottlenecks.", icon: BayManagerIcon, href: "/features/bay-management/" },
       { title: "Inward Acknowledgement", description: "Instant vehicle check-in vouchers with 1-click WhatsApp sending & printable PDF.", icon: ReportIcon, href: "/features/job-card-management/" },
       { title: "Team Chat & @Mentions", description: "Internal job card discussion thread with staff @mentions and live activity logs.", icon: WhatsAppIcon, href: "/features/job-card-management/" },
       { title: "Job Card Audit & History", description: "Track every staff edit, timestamp, and map customer complaints to mechanical solutions.", icon: JobIcon, href: "/features/job-card-management/" },

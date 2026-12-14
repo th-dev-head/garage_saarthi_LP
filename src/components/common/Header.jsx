@@ -50,6 +50,7 @@ const Header = () => {
     "Core Modules": [
       { name: "Appointments & Pickup-Drop", href: "/solutions/garage-appointment-software/" },
       { name: "Job Cards", href: "/solutions/garage-job-card-software/" },
+      { name: "Bay Management", href: "/solutions/garage-bay-management-software/" },
       { name: "GST Billing", href: "/solutions/garage-billing-software/" },
       { name: "CRM", href: "/solutions/garage-crm-software/" },
       { name: "ERP", href: "/solutions/garage-erp-software/" },
@@ -99,6 +100,7 @@ const Header = () => {
     "Workshop Operations": [
       { name: "Workshop Management Dashboard", href: "/features/workshop-management-dashboard/" },
       { name: "Job Card Management", href: "/features/job-card-management/" },
+      { name: "Bay Management", href: "/features/bay-management/" },
       { name: "Test Drive Management", href: "/features/test-drive/" },
       { name: "Insurance Management", href: "/features/insurance-management/" },
       { name: "Counter Sales", href: "/features/counter-sales/" },
