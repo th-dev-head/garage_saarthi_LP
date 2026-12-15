@@ -8,6 +8,7 @@ import RCoreCapabilities from "../../components/features/reports/RCoreCapabiliti
 import RWorkflow from "../../components/features/reports/RWorkflow";
 import RReportTypes from "../../components/features/reports/RReportTypes";
 import RWorkshopTypes from "../../components/features/reports/RWorkshopTypes";
+import RPerformanceMetrics from "../../components/features/reports/RPerformanceMetrics";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import RFAQ from "../../components/features/reports/RFAQ";
@@ -23,8 +24,9 @@ export default function ReportsAnalyticsFeature() {
       <RWorkflow />
       <RReportTypes />
       <RWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-white" />
-      <TestimonialsGrid bgClass="bg-slate-50" />
+      <RPerformanceMetrics bgClass="bg-white" />
+      <CloudAccessCommon bgClass="bg-slate-50" />
+      <TestimonialsGrid bgClass="bg-white" />
       <RFAQ />
       <RFinalCTA />
     </PageLayout>

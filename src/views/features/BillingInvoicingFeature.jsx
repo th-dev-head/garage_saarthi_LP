@@ -11,6 +11,7 @@ import BMaxDiscountGuard from "../../components/features/billing/BMaxDiscountGua
 import BInvoiceThemes from "../../components/features/billing/BInvoiceThemes";
 import BGatePassSecurity from "../../components/features/billing/BGatePassSecurity";
 import BWorkshopTypes from "../../components/features/billing/BWorkshopTypes";
+import BQuotations from "../../components/features/billing/BQuotations";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import BFAQ from "../../components/features/billing/BFAQ";
@@ -29,9 +30,10 @@ export default function BillingInvoicingFeature() {
       <BInvoiceThemes />
       <BGatePassSecurity />
       <BWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
-      <BFAQ className="bg-slate-50" />
+      <BQuotations bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
+      <BFAQ className="bg-white" />
       <BFinalCTA />
     </PageLayout>
   );

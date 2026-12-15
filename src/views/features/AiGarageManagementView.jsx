@@ -6,6 +6,7 @@ import AiQuestionsShowcase from "@/src/components/features/ai/AiQuestionsShowcas
 import AiRoleBenefits from "@/src/components/features/ai/AiRoleBenefits";
 import AiHowItWorks from "@/src/components/features/ai/AiHowItWorks";
 import AiConnectedModules from "@/src/components/features/ai/AiConnectedModules";
+import AiWorkspaceModules from "@/src/components/features/ai/AiWorkspaceModules";
 import CloudAccessCommon from "@/src/components/common/CloudAccessCommon";
 import TestimonialsGrid from "@/src/components/common/TestimonialsGrid";
 import AiFAQ from "@/src/components/features/ai/AiFAQ";
@@ -20,8 +21,9 @@ export default function AiGarageManagementView() {
       <AiRoleBenefits />
       <AiHowItWorks />
       <AiConnectedModules />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
+      <AiWorkspaceModules bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
       <AiFAQ />
       <AiFinalCTA />
     </PageLayout>

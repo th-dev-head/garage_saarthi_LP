@@ -35,7 +35,7 @@ const allFeaturesList = [
       { title: "Inward Acknowledgement", description: "Instant vehicle check-in vouchers with 1-click WhatsApp sending & printable PDF.", icon: ReportIcon, href: "/features/job-card-management/" },
       { title: "Team Chat & @Mentions", description: "Internal job card discussion thread with staff @mentions and live activity logs.", icon: WhatsAppIcon, href: "/features/job-card-management/" },
       { title: "Job Card Audit & History", description: "Track every staff edit, timestamp, and map customer complaints to mechanical solutions.", icon: JobIcon, href: "/features/job-card-management/" },
-      { title: "Estimates", description: "Send professional estimates in seconds. Get approvals faster and get to work sooner.", icon: FinanceIcon, href: "/features/job-card-management/" },
+      { title: "Estimates & Quotations", description: "Create Regular & Insurance quotations, download PDFs, and convert approved quotes to GST invoices in 1 click.", icon: FinanceIcon, href: "/features/billing/" },
       { title: "Vehicle Management", description: "Track every vehicle and maintain detailed customer records.", icon: GarageIcon, href: "/features/vehicles/" },
       { title: "Service Reminders", description: "Diagnose multiple systems with a single tool.", icon: DashboardIcon, href: "/features/service-reminders/" },
       { title: "Parts Requisition", description: "Reduce downtime with timely parts and accurate requisitions.", icon: InventoryIcon, href: "/features/inventory/" },
@@ -81,7 +81,7 @@ const allFeaturesList = [
       { title: "AI Garage Copilot", description: "Ask natural-language questions over your live job cards, revenue, pending dues, and stock.", icon: AiCopilotIcon, href: "/features/ai/" },
       { title: "Audit Logs", description: "Track every create, update, and delete action with user, IP, and before-after field diffs.", icon: AuditLogIcon, href: "/features/audit-logs/" },
       { title: "Real-time Dashboard", description: "Monitor operations with live analytics and insights.", icon: DashboardIcon, href: "/features/workshop-management-dashboard/" },
-      { title: "Reports & Analytics", description: "Data and insights compilation for analysis and decision-making.", icon: ReportIcon, href: "/features/reports/" },
+      { title: "Reports & Performance Analytics", description: "Interactive performance charts for cash flow, net profit, staff workload, top customers, and CA-ready reports.", icon: ReportIcon, href: "/features/reports/" },
       { title: "Multi-Branch System", description: "Manage inventory, staff, and analytics across multiple branches.", icon: GarageIcon, href: "/features/branches/" },
       { title: "Vendor Management", description: "Track vendor performance and identify partners.", icon: PortalIcon, href: "/features/vendor-management/" }
     ]
