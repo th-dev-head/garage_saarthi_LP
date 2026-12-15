@@ -36,7 +36,7 @@ export default function AiFAQ() {
       titleHighlight="FAQs"
       subtitle="Clear answers about how GarageSaarthi's read-only AI Assistant works, what data it accesses, and how your workshop stays protected."
       faqs={faqs}
-      className="bg-slate-50"
+      className="bg-white"
     />
   );
 }
