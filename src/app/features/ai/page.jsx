@@ -5,7 +5,7 @@ export const metadata = {
   description:
     "Ask questions about your workshop's live job cards, revenue, pending dues, spare parts stock, customers, and staff with GarageSaarthi's read-only AI Assistant.",
   keywords:
-    "AI garage management software, AI for garage management, AI assistant for auto repair shops, conversational workshop reporting, GarageSaarthi AI Copilot",
+    "AI garage management software, AI for garage management, AI assistant for auto repair shops, conversational workshop reporting, GarageSaarthi AI Copilot, AI spare parts finder garage, car part photo identification AI, AI workshop report builder PDF Excel, automotive news hub for garages, AI garage credits wallet",
   alternates: {
     canonical: "https://www.garagesaarthi.com/features/ai/",
   },
