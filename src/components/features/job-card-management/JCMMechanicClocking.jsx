@@ -163,23 +163,27 @@ export default function JCMMechanicClocking() {
         </div>
 
         {/* Interactive Dual-Panel Showcase */}
-        <div className="bg-slate-50 rounded-xl border border-slate-200/90 shadow-xl overflow-hidden">
+        <div className="bg-slate-50 rounded-xl border border-slate-200/90 overflow-hidden">
           {/* Top Bar */}
-          <div className="p-4 md:p-6 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-4 border-b border-slate-800">
+          <div className="p-4 md:p-6 bg-white text-text-dark flex flex-wrap items-center justify-between gap-4 border-b border-slate-200/90">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-primary/20 border border-primary/40 flex items-center justify-center text-primary font-bold">
+              <div className="w-10 h-10 rounded-xl bg-[#EFE9E7] border border-primary/20 flex items-center justify-center text-primary font-bold">
                 <FaClock className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-base md:text-lg font-bold">Mechanic Work Timer &amp; Productivity Engine</h3>
-                <p className="text-xs text-slate-400">Live task stopwatch with automated break deduction</p>
+                <h3 className="text-base md:text-lg font-bold text-text-dark">Mechanic Work Timer &amp; Productivity Engine</h3>
+                <p className="text-xs text-slate-500">Live task stopwatch with automated break deduction</p>
               </div>
             </div>
 
             {/* Status Indicator */}
-            <div className="flex items-center gap-2 bg-slate-800 px-3.5 py-1.5 rounded-xl border border-slate-700 text-xs font-semibold">
-              <span className={`w-2.5 h-2.5 rounded-full ${isPausedState ? "bg-amber-400 animate-pulse" : "bg-emerald-400 animate-ping"}`} />
-              <span className={isPausedState ? "text-amber-300" : "text-emerald-300"}>
+            <div className={`flex items-center gap-2 px-3.5 py-1.5 rounded-xl border text-xs font-semibold ${
+              isPausedState
+                ? "bg-amber-50 border-amber-200 text-amber-700"
+                : "bg-emerald-50 border-emerald-200 text-emerald-700"
+            }`}>
+              <span className={`w-2.5 h-2.5 rounded-full ${isPausedState ? "bg-amber-500 animate-pulse" : "bg-emerald-500 animate-ping"}`} />
+              <span>
                 {isPausedState ? `On Break: ${selectedBreakReason}` : "Live Active Session"}
               </span>
             </div>
@@ -206,7 +210,7 @@ export default function JCMMechanicClocking() {
                       }}
                       className={`w-full text-left p-3.5 rounded-2xl border transition-all cursor-pointer flex items-center justify-between ${
                         selectedTaskId === task.id
-                          ? "border-primary bg-primary/5 ring-2 ring-primary/20 shadow-sm"
+                          ? "border-primary bg-white ring-2 ring-primary/20"
                           : "border-slate-200 hover:border-slate-300 bg-white"
                       }`}
                     >
@@ -237,40 +241,40 @@ export default function JCMMechanicClocking() {
               </div>
 
               {/* Stopwatch & Action Bar */}
-              <div className="p-6 bg-slate-900 text-white rounded-2xl border border-slate-800 space-y-5 shadow-md">
-                <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div className="p-6 bg-white text-text-dark rounded-2xl border border-slate-200/90 space-y-5">
+                <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">
+                    <span className="text-xs font-bold text-slate-500 uppercase tracking-wider">
                       Live Task Stopwatch
                     </span>
                   </div>
-                  <span className="text-xs font-mono text-primary-light bg-primary/20 px-2.5 py-0.5 rounded-full font-semibold">
+                  <span className="text-xs font-mono text-primary bg-[#EFE9E7] px-2.5 py-0.5 rounded-full font-semibold">
                     #{activeTask.jobCardNumber}
                   </span>
                 </div>
 
                 {/* Big Timer Numbers */}
                 <div className="grid grid-cols-2 gap-4 text-center">
-                  <div className="p-4 bg-slate-950/80 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider block">
+                  <div className="p-4 bg-slate-50 rounded-xl border border-slate-200/80">
+                    <span className="text-[10px] text-slate-500 uppercase font-bold tracking-wider block">
                       Active Working Time
                     </span>
-                    <span className="font-mono text-2xl sm:text-3xl font-black text-emerald-400 block mt-1">
+                    <span className="font-mono text-2xl sm:text-3xl font-black text-emerald-700 block mt-1">
                       {activeTask.activeTime}
                     </span>
-                    <span className="text-[10px] text-emerald-500/80 block mt-0.5">
+                    <span className="text-[10px] text-emerald-600 block mt-0.5">
                       Billed to Labour
                     </span>
                   </div>
 
-                  <div className="p-4 bg-slate-950/80 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider block">
+                  <div className="p-4 bg-slate-50 rounded-xl border border-slate-200/80">
+                    <span className="text-[10px] text-slate-500 uppercase font-bold tracking-wider block">
                       Break &amp; Pause Time
                     </span>
-                    <span className="font-mono text-2xl sm:text-3xl font-black text-amber-400 block mt-1">
+                    <span className="font-mono text-2xl sm:text-3xl font-black text-amber-700 block mt-1">
                       {activeTask.breakTime}
                     </span>
-                    <span className="text-[10px] text-amber-500/80 block mt-0.5">
+                    <span className="text-[10px] text-amber-600 block mt-0.5">
                       {isPausedState ? selectedBreakReason : "Isolated from Work"}
                     </span>
                   </div>
@@ -282,7 +286,7 @@ export default function JCMMechanicClocking() {
                     <button
                       type="button"
                       onClick={handleResume}
-                      className="py-2.5 px-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer shadow-md"
+                      className="py-2.5 px-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer"
                     >
                       <FaRedo className="w-3 h-3" /> Resume Work
                     </button>
@@ -290,7 +294,7 @@ export default function JCMMechanicClocking() {
                     <button
                       type="button"
                       onClick={() => setShowBreakModal(true)}
-                      className="py-2.5 px-3 bg-amber-600 hover:bg-amber-700 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer shadow-md"
+                      className="py-2.5 px-3 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer"
                     >
                       <FaPause className="w-3 h-3" /> Take Break
                     </button>
@@ -299,7 +303,7 @@ export default function JCMMechanicClocking() {
                   <button
                     type="button"
                     onClick={handleFinish}
-                    className="py-2.5 px-3 bg-primary hover:bg-primary-dark text-white font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer shadow-md"
+                    className="py-2.5 px-3 bg-primary hover:bg-primary-hover text-white font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer"
                   >
                     <FaCheckCircle className="w-3 h-3" /> Finish Task
                   </button>
@@ -307,23 +311,23 @@ export default function JCMMechanicClocking() {
                   <button
                     type="button"
                     onClick={() => setShowBreakModal(true)}
-                    className="py-2.5 px-3 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer col-span-2 sm:col-span-1"
+                    className="py-2.5 px-3 bg-slate-100 hover:bg-[#EFE9E7] border border-slate-200 text-slate-700 font-bold rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all cursor-pointer col-span-2 sm:col-span-1"
                   >
-                    <FaCoffee className="w-3 h-3 text-amber-400" /> Break Reasons
+                    <FaCoffee className="w-3 h-3 text-primary" /> Break Reasons
                   </button>
                 </div>
 
                 {/* Break Selection Modal / Subpanel */}
                 {showBreakModal && (
-                  <div className="p-4 bg-slate-800 rounded-xl border border-slate-700 space-y-3 animate-fadeIn">
+                  <div className="p-4 bg-slate-50 rounded-xl border border-slate-200 space-y-3 animate-fadeIn">
                     <div className="flex justify-between items-center text-xs">
-                      <span className="font-bold text-amber-300 flex items-center gap-1.5">
-                        <FaCoffee className="w-3.5 h-3.5" /> Select Reason for Work Pause:
+                      <span className="font-bold text-text-dark flex items-center gap-1.5">
+                        <FaCoffee className="w-3.5 h-3.5 text-primary" /> Select Reason for Work Pause:
                       </span>
                       <button
                         type="button"
                         onClick={() => setShowBreakModal(false)}
-                        className="text-slate-400 hover:text-white text-[11px] cursor-pointer"
+                        className="text-slate-500 hover:text-text-dark text-[11px] cursor-pointer"
                       >
                         ✕ Close
                       </button>
@@ -335,10 +339,10 @@ export default function JCMMechanicClocking() {
                           key={idx}
                           type="button"
                           onClick={() => handleToggleBreak(reason.label)}
-                          className="p-2 rounded-lg bg-slate-900 hover:bg-amber-950/60 border border-slate-700 hover:border-amber-500/50 text-left transition-all cursor-pointer text-xs"
+                          className="p-2 rounded-lg bg-white hover:bg-[#EFE9E7] border border-slate-200 hover:border-primary/40 text-left transition-all cursor-pointer text-xs"
                         >
                           <span className="text-base mr-1">{reason.icon}</span>
-                          <span className="font-semibold text-slate-200 text-[11px]">{reason.label}</span>
+                          <span className="font-semibold text-slate-700 text-[11px]">{reason.label}</span>
                         </button>
                       ))}
                     </div>
@@ -346,8 +350,8 @@ export default function JCMMechanicClocking() {
                 )}
 
                 {finishedNotification && (
-                  <div className="p-3 bg-emerald-950/90 border border-emerald-600/60 rounded-xl text-emerald-300 text-xs flex items-center gap-2 animate-fadeIn">
-                    <FaCheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
+                  <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-800 text-xs flex items-center gap-2 animate-fadeIn">
+                    <FaCheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
                     <span>
                       Task marked <strong>Completed</strong>! Active duration {activeTask.activeTime} logged to technician work history.
                     </span>
@@ -356,24 +360,24 @@ export default function JCMMechanicClocking() {
               </div>
 
               {/* Floating Bottom Bar Mockup Preview */}
-              <div className="p-4 bg-white rounded-2xl border border-slate-200/90 shadow-sm space-y-2">
+              <div className="p-4 bg-white rounded-2xl border border-slate-200/90 space-y-2">
                 <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
                   Global Persistent Clocking Bar (Appears across all app pages)
                 </span>
-                <div className="p-3 bg-slate-900 text-white rounded-xl flex items-center justify-between gap-3 text-xs">
+                <div className="p-3 bg-slate-50 text-text-dark rounded-xl border border-slate-200 flex items-center justify-between gap-3 text-xs">
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping shrink-0" />
+                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping shrink-0" />
                     <div className="min-w-0">
-                      <span className="font-bold text-primary-light">#{activeTask.jobCardNumber}</span>
-                      <span className="text-slate-400 text-[11px] truncate block sm:inline sm:ml-1.5">
+                      <span className="font-bold text-primary">#{activeTask.jobCardNumber}</span>
+                      <span className="text-slate-600 text-[11px] truncate block sm:inline sm:ml-1.5">
                         {activeTask.serviceName}
                       </span>
                     </div>
                   </div>
 
                   <div className="flex items-center gap-2 shrink-0">
-                    <span className="font-mono font-bold text-emerald-400 text-xs">{activeTask.activeTime}</span>
-                    <span className="text-[10px] bg-slate-800 border border-slate-700 px-2 py-0.5 rounded text-slate-300 font-semibold">
+                    <span className="font-mono font-bold text-emerald-700 text-xs">{activeTask.activeTime}</span>
+                    <span className="text-[10px] bg-white border border-slate-200 px-2 py-0.5 rounded text-slate-700 font-semibold">
                       1-Tap Break
                     </span>
                   </div>
@@ -383,7 +387,7 @@ export default function JCMMechanicClocking() {
 
             {/* Right Panel: Mechanic Productivity Matrix (5 Cols) */}
             <div className="lg:col-span-5 space-y-6">
-              <div className="bg-white border border-slate-200/90 p-5 sm:p-6 rounded-2xl space-y-4 shadow-sm">
+              <div className="bg-white border border-slate-200/90 p-5 sm:p-6 rounded-2xl space-y-4">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-3">
                   <div>
                     <h4 className="font-bold text-slate-900 text-sm">Mechanic Productivity Matrix</h4>
@@ -448,9 +452,9 @@ export default function JCMMechanicClocking() {
             return (
               <div
                 key={idx}
-                className="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-2xs hover:shadow-md transition-all space-y-3"
+                className="p-6 rounded-2xl bg-slate-50 border border-slate-200/90 hover:border-primary/35 transition-all space-y-3"
               >
-                <div className="w-12 h-12 rounded-xl bg-white border border-slate-200 text-primary flex items-center justify-center font-bold shadow-2xs">
+                <div className="w-12 h-12 rounded-xl bg-white border border-slate-200 text-primary flex items-center justify-center font-bold">
                   <Icon className="w-5 h-5" />
                 </div>
                 <h3 className="font-bold text-slate-900 text-base">{pillar.title}</h3>
