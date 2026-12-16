@@ -1,7 +1,7 @@
 import CAAccessFeature from "@/src/views/features/CAAccessFeature";
 
 export const metadata = {
-  title: "Garage CA Access & Accountant Portal Software | GarageSaarthi",
+  title: "Garage CA Access & Accountant Portal | GarageSaarthi",
   description:
     "Grant read-only accountant access to your garage financial reports, GSTR filing data, expense ledgers, and profit statements with GarageSaarthi CA portal.",
   keywords:
@@ -12,7 +12,7 @@ export const metadata = {
   robots: process.env.NEXT_PUBLIC_NO_INDEX === "true" ? "noindex, nofollow" : "index, follow",
   openGraph: {
     type: "website",
-    title: "Garage CA Access & Accountant Portal Software | GarageSaarthi",
+    title: "Garage CA Access & Accountant Portal | GarageSaarthi",
     description:
       "Grant read-only accountant access to your garage financial reports, GSTR filing data, expense ledgers, and profit statements with GarageSaarthi CA portal.",
     url: "https://www.garagesaarthi.com/features/ca-access/",
@@ -29,7 +29,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Garage CA Access & Accountant Portal Software | GarageSaarthi",
+    title: "Garage CA Access & Accountant Portal | GarageSaarthi",
     description:
       "Grant read-only accountant access to your garage financial reports, GSTR filing data, expense ledgers, and profit statements with GarageSaarthi CA portal.",
     images: ["https://www.garagesaarthi.com/garagesaarthi-ca-access-og.webp"],
@@ -60,14 +60,7 @@ const jsonLd = {
         "price": "0",
         "priceCurrency": "INR",
         "description": "7-day free trial available"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "1250",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
+      }
     },
     {
       "@type": "BreadcrumbList",

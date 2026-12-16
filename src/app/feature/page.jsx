@@ -1,7 +1,7 @@
 import Home from "@/src/views/Home";
 
 export const metadata = {
-  title: "GarageSaarthi Features | Digital Garage Management Tools India",
+  title: "GarageSaarthi Features | Digital Garage Software India",
   description:
     "Explore key features of GarageSaarthi — India's smart garage management platform. Digital job cards, GST billing, inventory tracking, WhatsApp alerts & more for auto workshops.",
   keywords:
