@@ -1,7 +1,7 @@
 import ReportsAnalyticsFeature from "@/src/views/features/ReportsAnalyticsFeature";
 
 export const metadata = {
-  title: "Garage Reports & Analytics Software | GarageSaarthi",
+  title: "Garage Reports & Workshop Performance Charts | GarageSaarthi",
   description:
     "Track daily workshop revenue trends, spare parts inventory turnover, technician labor productivity, and GST profit statements with GarageSaarthi analytics.",
   keywords:
@@ -12,7 +12,7 @@ export const metadata = {
   robots: process.env.NEXT_PUBLIC_NO_INDEX === "true" ? "noindex, nofollow" : "index, follow",
   openGraph: {
     type: "website",
-    title: "Garage Reports & Analytics Software | GarageSaarthi",
+    title: "Garage Reports & Workshop Performance Charts | GarageSaarthi",
     description:
       "Track daily workshop revenue trends, spare parts inventory turnover, technician labor productivity, and GST profit statements with GarageSaarthi analytics.",
     url: "https://www.garagesaarthi.com/features/reports/",
@@ -29,7 +29,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Garage Reports & Analytics Software | GarageSaarthi",
+    title: "Garage Reports & Workshop Performance Charts | GarageSaarthi",
     description:
       "Track daily workshop revenue trends, spare parts inventory turnover, technician labor productivity, and GST profit statements with GarageSaarthi analytics.",
     images: ["https://www.garagesaarthi.com/garagesaarthi-reports-analytics-og.webp"],
@@ -105,6 +105,14 @@ const jsonLd = {
           acceptedAnswer: {
             "@type": "Answer",
             text: "Yes. GSTR-1, GSTR-3B, and tax breakdown reports separate CGST, SGST, and IGST components accurately, making monthly CA tax filing simple.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What repair shop performance metrics can I track on the live dashboard?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GarageSaarthi Performance tracks expandable charts for Collections vs Expenses, Net Cash Flow, Billed Revenue, Net Profit, Paid vs Pending dues, Average Job Card Value, Workload by Staff, Expenses by Category, and Top Customers by Revenue.",
           },
         },
       ],

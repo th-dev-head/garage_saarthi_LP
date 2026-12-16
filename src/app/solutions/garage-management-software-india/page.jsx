@@ -1,9 +1,9 @@
 import GarageManagementSoftwareIndia from "@/src/views/solutions/GarageManagementSoftwareIndia";
 
 export const metadata = {
-  title: "Garage Management Software India | GarageSaarthi",
+  title: "Garage Management Software India | Job Cards & GST Billing",
   description:
-    "GarageSaarthi is garage management software built for Indian workshops. Manage job cards, GST billing, inventory, customers, staff and finances. Start a 7-day free trial.",
+    "All-in-one garage management software in India for job cards, GST billing, spare parts inventory, WhatsApp alerts & staff tracking. Start your 7-day free trial.",
   keywords:
     "garage management software free, free garage management software, garage management software india, garage software india, garage management system india, workshop management software india, workshop software india, garage erp software india, garage management app india",
   alternates: {

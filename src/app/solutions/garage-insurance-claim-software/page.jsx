@@ -1,7 +1,7 @@
 import GarageInsuranceClaimSoftware from "@/src/views/solutions/GarageInsuranceClaimSoftware";
 
 export const metadata = {
-  title: "Garage Insurance Claim Management Software India | Bodyshop & Cashless Claims | GarageSaarthi",
+  title: "Garage Insurance Claim Software India | GarageSaarthi",
   description:
     "Automate accidental job cards, surveyor estimates, IRDAI depreciation calculation, and cashless insurance reimbursement tracking for auto workshops in India.",
   keywords:

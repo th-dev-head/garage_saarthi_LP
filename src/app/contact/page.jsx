@@ -1,7 +1,7 @@
 import Home from "@/src/views/Home";
 
 export const metadata = {
-  title: "Book a Free Demo – GarageSaarthi | Garage Management Software India",
+  title: "Book a Free Demo – GarageSaarthi Software India",
   description:
     "Book a free demo of GarageSaarthi and see how our garage management software transforms your workshop. Talk to our team today – no commitment required.",
   keywords:

@@ -1,7 +1,7 @@
 import GarageGatePassSoftware from "@/src/views/solutions/GarageGatePassSoftware";
 
 export const metadata = {
-  title: "Garage Gate Pass Software & Vehicle Release Verification App | GarageSaarthi",
+  title: "Garage Gate Pass & QR Exit App India | GarageSaarthi",
   description:
     "QR-code enabled garage gate pass software for auto repair shops & workshops in India. Zero unauthorized vehicle exits, unpaid bill prevention, thermal slip printing, and mobile guard QR scanning.",
   keywords:

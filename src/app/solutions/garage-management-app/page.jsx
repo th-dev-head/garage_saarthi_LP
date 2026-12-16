@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is a garage management app?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A garage management app is a specialized mobile application that helps workshop owners manage vehicle entries, log diagnostic complaints, assign duties to mechanics, track spare parts stock, create estimates, and send automated service alerts from their mobile device."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Which app can I use to manage my garage?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "You can use GarageSaarthi, which is a leading cloud-based garage management application designed specifically for multi-brand workshops, car detailing businesses, and independent bike garages in India."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I create job cards from the GarageSaarthi app?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. You can create digital job cards in under 60 seconds on any web browser, Android, or iOS mobile app. Add vehicle plates, note fuel levels, and record complaints easily."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I manage customers and vehicles from the app?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. GarageSaarthi maintains a secure and lifetime customer registry alongside complete vehicle service logs and job histories."
+                      }
+                }
+          ]
+    }
   ],
 };
 

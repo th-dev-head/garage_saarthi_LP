@@ -1,7 +1,7 @@
 import InventoryManagementFeature from "@/src/views/features/InventoryManagementFeature";
 
 export const metadata = {
-  title: "Garage Spare Parts, Godown & Inventory Management Software | GarageSaarthi",
+  title: "Spare Parts & Godown Inventory Software | GarageSaarthi",
   description:
     "All-in-one spare parts, godown warehouse & inventory management software for auto repair workshops & garages in India. Real-time stock deduction, godown-to-shop stock transfers, low-stock alerts, barcode lookup, and vendor purchase logs.",
   keywords:

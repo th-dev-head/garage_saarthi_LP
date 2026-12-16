@@ -1,7 +1,7 @@
 import CounterSalesFeature from "@/src/views/features/CounterSalesFeature";
 
 export const metadata = {
-  title: "Garage Counter Sales & Spare Parts POS Billing Software | GarageSaarthi",
+  title: "Garage Counter Sales & POS Billing | GarageSaarthi",
   description:
     "All-in-one counter sales and POS billing software for auto repair shops & spare parts retailers in India. Fast GST invoicing, instant inventory deduction, barcode scanning, and WhatsApp bills.",
   keywords:

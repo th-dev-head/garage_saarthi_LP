@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is auto repair shop software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Auto repair shop software is a specialized digital platform that helps garage owners manage vehicle check-in procedures, allocate mechanics, maintain spare parts stock, create estimates, print GST bills, track service histories, and follow up on client bookings."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What does auto repair software help manage?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "It manages the complete automotive repair lifecycle: registering vehicles, tracking spare components issued to job sheets, organizing labor bill items, generating professional invoices, and scheduling future service alerts."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi create digital job cards?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can create digital job cards in under 60 seconds on any web browser, Android, or iOS mobile app. Track diagnostic complaints, allocate workers, and attach spare parts."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Does GarageSaarthi support GST billing for auto repair shops?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. The platform provides localized GST invoicing setups. Generate tax bills with proper CGST/SGST details, parts/labor splits, and custom bill series."
+                      }
+                }
+          ]
+    }
   ],
 };
 

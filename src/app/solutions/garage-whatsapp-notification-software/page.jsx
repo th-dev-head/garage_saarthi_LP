@@ -1,9 +1,9 @@
 import GarageWhatsAppNotificationSoftware from "@/src/views/solutions/GarageWhatsAppNotificationSoftware";
 
 export const metadata = {
-  title: "Garage WhatsApp Notification Software | GarageSaarthi",
+  title: "WhatsApp Garage Software – Repair Status Updates | Free Demo",
   description:
-    "Send WhatsApp service reminders, service due alerts and customer notifications with GarageSaarthi. Automate garage follow-ups and stay connected with customers.",
+    "Send automated vehicle repair status updates, job card alerts, GST invoice PDFs & service reminders on WhatsApp directly from your workshop. Try free for 7 days.",
   alternates: {
     canonical: "https://www.garagesaarthi.com/solutions/garage-whatsapp-notification-software/",
   },
@@ -89,6 +89,43 @@ const jsonLd = {
         "bestRating": "5",
         "worstRating": "1"
       },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is garage WhatsApp notification software?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Garage WhatsApp notification software is a digital tool built to help automotive workshops, car garages, and bike repair centers log customer maintenance schedules and send periodic service reminders, updates, and follow-ups through WhatsApp.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can GarageSaarthi send WhatsApp service reminders to customers?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. GarageSaarthi lets you track upcoming service due dates based on previous repair records and trigger pre-configured WhatsApp alerts to customers directly from the service reminder panel.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How do WhatsApp service reminders work in GarageSaarthi?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "First, customer and vehicle details are logged and periodic maintenance dates are set. When an alert becomes due, advisors select a message template and click send to deliver the notification to the customer's WhatsApp.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can car and bike workshops use GarageSaarthi for customer follow-ups?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. The software is designed for multi-brand car workshops and bike garages in India to manage repair follow-ups, denting quotes, and periodic service reminders.",
+          },
+        },
+      ],
     },
   ],
 };

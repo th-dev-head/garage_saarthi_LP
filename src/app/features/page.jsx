@@ -1,7 +1,7 @@
 import FeaturesPage from "@/src/views/FeaturesPage";
 
 export const metadata = {
-  title: "Features – GarageSaarthi | Job Cards, GST Billing, Inventory & More",
+  title: "GarageSaarthi Features – Job Cards, Billing & More",
   description:
     "Discover all GarageSaarthi features: digital job cards, GST-compliant billing, spare parts inventory, WhatsApp notifications, staff payroll, CRM & multi-branch management for Indian workshops.",
   keywords:

@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is car workshop software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Car workshop software is a digital system built to help auto repair shops, car service centers, and independent garages manage daily operations including digital job cards, customer details, vehicle records, spare parts inventory, GST billing, and automated service reminders."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Which software can I use to manage my car workshop?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A workshop owner should look for software built specifically for automotive repair workflows rather than generic billing or accounting tools. GarageSaarthi integrates check-ins, job progress tracking, stock registers, and payroll inside one unified cloud dashboard."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi create digital job cards for cars?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can generate detailed digital job cards on your desktop browser, Android, or iOS mobile app, adding customer complaints, vehicle details, and repair tasks."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I maintain vehicle service history in GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Every invoice and job card is linked to a permanent vehicle profile, creating a chronological service history ledger that you can check anytime."
+                      }
+                }
+          ]
+    }
   ],
 };
 

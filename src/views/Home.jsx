@@ -24,7 +24,7 @@ const Home = () => {
     <PageLayout className="bg-white">
       <Hero />
       <DashboardFeatures />
-      <DemoVideoSection />
+      {/* <DemoVideoSection /> */}
       <IndustrialBenefits />
       <DigitalOperations />
       <SmartDashboard />

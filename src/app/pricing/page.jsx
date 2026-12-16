@@ -1,7 +1,7 @@
 import PricingPage from "@/src/views/PricingPage";
 
 export const metadata = {
-  title: "GarageSaarthi Pricing Plans | Start Your 7-Day Free Trial Today!",
+  title: "GarageSaarthi Pricing Plans | 7-Day Free Trial",
   description:
     "Explore affordable garage management software pricing plans starting at best rates for Indian auto workshops. Get GST billing, digital job cards & WhatsApp alerts.",
   keywords:

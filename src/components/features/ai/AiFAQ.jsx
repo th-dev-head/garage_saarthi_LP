@@ -28,6 +28,16 @@ export default function AiFAQ() {
       answer:
         "Yes. The AI Assistant works inside the authenticated GarageSaarthi web application across desktop, tablet, and mobile screens.",
     },
+    {
+      question: "How does the AI Parts Finder identify spare parts from a photo?",
+      answer:
+        "Upload a photo of any spare part or search by Make, Model, Year, and Variant. GarageSaarthi AI identifies the part name, category, estimated INR price range, and matches available options from your workshop inventory.",
+    },
+    {
+      question: "Can I build custom workshop reports and export them to PDF or Excel with AI?",
+      answer:
+        "Yes. In the AI Reports tab you can select sections like Revenue & Expenses, Profit Analysis, Job Card Summary, Top Customers, Inventory Summary, and Employee Performance, preview the report, and export it to PDF or Excel in one click.",
+    },
   ];
 
   return (

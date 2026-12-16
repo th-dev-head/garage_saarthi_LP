@@ -84,6 +84,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage customer engagement software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage customer engagement software is a centralized digital system that helps auto workshops, car garages, and bike service centers manage customer relationships, communications, reminders, and follow-ups. It brings vehicle records and history into one database to support repeat service visits."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "How can GarageSaarthi help garages stay connected with customers?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "GarageSaarthi keeps customer and vehicle profiles in sync. When services are completed, upcoming alerts are logged. You can review customer logs, schedule follow-up notes, and send WhatsApp reminder notifications in one click."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi send service reminders to customers?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. You can track periodic service due dates and send pre-designed WhatsApp alerts to customers. This structured process keeps vehicle owners informed without manual tracking on paper registers."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Does GarageSaarthi have a garage CRM?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, our Garage CRM lets you track new walk-ins, phone bookings, and internet leads. You can configure follow-up dates and tasks to convert inquiries into active workshop job cards."
+                      }
+                }
+          ]
+    }
   ],
 };
 

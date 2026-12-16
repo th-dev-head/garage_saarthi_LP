@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage reports software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage reports software is a management information system (MIS) that organizes daily workshop transactions (invoices, inventory movements, attendance sheets, payments) into structured business reports."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What reports can I view in GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "You can view daily sales billing, counter spare parts sales logs, inventory audits, expense summaries, staff attendance checkins, and branch comparisons."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi show garage sales reports?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. GarageSaarthi compiles daily, weekly, and monthly invoice listings, along with collections categorized by payment modes."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I track garage revenue and profit?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can track overall workshop collections and expenses centrally to evaluate financial health parameters."
+                      }
+                }
+          ]
+    }
   ],
 };
 

@@ -1,9 +1,9 @@
 import CarGarageSoftware from "@/src/views/solutions/CarGarageSoftware";
 
 export const metadata = {
-  title: "Car Garage Management Software in India | GarageSaarthi",
+  title: "Car Garage Software India – Job Cards & Billing | Free Trial",
   description:
-    "Manage job cards, car service history, inventory, billing, customers, staff and service alerts with GarageSaarthi car garage management software.",
+    "Run your car garage smarter with digital job cards, spare parts inventory, GST billing, WhatsApp service updates & mechanic tracking. Book a free demo.",
   keywords:
     "car garage management software, auto repair shop software, automobile workshop software, garage management software, vehicle workshop software, workshop management software, garage management system, car garage software India",
   alternates: {

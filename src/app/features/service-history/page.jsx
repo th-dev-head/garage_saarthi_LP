@@ -1,7 +1,7 @@
 import VehicleServiceHistoryFeature from "@/src/views/features/VehicleServiceHistoryFeature";
 
 export const metadata = {
-  title: "Garage Service History Tracking Software for Auto Repair Shops | GarageSaarthi",
+  title: "Vehicle Service History Tracking | GarageSaarthi",
   description:
     "Track vehicle service, repair, and maintenance records digitally with GarageSaarthi workshop software. Manage customer vehicle history databases, odometer logs, and details on cloud.",
   keywords:

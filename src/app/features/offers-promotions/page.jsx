@@ -1,7 +1,7 @@
 import GarageMarketingSoftware from "@/src/views/solutions/GarageMarketingSoftware";
 
 export const metadata = {
-  title: "Workshop Offers & Promotions Marketing Software | GarageSaarthi",
+  title: "Garage Offers & Promotions Marketing | GarageSaarthi",
   description:
     "Design and distribute custom discount coupons, loyalty programs, and promotional campaigns via SMS and WhatsApp notifications with GarageSaarthi.",
   keywords:

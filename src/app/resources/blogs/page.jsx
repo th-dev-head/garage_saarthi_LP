@@ -1,7 +1,7 @@
 import BlogsListView from "@/src/views/resources/BlogsListView";
 
 export const metadata = {
-  title: "Garage Management Blog & Workshop Growth Articles | GarageSaarthi",
+  title: "Garage Management Blog & Growth Guides | GarageSaarthi",
   description:
     "Expert articles on auto repair shop management, pricing strategies, mechanic productivity, job card workflows, and spare parts inventory control.",
   keywords:

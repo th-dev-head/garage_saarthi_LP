@@ -1,7 +1,7 @@
 import ResourcesHubView from "@/src/views/resources/ResourcesHubView";
 
 export const metadata = {
-  title: "Automotive Workshop Resources, Free Tools & Guides | GarageSaarthi",
+  title: "Workshop Resources, Calculators & Guides | GarageSaarthi",
   description:
     "Free practical guides, profit margin calculators, vehicle inspection checklists, and job card templates designed for auto repair garages and workshop managers.",
   keywords:

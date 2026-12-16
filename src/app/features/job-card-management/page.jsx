@@ -1,7 +1,7 @@
 import JobCardManagementFeature from "@/src/views/features/JobCardManagementFeature";
 
 export const metadata = {
-  title: "Digital Job Card & Mechanic Time Tracking Software | GarageSaarthi",
+  title: "Digital Job Card & Time Tracking | GarageSaarthi",
   description:
     "All-in-one digital job card and mechanic time tracking software for auto workshops in India. Live task stopwatch, work & break clocking, WhatsApp estimates, and auto invoice conversion.",
   keywords:

@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage finance management software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage finance management software is a specialized digital system built to help automotive workshops, bike repair shops, and EV service outlets track daily income, operating expenses, customer invoice payments, active loans, and overall business collections under a single cloud dashboard."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi track garage income and expenses?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Our Finance module provides direct features to log daily workshop income (from service packages, vehicle repairs, and spare part bills) alongside daily operating expenses."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I record workshop expenses in GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can easily log recurring workshop expenses, including utility bills, rent, machinery upkeep costs, staff commissions, salaries, and wholesale spare parts purchases."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Does GarageSaarthi help track garage payments?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Every invoice created has its payment status tracked. You can view pending customer balances, outstanding supplier dues, and log payment modes like Cash, Card, UPI, or Bank Transfer."
+                      }
+                }
+          ]
+    }
   ],
 };
 

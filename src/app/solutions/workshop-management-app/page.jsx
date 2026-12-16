@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is a workshop management app?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A workshop management app is a mobile application that helps automotive service center owners digitize their operations. It provides features for creating digital job sheets, tracking diagnostic checklists, managing mechanic commissions, auditing inventory, and sending client notifications."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Which app can I use to manage my garage?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "You can use the GarageSaarthi mobile app, which is live on the Google Play Store and provides complete cloud-synchronized tools for independent garages, car detailing spas, and bike workshops in India."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I manage job cards from the GarageSaarthi app?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Create job cards, log vehicle complaints, add parts/labor, and update progress states from Pending to In Progress directly on the shop floor."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I manage workshop inventory from my mobile?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. GarageSaarthi gives you visibility over stock counts, parts catalog logs, and tracks parts consumption against active job cards."
+                      }
+                }
+          ]
+    }
   ],
 };
 

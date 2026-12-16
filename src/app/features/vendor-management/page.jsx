@@ -1,7 +1,7 @@
 import VendorManagementFeature from "@/src/views/features/VendorManagementFeature";
 
 export const metadata = {
-  title: "Vendor & Supplier Management Software for Garages | GarageSaarthi",
+  title: "Garage Vendor & Supplier Management | GarageSaarthi",
   description:
     "Manage spare parts suppliers, purchase bills, payment ledgers, vendor outstanding balances, and export PDF/Excel statements with GarageSaarthi.",
   keywords:

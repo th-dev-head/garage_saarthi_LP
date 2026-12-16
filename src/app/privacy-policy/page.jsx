@@ -1,7 +1,7 @@
 import PrivacyPolicy from "@/src/views/PrivacyPolicy";
 
 export const metadata = {
-  title: "Privacy Policy – GarageSaarthi | Data Protection & User Privacy",
+  title: "Privacy Policy – Data Protection | GarageSaarthi",
   description:
     "Read GarageSaarthi's privacy policy. Learn how we collect, use and protect your data on our garage management platform.",
   keywords: "GarageSaarthi privacy policy, garage software data policy, user data protection India",

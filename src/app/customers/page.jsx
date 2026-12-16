@@ -1,7 +1,7 @@
 import CustomersPage from "@/src/views/CustomersPage";
 
 export const metadata = {
-  title: "GarageSaarthi Customer Stories & Reviews | Real Workshop Results",
+  title: "GarageSaarthi Customer Stories & Workshop Reviews",
   description:
     "Discover how Indian automobile workshops, bike service centers, and detailing studios streamline job cards, plug spare part leakage, and boost revenue with GarageSaarthi.",
   keywords:

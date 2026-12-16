@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage CRM software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage CRM software is customer relationship management software designed specifically for automotive workshops. It organizes leads, customer records, follow-ups, and vehicle histories inside a unified digital platform."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Why does a garage need CRM software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "A dedicated CRM helps garage owners track customer enquiries, schedule call backs, organize vehicle records, maintain service histories, and send service alerts for customer retention."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi manage garage leads?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. You can save incoming enquiries, phone calls, or walk-ins, log complaints, set call dates, and track conversion statuses on the dashboard."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I store customer records in GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Keep customer profiles, contact numbers, and invoice histories synchronized in a secure cloud database."
+                      }
+                }
+          ]
+    }
   ],
 };
 

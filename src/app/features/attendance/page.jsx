@@ -1,7 +1,7 @@
 import GarageAttendanceSoftware from "@/src/views/solutions/GarageAttendanceSoftware";
 
 export const metadata = {
-  title: "Garage Attendance Management Software for Workshops | GarageSaarthi",
+  title: "Garage Staff Attendance Software | GarageSaarthi",
   description:
     "Track mechanic and workshop staff attendance digitally with GarageSaarthi. Live camera selfie punch-in/out, anti-proxy verification, leaves, and mechanic work hours from one platform.",
   keywords:

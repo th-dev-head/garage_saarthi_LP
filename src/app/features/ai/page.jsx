@@ -1,9 +1,9 @@
 import AiGarageManagementView from "@/src/views/features/AiGarageManagementView";
 
 export const metadata = {
-  title: "AI Garage Management Software | GarageSaarthi",
+  title: "AI Garage Assistant, Parts Finder & Reports | GarageSaarthi",
   description:
-    "Ask questions about your workshop's live job cards, revenue, pending dues, spare parts stock, customers, and staff with GarageSaarthi's read-only AI Assistant.",
+    "Ask questions over live job cards & dues, identify spare parts by photo or Make/Model, build custom PDF/Excel business reports, and follow automotive news in GarageSaarthi AI.",
   keywords:
     "AI garage management software, AI for garage management, AI assistant for auto repair shops, conversational workshop reporting, GarageSaarthi AI Copilot, AI spare parts finder garage, car part photo identification AI, AI workshop report builder PDF Excel, automotive news hub for garages, AI garage credits wallet",
   alternates: {
@@ -87,6 +87,22 @@ const jsonLd = {
           acceptedAnswer: {
             "@type": "Answer",
             text: "Every request is authenticated server-side and scoped strictly to your own garage's company and branch context. One workshop can never query or view another workshop's records.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does the AI Parts Finder identify spare parts from a photo?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Upload a photo of any spare part or search by Make, Model, Year, and Variant. GarageSaarthi AI identifies the part name, category, estimated INR price range, and matches available options from your workshop inventory.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I build custom workshop reports and export them to PDF or Excel with AI?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. In the AI Reports tab you can select sections like Revenue & Expenses, Profit Analysis, Job Card Summary, Top Customers, Inventory Summary, and Employee Performance, preview the report, and export it to PDF or Excel in one click.",
           },
         },
       ],

@@ -3,7 +3,7 @@ import GarageAppointmentSoftware from "@/src/views/solutions/GarageAppointmentSo
 export const metadata = {
   title: "Garage Appointment & Pickup-Drop Software | GarageSaarthi",
   description:
-    "End-to-end appointment scheduling, doorstep vehicle pickup & delivery logistics, and driver Google Maps navigation software for auto workshops & car garages in India.",
+    "Garage appointment software for service slot scheduling, doorstep pickup & drop, driver Google Maps navigation & WhatsApp confirmations in India. Free 7-day trial.",
   keywords:
     "garage appointment software, workshop booking system, car service pickup drop software, auto repair appointment booking app, garage appointment scheduling India, mechanic pickup and drop app, doorstep vehicle repair booking, workshop calendar management software, car garage booking software, online garage appointment system",
   alternates: {
@@ -82,11 +82,43 @@ const jsonLd = {
           name: "Solutions",
           item: "https://www.garagesaarthi.com/solutions",
         },
+        { "@type": "ListItem", position: 3, name: "Garage Appointment Software", item: "https://www.garagesaarthi.com/solutions/garage-appointment-software" },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
         {
-          "@type": "ListItem",
-          position: 3,
-          name: "Garage Appointment Software",
-          item: "https://www.garagesaarthi.com/solutions/garage-appointment-software",
+          "@type": "Question",
+          name: "What is GarageSaarthi Appointment & Pickup-Drop Software?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "It is a specialized solution designed for Indian automotive garages to schedule service appointments, manage doorstep vehicle collections and returns, dispatch drivers with Google Maps navigation, and convert bookings into job cards in 1-click.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does driver navigation work for doorstep vehicle pickups?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "When recording a pickup address, GarageSaarthi automatically generates a direct Google Maps link. The assigned driver can tap the link on their mobile to get live, turn-by-turn driving directions to the customer's exact location.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does the system automatically notify customers on WhatsApp?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes! When a booking is created or updated, GarageSaarthi automatically sends a WhatsApp confirmation message with the date, time slot, and assigned driver details.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can appointments be converted to job cards without retyping?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. When the vehicle arrives at the workshop, click 'Convert to Job Card' to instantly transfer all customer, vehicle, and complaint details into an active digital repair order.",
+          },
         },
       ],
     },

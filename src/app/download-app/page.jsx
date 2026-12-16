@@ -1,7 +1,7 @@
 import Home from "@/src/views/Home";
 
 export const metadata = {
-  title: "Download GarageSaarthi App | Garage Management App for Android & iOS",
+  title: "Download GarageSaarthi App for Android & iOS",
   description:
     "Download the GarageSaarthi app on Android and iOS. Manage your auto workshop on the go — job cards, billing, WhatsApp alerts & inventory from your smartphone.",
   keywords:

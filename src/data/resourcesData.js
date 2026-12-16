@@ -25,9 +25,9 @@ export const BLOGS_DATA = [
     },
     excerpt:
       "Master the math behind auto repair shop profitability. Learn how to calculate parts markup, technician effective labour rate, overhead absorption, and target 25%+ net margins.",
-    seoTitle: "How to Calculate Auto Repair Workshop Profit Margins | GarageSaarthi",
+    seoTitle: "How to Calculate Garage Profit Margin & Parts Markup (Guide)",
     seoDescription:
-      "Practical guide for car garage and auto repair workshop owners to calculate gross profit margin, parts markup percentage, technician labour efficiency, and net profit.",
+      "Step-by-step formula to calculate auto repair shop profit margin, spare parts markup, labour rate & net profit—plus a free calculator. Read the full guide.",
     keywords: [
       "garage profit margin",
       "auto repair shop markup",
@@ -404,7 +404,7 @@ export const TEMPLATES_DATA = [
     format: "PDF & Printable Format",
     fileSize: "245 KB",
     downloadsCount: "2,400+",
-    seoTitle: "40-Point Vehicle Inspection Checklist PDF Free Download | GarageSaarthi",
+    seoTitle: "40-Point Vehicle Inspection Checklist PDF (Free Download)",
     seoDescription:
       "Download free 40-point car inspection checklist for auto repair garages. Professional vehicle intake format covering brakes, tyres, engine bay, and underbody.",
     keyCheckpoints: [
@@ -427,7 +427,7 @@ export const TEMPLATES_DATA = [
     format: "Printable PDF & Excel Sheet",
     fileSize: "310 KB",
     downloadsCount: "3,800+",
-    seoTitle: "Automotive Workshop Job Card Template (PDF & Excel) | GarageSaarthi",
+    seoTitle: "Vehicle Job Card Template PDF & Excel (Free Download)",
     seoDescription:
       "Download free professional car repair job card template. Comprehensive vehicle work order format with damage diagram, parts list, and customer estimate consent.",
     keyCheckpoints: [

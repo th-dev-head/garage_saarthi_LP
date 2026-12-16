@@ -1,7 +1,7 @@
 import GarageJobCards from "@/src/views/solutions/GarageJobCards";
 
 export const metadata = {
-  title: "Garage Job Card & Mechanic Time Tracking Software | GarageSaarthi",
+  title: "Garage Job Card Software India | GarageSaarthi",
   description:
     "Create digital job cards, manage repair work orders, and track live mechanic labour & break hours with GarageSaarthi. Built for car, bike and automotive workshops in India.",
   keywords:
@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage job card software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage job card software is a digital tool that replaces physical job sheets, cardboard registers, and paper checklists with organized digital repair orders. It tracks vehicle conditions, customer complaints, mechanic tasks, and parts used."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What information can be added to a garage job card?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "You can log customer contact information, vehicle model/number, fuel level indicators, complaints, mechanic assignments, spare parts issued, labor service items, estimate values, and delivery dates."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I create digital job cards with GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. You can generate digital job cards on-the-go from any laptop web browser or our mobile app (Android & iOS), then share a copy with the customer via WhatsApp."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi be used as workshop job card software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. GarageSaarthi is designed specifically to map standard workshop workflows for car, motorcycle, EV, and commercial auto service centers."
+                      }
+                }
+          ]
+    }
   ],
 };
 
