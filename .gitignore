@@ -28,8 +28,6 @@ init
 out/
 
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Local docs
