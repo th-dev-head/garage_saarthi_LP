@@ -5,9 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "next dev --webpack -p 5173",
+    "prebuild": "npm run seo:check",
     "build": "next build --webpack && node scripts/postbuild.js",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "seo:check": "node scripts/seo-audit.js"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

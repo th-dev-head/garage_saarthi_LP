@@ -75,14 +75,7 @@ const jsonLd = {
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
       "description": "Manage customer follow-ups, service reminders, notifications, offers and garage relationships with GarageSaarthi customer engagement software.",
-      "url": "https://www.garagesaarthi.com/solutions/garage-customer-engagement-software",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "1250",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
+      "url": "https://www.garagesaarthi.com/solutions/garage-customer-engagement-software"
     },
 
     {

@@ -1,7 +1,7 @@
 import UserManagementFeature from "@/src/views/features/UserManagementFeature";
 
 export const metadata = {
-  title: "Role-Based Access Control Software for Garages | GarageSaarthi",
+  title: "Role-Based Access Control for Garages | GarageSaarthi",
   description:
     "Protect your workshop's sensitive financial data. Set role-based access configurations for admin managers, cashiers, technicians, and mechanics.",
   keywords:
@@ -12,7 +12,7 @@ export const metadata = {
   robots: process.env.NEXT_PUBLIC_NO_INDEX === "true" ? "noindex, nofollow" : "index, follow",
   openGraph: {
     type: "website",
-    title: "Role-Based Access Control Software for Garages | GarageSaarthi",
+    title: "Role-Based Access Control for Garages | GarageSaarthi",
     description:
       "Protect your workshop's sensitive financial data. Set role-based access configurations for admin managers, cashiers, technicians, and mechanics.",
     url: "https://www.garagesaarthi.com/features/role-based-access/",
@@ -29,7 +29,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Role-Based Access Control Software for Garages | GarageSaarthi",
+    title: "Role-Based Access Control for Garages | GarageSaarthi",
     description:
       "Protect your workshop's sensitive financial data. Set role-based access configurations for admin managers, cashiers, technicians, and mechanics.",
     images: ["https://www.garagesaarthi.com/garage-staff-management-software-og.webp"],
@@ -60,14 +60,7 @@ const jsonLd = {
         "price": "0",
         "priceCurrency": "INR",
         "description": "7-day free trial available"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "1250",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
+      }
     },
     {
       "@type": "BreadcrumbList",

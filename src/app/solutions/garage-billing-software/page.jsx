@@ -1,7 +1,7 @@
 import GarageBillingSoftware from "@/src/views/solutions/GarageBillingSoftware";
 
 export const metadata = {
-  title: "Garage Billing Software & Workshop Billing App | GarageSaarthi",
+  title: "Garage Billing & GST Invoicing App India | GarageSaarthi",
   description:
     "Create GST invoices, manage garage billing, track payments and connect job cards with billing using GarageSaarthi. Start your 7-day free trial.",
   keywords:
@@ -83,14 +83,7 @@ const jsonLd = {
         "price": "0",
         "priceCurrency": "INR",
         "description": "7-day free trial available"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "1250",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
+      }
     },
     {
       "@type": "FAQPage",
