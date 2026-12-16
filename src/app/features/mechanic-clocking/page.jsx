@@ -1,7 +1,7 @@
 import MechanicClockingFeature from "@/src/views/features/MechanicClockingFeature";
 
 export const metadata = {
-  title: "Mechanic Clocking & Labor Time Tracking Software | GarageSaarthi",
+  title: "Mechanic Clocking & Labor Tracking | GarageSaarthi",
   description:
     "Track mechanic hours, bay productivity, estimated vs actual labor times, and parts-waiting pauses in real time with GarageSaarthi.",
   keywords:

@@ -37,7 +37,7 @@ export default function GApHero() {
             Garage Appointment Software to <GradientUnderline>Streamline Bookings</GradientUnderline> & Doorstep Pickups
           </h1>
           <p className="text-slate-300 text-sm md:text-base leading-relaxed mb-8 max-w-2xl mx-auto">
-            Organize service slot scheduling, driver Google Maps navigation, doorstep vehicle delivery, and WhatsApp confirmations. Built specifically for automotive garages, car workshops, and bike service centers in India.
+            Garage appointment software to organize service slot scheduling, driver Google Maps navigation, doorstep vehicle delivery, and WhatsApp confirmations. Built specifically for automotive garages, car workshops, and bike service centers in India.
           </p>
 
           <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center items-center w-full sm:w-auto">

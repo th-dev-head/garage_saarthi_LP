@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage attendance software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage attendance software is a specialized shift and check-in tracker built to help automotive workshops, car garages, and bike repair centers log daily employee check-ins, record working hours, monitor leave logs, and keep staff lists organized online."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I track mechanic attendance with GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can record check-in times and active status parameters for mechanics, helpers, and technician profiles."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Is GarageSaarthi suitable for workshop employee attendance?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. You can manage shifts for managers, service advisors, helpers, and cleaners."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I manage attendance and leave in GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can track daily shifts alongside leave balance logs, sick leaves, and present/absent ratios in our integrated dashboard."
+                      }
+                }
+          ]
+    }
   ],
 };
 

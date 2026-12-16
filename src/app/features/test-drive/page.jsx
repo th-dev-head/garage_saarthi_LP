@@ -1,7 +1,7 @@
 import TestDriveFeature from "@/src/views/features/TestDriveFeature";
 
 export const metadata = {
-  title: "Garage Test Drive & Road Test Management Software | GarageSaarthi",
+  title: "Garage Test Drive Management App | GarageSaarthi",
   description:
     "Digital test drive management software for automobile workshops in India. Log odometer kilometers, fuel levels, mark vehicle body scratches on 2D diagrams, and capture digital driver signatures.",
   keywords:

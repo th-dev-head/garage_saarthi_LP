@@ -622,6 +622,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/resources/blogs/rank-car-garage-number-1-google-maps-india/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/resources/tools/`,
       lastModified,
       changeFrequency: "monthly",

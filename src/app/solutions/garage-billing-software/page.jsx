@@ -92,6 +92,43 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is garage billing software?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Garage billing software is a digital invoicing system designed for vehicle workshops to separate labor and spare parts lines, automatically manage GST calculations, and link billing directly with job cards.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does GarageSaarthi support GST billing?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. GarageSaarthi compiles SGST, CGST, and IGST tax splits automatically, handles HSN tax rate codes, and compiles professional tax invoice reports.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does GarageSaarthi support split payments?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes, you can split payments across cash, UPI, cards, and bank transactions, log payments centrally, and track cash register details.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I create invoice quotes or estimates?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Create customized service quotes and convert them into final invoices with a single click.",
+          },
+        },
+      ],
+    },
   ],
 };
 

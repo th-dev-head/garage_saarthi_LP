@@ -1,7 +1,7 @@
 import GaragePayrollSoftware from "@/src/views/solutions/GaragePayrollSoftware";
 
 export const metadata = {
-  title: "Garage Payroll & Mechanic Salary Management Software | GarageSaarthi",
+  title: "Garage Payroll & Mechanic Salary | GarageSaarthi",
   description:
     "Automate mechanic salaries, labor commission payouts, salary advances, and monthly wage slips with GarageSaarthi payroll management software.",
   keywords:

@@ -1,7 +1,7 @@
 import MultiBranchGarageSoftware from "@/src/views/solutions/MultiBranchGarageSoftware";
 
 export const metadata = {
-  title: "Multi-Branch Garage & Workshop Management Software | GarageSaarthi",
+  title: "Multi-Branch Garage Software | GarageSaarthi",
   description:
     "Manage inventory, employee permissions, billing operations, and consolidated sales dashboards across multiple workshop branch locations with GarageSaarthi.",
   keywords:

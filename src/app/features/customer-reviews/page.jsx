@@ -1,7 +1,7 @@
 import CustomerReviewsFeature from "@/src/views/features/CustomerReviewsFeature";
 
 export const metadata = {
-  title: "Automated Garage Google Review Collection Software | GarageSaarthi",
+  title: "Garage Google Review Collection | GarageSaarthi",
   description:
     "Turn happy customers into Google 5-star reviews automatically. Send WhatsApp feedback links post-invoice, shield negative ratings, and rank #1 in local workshop searches.",
   keywords:

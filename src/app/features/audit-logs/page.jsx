@@ -1,7 +1,7 @@
 import AuditLogsFeature from "@/src/views/features/AuditLogsFeature";
 
 export const metadata = {
-  title: "Workshop Audit Logs & Activity Tracking Software | GarageSaarthi",
+  title: "Workshop Audit Logs & Activity History | GarageSaarthi",
   description:
     "Track every create, update, and delete action in your garage with user attribution, IP/location details, field-level before-and-after change tracking, filters, and export.",
   keywords:

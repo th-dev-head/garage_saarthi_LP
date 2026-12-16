@@ -1,7 +1,7 @@
 import FinanceManagementFeature from "@/src/views/features/FinanceManagementFeature";
 
 export const metadata = {
-  title: "Garage Finance Management & Cash Flow Accounting Software | GarageSaarthi",
+  title: "Garage Finance & Cash Flow Software | GarageSaarthi",
   description:
     "Track daily workshop revenue, counter cash, UPI settlements, vendor credit dues, mechanic commissions, and real-time net profit margins with GarageSaarthi.",
   keywords:

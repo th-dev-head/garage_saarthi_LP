@@ -1,7 +1,7 @@
 import BayManagementFeature from "@/src/views/features/BayManagementFeature";
 
 export const metadata = {
-  title: "Garage Bay Management Software & Workshop Bay Manager | GarageSaarthi",
+  title: "Workshop Bay Manager & Live Bay Board | GarageSaarthi",
   description:
     "Manage workshop service bays in real time. Assign job cards and mechanics to specific bays, track bay occupancy duration, transfer vehicles across bays, and boost floor throughput.",
   keywords:
@@ -12,7 +12,7 @@ export const metadata = {
   robots: process.env.NEXT_PUBLIC_NO_INDEX === "true" ? "noindex, nofollow" : "index, follow",
   openGraph: {
     type: "website",
-    title: "Garage Bay Management Software & Workshop Bay Manager | GarageSaarthi",
+    title: "Workshop Bay Manager & Live Bay Board | GarageSaarthi",
     description:
       "Track live bay occupancy, assign job cards and mechanics to specific bays, and eliminate workshop floor bottlenecks.",
     url: "https://www.garagesaarthi.com/features/bay-management/",
@@ -29,7 +29,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Garage Bay Management Software & Workshop Bay Manager | GarageSaarthi",
+    title: "Workshop Bay Manager & Live Bay Board | GarageSaarthi",
     description:
       "Track live bay occupancy, assign job cards and mechanics to specific bays, and boost daily workshop throughput.",
     images: ["https://www.garagesaarthi.com/garage.png"],

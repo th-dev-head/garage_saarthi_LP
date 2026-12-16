@@ -1,7 +1,7 @@
 import MediaGalleryFeature from "@/src/views/features/MediaGalleryFeature";
 
 export const metadata = {
-  title: "Workshop Media Gallery & Photo Management Software | GarageSaarthi",
+  title: "Workshop Media & Inspection Photos | GarageSaarthi",
   description:
     "Document car repair and service history with photos. Upload before & after repair images, scratch logs, and damage files directly to job cards.",
   keywords:

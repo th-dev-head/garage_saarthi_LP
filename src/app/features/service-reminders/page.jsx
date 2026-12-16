@@ -1,7 +1,7 @@
 import ServiceRemindersFeature from "@/src/views/features/ServiceRemindersFeature";
 
 export const metadata = {
-  title: "Automated Garage Service Reminders & WhatsApp Alerts | GarageSaarthi",
+  title: "Automated Garage Service Reminders | GarageSaarthi",
   description:
     "Never miss a vehicle maintenance due date. Automatically send WhatsApp service reminders, oil change due alerts, and booking links with GarageSaarthi software.",
   keywords:

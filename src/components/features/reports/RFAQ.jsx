@@ -22,6 +22,10 @@ export default function RFAQ() {
     {
       question: "Are Reports & Analytics included in the 7-day free trial?",
       answer: "Yes! Full access to all financial, inventory, mechanic, and customer reports is included during your 7-day free trial."
+    },
+    {
+      question: "What repair shop performance metrics can I track on the live dashboard?",
+      answer: "GarageSaarthi Performance tracks expandable charts for Collections vs Expenses, Net Cash Flow, Billed Revenue, Net Profit, Paid vs Pending dues, Average Job Card Value, Workload by Staff, Expenses by Category, and Top Customers by Revenue."
     }
   ];
 

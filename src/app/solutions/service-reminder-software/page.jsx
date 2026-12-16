@@ -1,9 +1,9 @@
 import ServiceReminderSoftware from "@/src/views/solutions/ServiceReminderSoftware";
 
 export const metadata = {
-  title: "Service Reminder Software for Garages | GarageSaarthi",
+  title: "Service Reminder & WhatsApp Alert Software | GarageSaarthi",
   description:
-    "Automate vehicle service reminders and customer follow-ups with GarageSaarthi service reminder software. Send WhatsApp reminders and track due services.",
+    "Automate vehicle service due reminders & WhatsApp maintenance notifications. Bring back repeat car & bike customers effortlessly. Start a 7-day free trial.",
   keywords:
     "service reminder software, vehicle service reminder software, car service reminder software, garage service reminder software, workshop service reminder software, service reminder system, WhatsApp service reminder software, service reminder app, automated service reminder software, customer reminder software, sent service reminder history, workshop reminder dispatch log, automated whatsapp reminder history",
   alternates: {
@@ -91,6 +91,43 @@ const jsonLd = {
         "bestRating": "5",
         "worstRating": "1"
       },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is service reminder software?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Service reminder software is a digital tool built to help automotive garages, workshops, and service centers organize vehicle maintenance timelines and track upcoming customer service due dates.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does GarageSaarthi track vehicle service reminders?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GarageSaarthi tracks reminders through its dedicated Service Alerts module. When a job card is billed or a vehicle record is registered, you can log service intervals which are automatically added to the due calendar.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can garages send WhatsApp service reminders with GarageSaarthi?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. GarageSaarthi supports customer follow-up actions by providing template messaging structures that you can approve and send directly over WhatsApp.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Is GarageSaarthi suitable for bike workshop service reminders?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes, the system is fully optimized for motorcycle service centers, independent bike garages, and multi-brand service outlets.",
+          },
+        },
+      ],
     },
   ],
 };

@@ -1,7 +1,7 @@
 import GarageTestDriveSoftware from "@/src/views/solutions/GarageTestDriveSoftware";
 
 export const metadata = {
-  title: "Garage Test Drive Software | Auto Workshop Road Test Solution India",
+  title: "Garage Test Drive Software India | GarageSaarthi",
   description:
     "Automate workshop test drives with India's best road test software. Record starting & return odometer kilometers, track fuel gauges, map pre-drive body scratches, and capture digital touchscreen signatures.",
   keywords:

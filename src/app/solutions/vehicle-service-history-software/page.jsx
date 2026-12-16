@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is vehicle service history software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Vehicle service history software is a digital system designed to maintain chronological logs of past repairs, replaced parts, general services, and invoice values under specific vehicle registration profiles."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "How can a garage maintain vehicle service history digitally?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "By replacing physical diaries or paper cards with a cloud database. Inside GarageSaarthi, creating and closing a digital job card automatically populates the permanent service timeline for that vehicle."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi store previous vehicle service records?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. All invoice entries, checklist comments, and mechanic assignments completed inside your GarageSaarthi account are securely saved under the vehicle's permanent profile."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I check previous repair work for a customer vehicle?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can search for the vehicle's registration number to instantly view all closed job sheets, billing dates, and parts replaced."
+                      }
+                }
+          ]
+    }
   ],
 };
 

@@ -1,7 +1,7 @@
 import TrustPage from "@/src/views/TrustPage";
 
 export const metadata = {
-  title: "GarageSaarthi Trust Centre | Security, Privacy & Data Protection",
+  title: "GarageSaarthi Trust Centre | Security & Privacy",
   description:
     "Learn how GarageSaarthi protects workshop data with 256-bit SSL encryption, zero third-party data selling, role-based staff privacy, and automated cloud backups.",
   keywords:

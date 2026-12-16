@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage payroll software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage payroll software is a specialized staff management module built to help automotive workshops, car garages, and bike repair centers log employee presence, daily check-ins, leaves, basic wages, and mechanic commission ratios to output monthly salary payouts."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I manage mechanic salaries with GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. You can configure basic salaries, calculate daily allowances, and track mechanic job commissions based on completed repair work logged on digital job cards."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi manage workshop employee payroll?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can register and manage payroll details for managers, service advisors, helpers, cleaners, and mechanics."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Does GarageSaarthi include attendance management?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, our Attendance module helps you check shifts, login registers, and staff availability status. This attendance data supports organized payroll tracking."
+                      }
+                }
+          ]
+    }
   ],
 };
 

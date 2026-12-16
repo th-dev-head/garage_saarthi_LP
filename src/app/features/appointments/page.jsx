@@ -1,7 +1,7 @@
 import AppointmentsFeature from "@/src/views/features/AppointmentsFeature";
 
 export const metadata = {
-  title: "Workshop Appointment & Doorstep Pickup-Drop Software | GarageSaarthi",
+  title: "Workshop Appointment & Pickup-Drop Software | GarageSaarthi",
   description:
     "Smart appointment scheduling and doorstep vehicle pickup & drop software for auto garages and workshops in India. Google Maps driver navigation, WhatsApp alerts & 1-click job cards.",
   keywords:
@@ -87,6 +87,43 @@ const jsonLd = {
           position: 3,
           name: "Appointments & Pickup-Drop",
           item: "https://www.garagesaarthi.com/features/appointments",
+        },
+      ],
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "How does GarageSaarthi appointment booking work?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GarageSaarthi gives workshops an interactive calendar to book and schedule customer vehicle services. You can assign time slots, select service types, note complaints, and manage doorstep vehicle pickup & drop details in under a minute.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does the Doorstep Pickup & Drop feature work for drivers?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "When a pickup or drop is scheduled, you can enter the customer's doorstep address. GarageSaarthi provides a direct Google Maps navigation link that the assigned driver can open on their phone for turn-by-turn navigation.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I convert an appointment directly into a job card?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes! When the vehicle arrives at your garage, simply click 'Convert to Job Card'. All customer, vehicle, and complaint details are instantly transferred without double data entry.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Are customers notified via WhatsApp when an appointment is booked?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes! GarageSaarthi automatically sends a WhatsApp confirmation message to the customer with the date, time slot, service requested, and assigned driver details.",
+          },
         },
       ],
     },

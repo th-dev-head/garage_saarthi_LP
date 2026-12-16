@@ -1,9 +1,9 @@
 import GarageInventorySoftware from "@/src/views/solutions/GarageInventorySoftware";
 
 export const metadata = {
-  title: "Garage Inventory & Godown Stock Management Software | GarageSaarthi",
+  title: "Garage Inventory & Parts Stock Software | GarageSaarthi",
   description:
-    "Manage spare parts, godown warehouse stock, and automotive inventory with GarageSaarthi garage inventory software. Seamless inter-location stock transfers, barcode tracking, and low stock alerts.",
+    "Track garage spare parts, godown stock, barcode items & low-stock alerts in real time. Prevent dead stock & parts leakage. Start your 7-day free trial today.",
   keywords:
     "Garage Inventory Software, Workshop Inventory Software, Godown Stock Management Software, Warehouse Stock Transfer Software, Auto Parts Inventory Software, Spare Parts Inventory Software, Spare Parts Management Software, Garage Stock Management Software, Workshop Stock Management Software, Automotive Inventory Software, Auto Workshop Inventory Software, Automobile Inventory Management Software, Garage Spare Parts Management System, Spare Parts Stock Management Software, Vehicle Spare Parts Inventory Software, Mechanic Inventory Management Software, Car Workshop Inventory Software, Bike Workshop Inventory Software, Garage Inventory Management System, Workshop Inventory Management System, Garage Spare Parts Software, Auto Spare Parts Management Software, Warehouse Storage Location Software, Spare Parts Rack Bin Management, Auto Parts Shelf Tracker",
   alternates: {
@@ -96,6 +96,43 @@ const jsonLd = {
         "bestRating": "5",
         "worstRating": "1"
       },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What is garage inventory software?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Garage inventory software helps workshops organize and manage spare parts and stock records digitally. It eliminates reliance on manual books or scattered spreadsheets and integrates stock movements directly with job cards, counter sales, and customer invoices.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does GarageSaarthi help manage spare parts inventory?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "GarageSaarthi allows you to build a structured digital catalog of spare parts with pricing, rack locations, and vendor info. The system updates stock levels automatically whenever a part is consumed on a job card or sold through counter sales.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I generate barcodes and print thermal stickers for spare parts in GarageSaarthi?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes! GarageSaarthi automatically generates Code-128 vector barcodes for spare parts. You can print 50x25mm and 50x38mm thermal label stickers or 30-label A4 sheets for storage bins and boxes with 1 click.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can I use physical USB / Bluetooth barcode scanner guns?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes! GarageSaarthi supports standard USB and wireless 2.4GHz / Bluetooth barcode scanner guns with rapid scan detection, as well as live mobile camera scanning.",
+          },
+        },
+      ],
     },
   ],
 };

@@ -90,6 +90,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage automation software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage automation software is a digital workspace built to help auto repair shops, car workshops, and bike garages replace manual paperwork with connected digital workflows such as job cards, spare stock tracking, GST billing, and service reminder notifications."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "How does garage automation software work?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "It connects daily operations. When a vehicle enters, check-in is logged. Work details and spares are added to job cards. Billing compiles this information to create GST invoices. The system then automatically tracks service alerts and follow-ups."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What garage operations can GarageSaarthi automate?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "GarageSaarthi automates service reminder scheduling, invoice compilations, spare parts deductions on job cards, mechanic wage commission tracking, and consolidated multi-branch reporting dashboards."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can GarageSaarthi automate vehicle service reminders?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. The system schedules future maintenance alerts based on billing dates. These service reminders can be sent via WhatsApp with a single click, helping you stay connected with customers."
+                      }
+                }
+          ]
+    }
   ],
 };
 

@@ -1,7 +1,7 @@
 import VehicleInspectionFeature from "@/src/views/features/VehicleInspectionFeature";
 
 export const metadata = {
-  title: "Digital Vehicle Inspection Software & Health Cards | GarageSaarthi",
+  title: "Digital Vehicle Inspection & Checklists | GarageSaarthi",
   description:
     "Generate 100+ checkpoint digital vehicle inspection reports in minutes. Send color-coded health cards with photos and remarks instantly via WhatsApp to your customers.",
   keywords:

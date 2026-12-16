@@ -1,7 +1,7 @@
 import TemplatesListView from "@/src/views/resources/TemplatesListView";
 
 export const metadata = {
-  title: "Free Workshop Templates, Job Cards & Checklists | GarageSaarthi",
+  title: "Free Job Card & Inspection Templates | GarageSaarthi",
   description:
     "Download free auto garage templates: 40-point vehicle inspection checklist, car repair job card format, and customer handover sheets.",
   keywords:

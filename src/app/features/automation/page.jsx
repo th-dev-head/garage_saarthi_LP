@@ -1,7 +1,7 @@
 import WhatsAppAutomationFeature from "@/src/views/features/WhatsAppAutomationFeature";
 
 export const metadata = {
-  title: "Garage WhatsApp Automation & Digital Billing Software | GarageSaarthi",
+  title: "WhatsApp Automation & Digital Billing | GarageSaarthi",
   description:
     "Send automated WhatsApp job card estimates, digital PDF invoices, UPI payment links, and service due alerts directly to customers with GarageSaarthi software.",
   keywords:

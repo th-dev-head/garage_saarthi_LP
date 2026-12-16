@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is multi branch garage software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Multi branch garage software is a cloud platform built to help automotive groups, franchises, and multi-location repair chains manage and review daily transactions (billing, job cards, inventory, staff lists) for several outlets under one dashboard."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I manage multiple garage branches with GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can register and select multiple branches inside your GarageSaarthi account, switching views on the dashboard in seconds."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I manage different users for different garage branches?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Manage staff user profiles and assign specific branch-level permissions to restrict mechanics and billing desk logins from checking records of other branches."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I view branch-wise garage reports?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, generate daily sales collections, payments mode statements, and invoice rosters categorized by branches centrally."
+                      }
+                }
+          ]
+    }
   ],
 };
 

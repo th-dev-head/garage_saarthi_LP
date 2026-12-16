@@ -1,9 +1,9 @@
 import VehicleManagementFeature from "@/src/views/features/VehicleManagementFeature";
 
 export const metadata = {
-  title: "Garage Vehicle Management Software & Record Database | GarageSaarthi",
+  title: "Workshop Vehicle Records & Service History | GarageSaarthi",
   description:
-    "Secure workshop vehicle record management software for garages in India. Track Odometer KM logs, diagnostics checkups, service history logs, damage records, and parts history. Start a 7-day free trial.",
+    "Manage customer vehicle records, odometer logs, service history, AMC contracts & RC/PUC documents in one workshop database. Start your 7-day free trial.",
   keywords:
     "vehicle management software, vehicle management system, vehicle tracking software for workshops, workshop vehicle management software, garage vehicle management software, automotive vehicle management software, vehicle record management software, vehicle database management software, customer vehicle management software, vehicle information management software, vehicle history management software, vehicle service history software, vehicle maintenance history software, vehicle repair history software, vehicle maintenance record software, vehicle service record software, vehicle service records management, digital vehicle records, vehicle profile management, vehicle details management software, software to manage customer vehicles, software to track vehicle service history, software for vehicle maintenance records, garage software for vehicle records, workshop software for vehicle history, digital vehicle service records software, customer vehicle tracking software, vehicle service management software, workshop vehicle records management, cloud vehicle management software, garage amc management software, vehicle amc contract tracker, vehicle documents locker software, rc insurance puc locker garage, split insurance od tp expiry tracker, vehicle master database software garage, universal vehicle catalog workshop, ev battery kwh tracking software, electric vehicle specifications garage database, vehicle brand model master system",
   alternates: {

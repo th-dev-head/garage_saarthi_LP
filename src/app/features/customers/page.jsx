@@ -1,7 +1,7 @@
 import CustomerManagementFeature from "@/src/views/features/CustomerManagementFeature";
 
 export const metadata = {
-  title: "Garage Customer Management Software & CRM System | GarageSaarthi",
+  title: "Garage Customer Management & CRM | GarageSaarthi",
   description:
     "Secure automotive customer database software for workshops in India. Manage profiles, service history records, WhatsApp contact logs, and follow-ups. Start a 7-day free trial.",
   keywords:

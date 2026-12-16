@@ -1,7 +1,7 @@
 import InsuranceManagementFeature from "@/src/views/features/InsuranceManagementFeature";
 
 export const metadata = {
-  title: "Garage Insurance & Cashless Claim Management Software | GarageSaarthi",
+  title: "Garage Insurance & Cashless Claims | GarageSaarthi",
   description:
     "Streamline bodyshop accidental claims, surveyor estimate approvals, IRDAI depreciation calculation, and cashless insurance payout tracking with GarageSaarthi.",
   keywords:

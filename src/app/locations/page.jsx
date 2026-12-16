@@ -3,7 +3,7 @@ import LocationIndexView from "@/src/views/locations/LocationIndexView";
 export const dynamic = "force-static";
 
 export const metadata = {
-  title: "Global Garage Management Software | Multi-Country Workshop System",
+  title: "Global Garage Management Software | GarageSaarthi",
   description:
     "Cloud-based garage management software supported across UAE, Saudi Arabia, India, USA, UK, Australia, Canada, and New Zealand. Localized tax invoicing, multi-currency support, and digital job card operations.",
   keywords:

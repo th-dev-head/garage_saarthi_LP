@@ -92,6 +92,44 @@ const jsonLd = {
         "worstRating": "1"
       },
     },
+
+    {
+          "@type": "FAQPage",
+          "mainEntity": [
+                {
+                      "@type": "Question",
+                      "name": "What is garage accounting software?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Garage accounting software is a specialized financial tracking module built to help automotive workshops, car garages, and bike repair centers log daily check-ins, record working hours, monitor leave logs, and keep staff lists organized online."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What accounting features does GarageSaarthi provide?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "We support payments tracking, income and expense records management, GST-compliant billing, custom invoice series formats, EMIs schedules tracking in our Loans module, and Restricted CA Access."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Can I track garage income and expenses with GarageSaarthi?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can record daily cash inflow (from services, repairs, and counter sales) and operating expenses (like spare parts orders, rent, salaries, and utility bills)."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "Does GarageSaarthi support GST billing?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes, you can generate detailed tax invoices specifying CGST, SGST, or IGST breakdowns with custom invoice series formats. We do not support direct GST return filing."
+                      }
+                }
+          ]
+    }
   ],
 };
 
