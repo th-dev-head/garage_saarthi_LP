@@ -5,7 +5,7 @@ export const metadata = {
   description:
     "Create digital job cards, manage repair work orders, and track live mechanic labour & break hours with GarageSaarthi. Built for car, bike and automotive workshops in India.",
   keywords:
-    "garage job card software, mechanic time tracking software, garage mechanic clocking software, garage job card system, garage job card app, digital garage job card, garage work order software, garage repair order software, workshop job card software, mechanic job card software, vehicle job card software, repair order management software, garage job sheet software, repair job tracking software, car garage job card software, car workshop job card software, vehicle repair job card software, car service job card software, paperless garage job card, online garage job card software, cloud garage job card software, garage job card management software, garage job card audit log, job card edit history tracking, vehicle inward acknowledgement slip, customer complaint solution tracking, digital vehicle intake voucher, job card internal team chat, workshop team discussion @mention, job card activity timeline log, hide pricing for mechanics job card, staff privacy garage job card, assigned only technician job card app, mechanic price mask software",
+    "garage job card software, mechanic time tracking software, garage mechanic clocking software, garage job card system, garage job card app, digital garage job card, garage work order software, garage repair order software, workshop job card software, mechanic job card software, vehicle job card software, repair order management software, garage job sheet software, repair job tracking software, car garage job card software, car workshop job card software, vehicle repair job card software, car service job card software, paperless garage job card, online garage job card software, cloud garage job card software, garage job card management software, garage job card audit log, job card edit history tracking, vehicle inward acknowledgement slip, customer complaint solution tracking, digital vehicle intake voucher, job card internal team chat, workshop team discussion @mention, job card activity timeline log, hide pricing for mechanics job card, staff privacy garage job card, assigned only technician job card app, mechanic price mask software, advance job card software, public estimate approval link garage, workshop quality check qc software, supplementary work request garage",
   alternates: {
     canonical: "https://www.garagesaarthi.com/solutions/garage-job-card-software/",
   },
@@ -119,6 +119,14 @@ const jsonLd = {
                       "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Yes. GarageSaarthi is designed specifically to map standard workshop workflows for car, motorcycle, EV, and commercial auto service centers."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "How does Advance Job Card help prevent customer disputes and extra-work losses?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Advance Job Card lets advisors mark pre-existing vehicle dents on an intake diagram, collect online customer approvals via a public estimate link (including mid-repair Supplementary Work Requests), and complete a Quality Check (QC) before vehicle delivery."
                       }
                 }
           ]

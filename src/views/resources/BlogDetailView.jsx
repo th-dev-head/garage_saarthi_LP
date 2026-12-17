@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import {
   FaClock,
@@ -12,18 +12,64 @@ import {
   FaChevronRight,
   FaChevronDown,
   FaBookOpen,
+  FaWhatsapp,
+  FaLink,
+  FaCheck,
 } from "react-icons/fa";
 import PageLayout from "@/src/components/common/PageLayout";
 import PromoCTA from "@/src/components/common/PromoCTA";
+import { BLOGS_DATA } from "@/src/data/resourcesData";
 
-export default function BlogDetailView({ blog }) {
+export default function BlogDetailView({ blog, relatedBlogs = [] }) {
   const [openFaq, setOpenFaq] = useState(0);
+  const [readProgress, setReadProgress] = useState(0);
+  const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (docHeight > 0) {
+        setReadProgress(Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)));
+      }
+    };
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   if (!blog) return null;
 
+  const shareUrl = `https://www.garagesaarthi.com/resources/blogs/${blog.slug}/`;
+  const whatsappHref = `https://wa.me/?text=${encodeURIComponent(
+    `${blog.title}\n\nRead full guide:\n${shareUrl}`
+  )}`;
+
+  const handleCopyLink = async () => {
+    try {
+      await navigator.clipboard.writeText(shareUrl);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      // Clipboard API unavailable
+    }
+  };
+
+  const resolvedRelated = (
+    relatedBlogs.length > 0
+      ? relatedBlogs
+      : BLOGS_DATA.filter((b) => b.slug !== blog.slug)
+  ).slice(0, 3);
 
   return (
     <PageLayout>
+      {/* Reading Progress Bar */}
+      <div className="fixed top-0 left-0 right-0 z-50 h-1 bg-transparent pointer-events-none">
+        <div
+          className="h-full bg-[linear-gradient(90deg,#B02E0C_0%,#FF643C_100%)] transition-[width] duration-100"
+          style={{ width: `${readProgress}%` }}
+        />
+      </div>
       {/* 1. Hero: Dark gradient with pt-48 matching rest of site */}
       <section className="relative pt-48 pb-20 md:pt-45 md:pb-24 px-4 lg:px-15 2xl:px-50 bg-gradient-to-br from-slate-900 via-slate-800 to-orange-950 text-white overflow-hidden flex justify-center">
         {/* Decorative Blobs */}
@@ -122,6 +168,40 @@ export default function BlogDetailView({ blog }) {
 
           {/* Content Sections */}
           <div className="space-y-12 bg-white rounded-2xl p-6 sm:p-10 border border-slate-200/80 shadow-xs">
+            {/* Quick Share Bar */}
+            <div className="flex flex-wrap items-center justify-between gap-3 pb-6 border-b border-slate-100">
+              <span className="text-xs sm:text-sm font-semibold text-slate-600">
+                Found this guide helpful? Share it with fellow workshop owners:
+              </span>
+              <div className="flex items-center gap-2.5">
+                <a
+                  href={whatsappHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition-colors shadow-xs"
+                >
+                  <FaWhatsapp className="w-4 h-4" />
+                  Share on WhatsApp
+                </a>
+                <button
+                  type="button"
+                  onClick={handleCopyLink}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 text-xs font-bold transition-colors cursor-pointer"
+                >
+                  {copied ? (
+                    <>
+                      <FaCheck className="w-3.5 h-3.5 text-emerald-600" />
+                      Copied!
+                    </>
+                  ) : (
+                    <>
+                      <FaLink className="w-3.5 h-3.5 text-primary" />
+                      Copy Link
+                    </>
+                  )}
+                </button>
+              </div>
+            </div>
             {blog.contentSections && blog.contentSections.length > 0 ? (
               blog.contentSections.map((section) => (
                 <div key={section.id} id={section.id} className="scroll-mt-28 space-y-4">
@@ -264,6 +344,107 @@ export default function BlogDetailView({ blog }) {
                       </div>
                     );
                   })}
+                </div>
+              </div>
+            )}
+
+            {/* Core Workshop Solutions Internal Links */}
+            <div className="mt-10 pt-8 border-t border-slate-200">
+              <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block mb-3">
+                Explore GarageSaarthi Software
+              </span>
+              <h3 className="text-lg sm:text-xl font-bold text-slate-900 mb-4">
+                Automate Your Workshop Operations
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <Link
+                  href="/solutions/garage-management-software-india/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Garage Management Software India</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/solutions/garage-inventory-software/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Garage Inventory Software</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/solutions/service-reminder-software/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Service Reminder Software</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/solutions/garage-whatsapp-notification-software/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>WhatsApp Garage Software</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/solutions/garage-job-card-software/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Garage Job Card Software</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/solutions/car-garage-software/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Car Garage Software</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+              </div>
+            </div>
+
+            {/* Related Articles */}
+            {resolvedRelated.length > 0 && (
+              <div className="mt-10 pt-8 border-t border-slate-200">
+                <div className="flex items-center justify-between gap-4 mb-5 flex-wrap">
+                  <div>
+                    <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block mb-2">
+                      Keep Reading
+                    </span>
+                    <h3 className="text-lg sm:text-xl font-bold text-slate-900">
+                      Related Workshop Guides
+                    </h3>
+                  </div>
+                  <Link
+                    href="/resources/blogs/"
+                    className="text-xs sm:text-sm font-bold text-primary hover:underline inline-flex items-center gap-1"
+                  >
+                    View All Blogs <FaArrowRight className="w-3 h-3" />
+                  </Link>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {resolvedRelated.map((item) => (
+                    <Link
+                      key={item.slug}
+                      href={`/resources/blogs/${item.slug}/`}
+                      className="group p-4 rounded-2xl border border-slate-200 bg-slate-50 hover:bg-white hover:border-primary/40 hover:shadow-sm transition-all flex flex-col justify-between space-y-3"
+                    >
+                      <div className="space-y-2">
+                        <span className="inline-block text-[10px] font-bold uppercase tracking-wider text-primary bg-[#EFE9E7] px-2.5 py-0.5 rounded-full">
+                          {item.category || "Workshop Guide"}
+                        </span>
+                        <h4 className="text-sm font-bold text-slate-900 group-hover:text-primary transition-colors line-clamp-2">
+                          {item.title}
+                        </h4>
+                      </div>
+                      <div className="flex items-center justify-between text-[11px] text-slate-500 pt-2 border-t border-slate-200/70">
+                        <span>{item.readTime || "5 min read"}</span>
+                        <span className="font-bold text-primary inline-flex items-center gap-1">
+                          Read <FaArrowRight className="w-2.5 h-2.5" />
+                        </span>
+                      </div>
+                    </Link>
+                  ))}
                 </div>
               </div>
             )}

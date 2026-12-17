@@ -5,7 +5,7 @@ export const metadata = {
   description:
     "All-in-one digital job card and mechanic time tracking software for auto workshops in India. Live task stopwatch, work & break clocking, WhatsApp estimates, and auto invoice conversion.",
   keywords:
-    "garage job card software, mechanic time tracking software, garage mechanic clocking software, workshop job card management, digital job card software, garage repair order software, mechanic break tracking app, technician productivity tracker garage, job card software for workshops, digital repair orders for garages, auto repair job card maker, car garage job card software, bike workshop job card app, digital job card app for android, mechanic repair order manager, workshop job card system in India, garage job card format pdf, digital vehicle inspection checklist, job card with whatsapp estimation, garage estimate and job card maker, vehicle repair history job card software, job card software with spare parts allocation, multi-stage vehicle repair tracking software, job card edit history software, garage audit log tracking, workshop job card audit trail, customer complaint solution tracking, vehicle inward acknowledgement receipt, job card acknowledgement receipt pdf, whatsapp vehicle check-in slip, garage tamper proof job cards, complaint to repair action mapping, job card internal team chat, workshop team discussion @mention, job card activity timeline log, hide pricing for mechanics job card, staff privacy garage job card, assigned only technician job card app, mechanic price mask software",
+    "garage job card software, mechanic time tracking software, garage mechanic clocking software, workshop job card management, digital job card software, garage repair order software, mechanic break tracking app, technician productivity tracker garage, job card software for workshops, digital repair orders for garages, auto repair job card maker, car garage job card software, bike workshop job card app, digital job card app for android, mechanic repair order manager, workshop job card system in India, garage job card format pdf, digital vehicle inspection checklist, job card with whatsapp estimation, garage estimate and job card maker, vehicle repair history job card software, job card software with spare parts allocation, multi-stage vehicle repair tracking software, job card edit history software, garage audit log tracking, workshop job card audit trail, customer complaint solution tracking, vehicle inward acknowledgement receipt, job card acknowledgement receipt pdf, whatsapp vehicle check-in slip, garage tamper proof job cards, complaint to repair action mapping, job card internal team chat, workshop team discussion @mention, job card activity timeline log, hide pricing for mechanics job card, staff privacy garage job card, assigned only technician job card app, mechanic price mask software, advance job card software, workshop operations lifecycle, public estimate approval link garage, workshop quality check qc software, supplementary work request garage",
   alternates: {
     canonical: "https://www.garagesaarthi.com/features/job-card-management/",
   },
@@ -79,6 +79,14 @@ const jsonLd = {
           name: "Job Card Management",
           item: "https://www.garagesaarthi.com/features/job-card-management",
         },
+        {
+          "@type": "Question",
+          name: "What is the Advance Job Card & Workshop Operations lifecycle?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Advance Job Card tracks multi-stage repairs across Check-in (with interactive vehicle damage diagram), Inspection, Public Customer Estimate Approval links, Supplementary Work Requests, Work Orders, Quality Check (QC), and Final Delivery.",
+          },
+        },
       ],
     },
     {
@@ -130,6 +138,14 @@ const jsonLd = {
           acceptedAnswer: {
             "@type": "Answer",
             text: "Yes! GarageSaarthi allows you to generate a professional PDF job card and estimate link that can be shared directly with your customer's WhatsApp number for instant review and approval.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What is the Advance Job Card & Workshop Operations lifecycle?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Advance Job Card tracks multi-stage repairs across Check-in (with interactive vehicle damage diagram), Inspection, Public Customer Estimate Approval links, Supplementary Work Requests, Work Orders, Quality Check (QC), and Final Delivery.",
           },
         },
       ],
