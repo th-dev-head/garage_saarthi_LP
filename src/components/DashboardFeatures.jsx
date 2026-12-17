@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { HiArrowRight } from "react-icons/hi";
 import JobIcon from "../assets/icons/Job.svg";
@@ -147,6 +148,22 @@ const DashboardFeatures = () => {
                 </span>
               </div>
             ))}
+          </div>
+
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs md:text-sm text-slate-600">
+            <span className="font-semibold text-slate-800">Popular Solutions:</span>
+            <Link href="/solutions/garage-management-software-india/" className="text-primary font-semibold hover:underline">
+              Garage Management Software India
+            </Link>
+            <Link href="/solutions/garage-inventory-software/" className="text-primary font-semibold hover:underline">
+              Garage Inventory Software
+            </Link>
+            <Link href="/solutions/car-garage-software/" className="text-primary font-semibold hover:underline">
+              Car Garage Software
+            </Link>
+            <Link href="/solutions/garage-appointment-software/" className="text-primary font-semibold hover:underline">
+              Garage Appointment Software
+            </Link>
           </div>
 
         </div>

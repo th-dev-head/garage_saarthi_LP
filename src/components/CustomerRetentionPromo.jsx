@@ -69,13 +69,27 @@ export default function CustomerRetentionPromo() {
               ))}
             </div>
 
-            <Link
-              href="/features/service-reminders/"
-              className="inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all duration-200 bg-primary text-white hover:bg-primary-hover shadow-sm px-6 py-2.5 text-sm cursor-pointer w-max mt-2"
-            >
-              Explore Service Alerts
-              <FaArrowRight className="w-4 h-4" />
-            </Link>
+            <div className="flex flex-wrap items-center gap-4 mt-2">
+              <Link
+                href="/features/service-reminders/"
+                className="inline-flex items-center justify-center gap-2 rounded-full font-medium transition-all duration-200 bg-primary text-white hover:bg-primary-hover shadow-sm px-6 py-2.5 text-sm cursor-pointer w-max"
+              >
+                Explore Service Alerts
+                <FaArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/solutions/service-reminder-software/"
+                className="text-sm font-semibold text-primary hover:underline"
+              >
+                Service Reminder Software
+              </Link>
+              <Link
+                href="/solutions/garage-whatsapp-notification-software/"
+                className="text-sm font-semibold text-primary hover:underline"
+              >
+                WhatsApp Notification Software
+              </Link>
+            </div>
           </div>
 
         </div>
