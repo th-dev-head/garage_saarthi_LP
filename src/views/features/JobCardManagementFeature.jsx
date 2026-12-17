@@ -12,6 +12,7 @@ import JCMResolutionAudit from "../../components/features/job-card-management/JC
 import JCMTeamChatActivity from "../../components/features/job-card-management/JCMTeamChatActivity";
 import JCMWorkflow from "../../components/features/job-card-management/JCMWorkflow";
 import JCMWorkshopTypes from "../../components/features/job-card-management/JCMWorkshopTypes";
+import JCMWorkshopOperations from "../../components/features/job-card-management/JCMWorkshopOperations";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import JCMFAQ from "../../components/features/job-card-management/JCMFAQ";
@@ -31,10 +32,11 @@ export default function JobCardManagementFeature() {
       <JCMTeamChatActivity bgClass="bg-slate-50" />
       <JCMWorkflow bgClass="bg-white" />
       <JCMWorkshopTypes bgClass="bg-slate-50" />
-      <CloudAccessCommon bgClass="bg-white" />
-      <TestimonialsGrid bgClass="bg-slate-50" />
-      <JCMFAQ className="bg-white" />
-      <JCMFinalCTA />
+      <JCMWorkshopOperations bgClass="bg-white" />
+      <CloudAccessCommon bgClass="bg-slate-50" />
+      <TestimonialsGrid bgClass="bg-white" />
+      <JCMFAQ className="bg-slate-50" />
+      <JCMFinalCTA bgClass="bg-white" />
     </PageLayout>
   );
 }
