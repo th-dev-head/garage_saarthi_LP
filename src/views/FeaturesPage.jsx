@@ -31,6 +31,7 @@ const allFeaturesList = [
     category: "Repairs & Operations",
     items: [
       { title: "Job Management", description: "Track repairs from start to finish with digital job cards.", icon: JobIcon, href: "/features/job-card-management/" },
+      { title: "Advance Job Card & QC", description: "7-stage workshop lifecycle with vehicle diagram check-in, public estimate approval links, work orders, and QC delivery.", icon: JobIcon, href: "/features/job-card-management/" },
       { title: "Bay Manager", description: "Track live service bay occupancy, assign job cards and mechanics, and eliminate floor bottlenecks.", icon: BayManagerIcon, href: "/features/bay-management/" },
       { title: "Inward Acknowledgement", description: "Instant vehicle check-in vouchers with 1-click WhatsApp sending & printable PDF.", icon: ReportIcon, href: "/features/job-card-management/" },
       { title: "Team Chat & @Mentions", description: "Internal job card discussion thread with staff @mentions and live activity logs.", icon: WhatsAppIcon, href: "/features/job-card-management/" },

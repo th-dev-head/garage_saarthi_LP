@@ -50,6 +50,10 @@ export default function JCMFAQ({ className = "bg-slate-50" }) {
     {
       question: "Does the system generate mechanic productivity and efficiency reports?",
       answer: "Yes. GarageSaarthi aggregates total active working hours, total break duration, completed job card count, and productivity percentage for each technician to power transparent performance evaluations and incentive payroll."
+    },
+    {
+      question: "What is the Advance Job Card & Workshop Operations lifecycle?",
+      answer: "Advance Job Card tracks multi-stage repairs across Check-in (with interactive vehicle damage diagram), Inspection, Public Customer Estimate Approval links, Supplementary Work Requests, Work Orders, Quality Check (QC), and Final Delivery."
     }
   ];
 

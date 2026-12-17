@@ -145,34 +145,87 @@ export default async function DynamicBlogPage({ params }) {
     notFound();
   }
 
+  let relatedPool = [...BLOGS_DATA];
+  try {
+    const res = await fetch(`${API_URL}/blogs?limit=12`, {
+      headers: { "x-lp-build": "1" },
+      next: { revalidate: 3600 },
+    });
+    if (res.ok) {
+      const json = await res.json();
+      if (json.success && Array.isArray(json.data)) {
+        const seen = new Set(relatedPool.map((b) => b.slug));
+        for (const item of json.data) {
+          if (item?.slug && !seen.has(item.slug)) {
+            seen.add(item.slug);
+            relatedPool.push({
+              slug: item.slug,
+              title: item.title,
+              category: item.category || "Workshop Guide",
+              readTime: item.readTime || "5 min read",
+            });
+          }
+        }
+      }
+    }
+  } catch {
+    // Fallback to seed blogs
+  }
+
+  const relatedBlogs = relatedPool
+    .filter((b) => b.slug !== blog.slug)
+    .slice(0, 3)
+    .map((b) => ({
+      slug: b.slug,
+      title: b.title,
+      category: b.category,
+      readTime: b.readTime,
+    }));
+
+  const graph = [
+    {
+      "@type": "BlogPosting",
+      "@id": `https://www.garagesaarthi.com/resources/blogs/${blog.slug}/#article`,
+      headline: blog.title,
+      description: blog.excerpt,
+      datePublished: blog.isoDate,
+      dateModified: blog.isoDate,
+      mainEntityOfPage: `https://www.garagesaarthi.com/resources/blogs/${blog.slug}/`,
+      author: {
+        "@type": "Person",
+        name: blog.author?.name || "GarageSaarthi Editorial Team",
+        jobTitle: blog.author?.role || "Automotive Operations Specialist",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "GarageSaarthi",
+        url: "https://www.garagesaarthi.com/",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://www.garagesaarthi.com/GS.svg",
+        },
+      },
+      image: blog.coverImage || "https://www.garagesaarthi.com/garage.png",
+    },
+  ];
+
+  if (Array.isArray(blog.faqs) && blog.faqs.length > 0) {
+    graph.push({
+      "@type": "FAQPage",
+      mainEntity: blog.faqs.map((faq) => ({
+        "@type": "Question",
+        name: faq.q,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.a,
+        },
+      })),
+    });
+  }
+
   const jsonLd = {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BlogPosting",
-        "@id": `https://www.garagesaarthi.com/resources/blogs/${blog.slug}/#article`,
-        headline: blog.title,
-        description: blog.excerpt,
-        datePublished: blog.isoDate,
-        dateModified: blog.isoDate,
-        mainEntityOfPage: `https://www.garagesaarthi.com/resources/blogs/${blog.slug}/`,
-        author: {
-          "@type": "Person",
-          name: blog.author?.name || "GarageSaarthi Editorial Team",
-          jobTitle: blog.author?.role || "Automotive Operations Specialist",
-        },
-        publisher: {
-          "@type": "Organization",
-          name: "GarageSaarthi",
-          url: "https://www.garagesaarthi.com/",
-          logo: {
-            "@type": "ImageObject",
-            url: "https://www.garagesaarthi.com/GS.svg",
-          },
-        },
-        image: blog.coverImage || "https://www.garagesaarthi.com/garage.png",
-      },
-    ],
+    "@graph": graph,
   };
 
   return (
@@ -181,7 +234,7 @@ export default async function DynamicBlogPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <BlogDetailView blog={blog} />
+      <BlogDetailView blog={blog} relatedBlogs={relatedBlogs} />
     </>
   );
 }

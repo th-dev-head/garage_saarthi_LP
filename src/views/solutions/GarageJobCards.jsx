@@ -13,6 +13,7 @@ import GJCInventoryBilling from "../../components/solutions/garage-job-cards/GJC
 import GJCCloudAccess from "../../components/solutions/garage-job-cards/GJCCloudAccess";
 import GJCBenefits from "../../components/solutions/garage-job-cards/GJCBenefits";
 import GJCProductContext from "../../components/solutions/garage-job-cards/GJCProductContext";
+import GJCAdvanceOperations from "../../components/solutions/garage-job-cards/GJCAdvanceOperations";
 import GJCCustomerProof from "../../components/solutions/garage-job-cards/GJCCustomerProof";
 import GJCFreeTrial from "../../components/solutions/garage-job-cards/GJCFreeTrial";
 import GJCFAQ from "../../components/solutions/garage-job-cards/GJCFAQ";
@@ -33,9 +34,10 @@ export default function GarageJobCards() {
       <GJCCloudAccess bgClass="bg-white" />
       <GJCBenefits bgClass="bg-slate-50" />
       <GJCProductContext bgClass="bg-white" />
-      <GJCCustomerProof bgClass="bg-slate-50" />
-      <GJCFreeTrial bgClass="bg-white" />
-      <GJCFAQ className="bg-slate-50" />
+      <GJCAdvanceOperations bgClass="bg-slate-50" />
+      <GJCCustomerProof bgClass="bg-white" />
+      <GJCFreeTrial bgClass="bg-slate-50" />
+      <GJCFAQ className="bg-white" />
       <GCFinalCTA />
     </PageLayout>
   );

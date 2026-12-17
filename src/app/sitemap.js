@@ -1,11 +1,13 @@
+import { API_URL } from "@/src/config/env";
+
 export const dynamic = "force-static";
 
 /** @type {import('next').MetadataRoute.Sitemap} */
-export default function sitemap() {
+export default async function sitemap() {
   const baseUrl = "https://www.garagesaarthi.com";
   const lastModified = new Date();
 
-  return [
+  const staticEntries = [
     // Primary Pages
     {
       url: `${baseUrl}/`,
@@ -696,4 +698,40 @@ export default function sitemap() {
       priority: 0.3,
     },
   ];
+
+  const existingUrls = new Set(staticEntries.map((e) => e.url));
+  try {
+    const res = await fetch(`${API_URL}/blogs?limit=all`, {
+      headers: { "x-lp-build": "1" },
+    });
+    if (res.ok) {
+      const json = await res.json();
+      if (json.success && Array.isArray(json.data)) {
+        for (const item of json.data) {
+          if (
+            !item?.slug ||
+            item.slug === "yytuuytuytuytuyu" ||
+            !item.slug.includes("-") ||
+            (item.status && item.status !== "Published")
+          ) {
+            continue;
+          }
+          const blogUrl = `${baseUrl}/resources/blogs/${item.slug}/`;
+          if (!existingUrls.has(blogUrl)) {
+            existingUrls.add(blogUrl);
+            staticEntries.push({
+              url: blogUrl,
+              lastModified: item.updatedAt || item.publishedAt ? new Date(item.updatedAt || item.publishedAt) : lastModified,
+              changeFrequency: "monthly",
+              priority: 0.8,
+            });
+          }
+        }
+      }
+    }
+  } catch {
+    // Fallback cleanly if API is unreachable during build
+  }
+
+  return staticEntries;
 }

@@ -1,7 +1,7 @@
 import React from "react";
 import AccordionFAQ from "../../common/AccordionFAQ";
 
-export default function GJCFAQ() {
+export default function GJCFAQ({ className = "bg-slate-50" }) {
   const faqData = [
     {
       question: "What is garage job card software?",
@@ -54,6 +54,10 @@ export default function GJCFAQ() {
     {
       question: "How much does GarageSaarthi Job Card software cost?",
       answer: "It is included as a core capability within our standard quarterly and annual plans. Check the pricing page for the latest plan details."
+    },
+    {
+      question: "How does Advance Job Card help prevent customer disputes and extra-work losses?",
+      answer: "Advance Job Card lets advisors mark pre-existing vehicle dents on an intake diagram, collect online customer approvals via a public estimate link (including mid-repair Supplementary Work Requests), and complete a Quality Check (QC) before vehicle delivery."
     }
   ];
 
@@ -62,6 +66,7 @@ export default function GJCFAQ() {
       title="Frequently Asked Questions About"
       titleHighlight="Garage Job Card Software"
       faqs={faqData}
+      className={className}
     />
   );
 }
