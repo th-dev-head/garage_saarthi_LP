@@ -145,35 +145,46 @@ export default async function DynamicBlogPage({ params }) {
     notFound();
   }
 
-  let relatedPool = [...BLOGS_DATA];
+  let apiBlogs = [];
   try {
-    const res = await fetch(`${API_URL}/blogs?limit=12`, {
+    const res = await fetch(`${API_URL}/blogs?limit=all`, {
       headers: { "x-lp-build": "1" },
       next: { revalidate: 3600 },
     });
     if (res.ok) {
       const json = await res.json();
       if (json.success && Array.isArray(json.data)) {
-        const seen = new Set(relatedPool.map((b) => b.slug));
-        for (const item of json.data) {
-          if (item?.slug && !seen.has(item.slug)) {
-            seen.add(item.slug);
-            relatedPool.push({
-              slug: item.slug,
-              title: item.title,
-              category: item.category || "Workshop Guide",
-              readTime: item.readTime || "5 min read",
-            });
-          }
-        }
+        apiBlogs = json.data;
       }
     }
   } catch {
     // Fallback to seed blogs
   }
 
-  const relatedBlogs = relatedPool
-    .filter((b) => b.slug !== blog.slug)
+  const published = apiBlogs
+    .filter(
+      (b) =>
+        b?.slug &&
+        b.slug !== blog.slug &&
+        (!b.status || String(b.status).toLowerCase() === "published")
+    )
+    .sort(
+      (a, b) =>
+        new Date(b.publishedAt || b.createdAt || 0) -
+        new Date(a.publishedAt || a.createdAt || 0)
+    );
+
+  const sameCategory = published.filter((b) => b.category === blog.category);
+  const rest = published.filter((b) => b.category !== blog.category);
+  const fallback = BLOGS_DATA.filter((b) => b.slug !== blog.slug);
+
+  const seen = new Set();
+  const relatedBlogs = [...sameCategory, ...rest, ...fallback]
+    .filter((b) => {
+      if (!b?.slug || seen.has(b.slug)) return false;
+      seen.add(b.slug);
+      return true;
+    })
     .slice(0, 3)
     .map((b) => ({
       slug: b.slug,
