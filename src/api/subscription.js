@@ -1,6 +1,20 @@
 import { API_URL } from "@/src/config/env";
 
 export const subscriptionApi = {
+  getPublicPricing: async (country) => {
+    try {
+      const qs = country ? `?country=${encodeURIComponent(country)}` : "";
+      const response = await fetch(`${API_URL}/public/pricing${qs}`);
+      if (!response.ok) {
+        return { success: false, data: null };
+      }
+      return await response.json();
+    } catch (err) {
+      console.error("subscriptionApi.getPublicPricing error:", err);
+      return { success: false, data: null };
+    }
+  },
+
   getActivePlans: async () => {
     try {
       const response = await fetch(`${API_URL}/subscription/plans`);
