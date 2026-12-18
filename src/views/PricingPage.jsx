@@ -102,6 +102,7 @@ export default function PricingPage() {
             />
           </>
         ) : (
+        <>
         <div className=" mx-auto">
           <PricingHeader />
 
