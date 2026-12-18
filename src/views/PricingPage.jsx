@@ -10,6 +10,7 @@ import PricingComparisonTable from '../components/pricing/PricingComparisonTable
 import PricingFeaturesLayout from '../components/pricing/PricingFeaturesLayout';
 import PricingAccordionFeatures from '../components/pricing/PricingAccordionFeatures';
 import LifetimeInterestModal from '../components/pricing/LifetimeInterestModal';
+import InternationalPricingSection from '../components/pricing/InternationalPricingSection';
 import { subscriptionApi } from '../api/subscription';
 
 export default function PricingPage() {
@@ -19,16 +20,38 @@ export default function PricingPage() {
   const [isLoading, setIsLoading] = useState(true);
   const [selectedPlanId, setSelectedPlanId] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [publicPricing, setPublicPricing] = useState(null);
+  const [selectedCountry, setSelectedCountry] = useState(() => {
+    try {
+      return localStorage.getItem("gs_lp_country") || "";
+    } catch {
+      return "";
+    }
+  });
+
+  const handleCountryChange = (countryCode) => {
+    setSelectedCountry(countryCode);
+    try {
+      localStorage.setItem("gs_lp_country", countryCode);
+    } catch {
+      // ignore
+    }
+  };
 
   useEffect(() => {
     window.scrollTo(0, 0);
     const fetchData = async () => {
       try {
-        const [plansData, creditsData, aiCreditsData] = await Promise.all([
+        const [publicResp, plansData, creditsData, aiCreditsData] = await Promise.all([
+          subscriptionApi.getPublicPricing(selectedCountry || undefined),
           subscriptionApi.getActivePlans(),
           subscriptionApi.getActiveCreditPlans(),
           subscriptionApi.getActiveAiCreditPlans()
         ]);
+
+        if (publicResp?.success && publicResp.data) {
+          setPublicPricing(publicResp.data);
+        }
 
         if (plansData.success) {
           const sorted = plansData.data.sort((a, b) => {
@@ -53,7 +76,7 @@ export default function PricingPage() {
       }
     };
     fetchData();
-  }, []);
+  }, [selectedCountry]);
 
   const displayPlans = useMemo(() => {
     if (plans.length === 0 || !selectedPlanId) return [];
@@ -65,6 +88,20 @@ export default function PricingPage() {
 
   return (
     <PageLayout className="bg-white">
+        {publicPricing && publicPricing.market !== "india" ? (
+          <>
+            <InternationalPricingSection
+              pricingData={publicPricing}
+              selectedCountry={selectedCountry || publicPricing.countryCode}
+              onCountryChange={handleCountryChange}
+              onOpenEnterpriseModal={() => setIsModalOpen(true)}
+            />
+            <LifetimeInterestModal
+              isOpen={isModalOpen}
+              onClose={() => setIsModalOpen(false)}
+            />
+          </>
+        ) : (
         <div className=" mx-auto">
           <PricingHeader />
 
@@ -110,6 +147,8 @@ export default function PricingPage() {
         isOpen={isModalOpen} 
         onClose={() => setIsModalOpen(false)} 
       />
+        </>
+        )}
     </PageLayout>
   );
 }
