@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && next dev --webpack -p 5173",
+    "dev": "next dev --webpack -p 5173",
     "prebuild": "npm run seo:check",
-    "build": "node init && next build --webpack && node scripts/postbuild.js",
-    "start": "node init && next start",
+    "build": "next build --webpack && node scripts/postbuild.js",
+    "start": "next start",
     "lint": "eslint .",
     "seo:check": "node scripts/seo-audit.js"
   },
