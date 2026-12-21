@@ -73,7 +73,7 @@ const jsonLd = {
           "@type": "ListItem",
           position: 2,
           name: "Solutions",
-          item: "https://www.garagesaarthi.com/solutions",
+          item: "https://www.garagesaarthi.com/solutions/",
         },
         {
           "@type": "ListItem",

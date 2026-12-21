@@ -65,27 +65,19 @@ const jsonLd = {
     {
       "@type": "BreadcrumbList",
       "@id": "https://www.garagesaarthi.com/features/job-card-management#breadcrumb",
-      itemListElement: [
+      "itemListElement": [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.garagesaarthi.com/" },
         {
           "@type": "ListItem",
           position: 2,
           name: "Features",
-          item: "https://www.garagesaarthi.com/features",
+          item: "https://www.garagesaarthi.com/features/",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Job Card Management",
-          item: "https://www.garagesaarthi.com/features/job-card-management",
-        },
-        {
-          "@type": "Question",
-          name: "What is the Advance Job Card & Workshop Operations lifecycle?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Advance Job Card tracks multi-stage repairs across Check-in (with interactive vehicle damage diagram), Inspection, Public Customer Estimate Approval links, Supplementary Work Requests, Work Orders, Quality Check (QC), and Final Delivery.",
-          },
+          item: "https://www.garagesaarthi.com/features/job-card-management/",
         },
       ],
     },
