@@ -11,84 +11,84 @@ export const LOCATIONS_DATA = {
     code: "AE",
     currency: "AED",
     currencySymbol: "AED",
-    taxType: "5% VAT",
-    taxAuthority: "Federal Tax Authority (FTA)",
+    taxType: "AED Billing",
+    taxAuthority: "Standard AED Invoicing",
     locale: "en_AE",
     seo: {
-      title: "Garage Management Software UAE | Dubai & Abu Dhabi Workshop App",
-      description: "Cloud-based auto garage management software in the UAE. 5% FTA VAT tax invoicing, AED billing, WhatsApp job cards, digital vehicle inspection & parts tracking across Dubai, Abu Dhabi & Sharjah.",
-      keywords: "garage management software UAE, auto workshop software Dubai, car service management app Abu Dhabi, garage billing software UAE, FTA VAT tax invoice auto workshop, garage software Sharjah, vehicle repair management UAE, auto repair shop software AED"
+      title: "Garage Management Software UAE | GarageSaarthi",
+      description: "Manage customers, vehicles, job cards, estimates, inventory and invoices in AED. Explore GarageSaarthi UAE and start a 7-day free trial.",
+      keywords: "garage management software UAE, workshop management software UAE, auto repair shop software UAE, garage software Dubai, workshop software Abu Dhabi, garage billing software AED, job card software UAE"
     },
     hero: {
       badge: "Auto Workshop Management Software in UAE",
       titlePrefix: "Smart Cloud Platform for Modern",
       highlightText: "Auto Garages & Workshops in UAE",
-      description: "Run your auto repair workshop, detailing studio, and luxury car service centre across Dubai, Abu Dhabi, Sharjah, and Ajman. Issue 5% FTA VAT tax invoices, send WhatsApp job card approvals, and manage parts inventory seamlessly in AED."
+      description: "Run your auto repair workshop, detailing studio, and service centre across Dubai, Abu Dhabi, Sharjah, and the Emirates. Manage digital job cards, estimates, parts inventory, and professional invoicing in AED."
     },
     taxCompliance: {
-      headline: "5% FTA VAT Compliant Invoicing in AED",
-      description: "Generate compliant UAE Tax Invoices complete with TRN (Tax Registration Number), Arabic/English line items, transparent labor vs parts breakdown, and 5% VAT calculations approved by the Federal Tax Authority (FTA).",
+      headline: "Professional Estimates & Invoicing in AED",
+      description: "Create itemized repair estimates and customer invoices in AED with clear labor and spare parts breakdowns, payment tracking, and downloadable PDF bills.",
       features: [
-        "FTA compliant Tax Invoices with TRN validation",
-        "Dual currency & AED decimal precision",
-        "WhatsApp PDF invoice dispatch with 1-click payment links",
-        "Multi-branch VAT reporting across Emirates"
+        "Itemized estimates and customer invoices in AED",
+        "Separate spare parts, outsourced work & labor line items",
+        "Downloadable PDF estimates and invoices",
+        "Multi-branch operational reporting across Emirates"
       ]
     },
     capabilities: [
       {
-        badge: "FTA Tax Invoicing",
-        title: "5% VAT Compliant Billing in AED",
-        desc: "Automate VAT calculations, print bilingual tax invoices with TRN, and manage cash, card, and bank transfers without accounting headaches."
+        badge: "AED Invoicing",
+        title: "Structured Estimates & Billing in AED",
+        desc: "Create clear repair quotations, convert approved jobs to invoices, and record cash, card, and bank transfer payments in AED."
       },
       {
-        badge: "WhatsApp Approvals",
-        title: "Instant Digital Job Cards & Estimates",
-        desc: "Send repair estimates, before-after photos, and vehicle inspection sheets directly to car owners on WhatsApp with 1-tap customer approval."
+        badge: "Customer Approvals",
+        title: "Digital Job Cards & Estimates",
+        desc: "Track vehicle intake, repair notes, inspection photos, and itemized customer estimates from one connected job card."
       },
       {
         badge: "Emirates Network",
         title: "Multi-Branch Workshop Control",
-        desc: "Centrally monitor workshops across Dubai (Al Quoz, Rashidiya), Abu Dhabi (Mussafah), and Sharjah from a single cloud dashboard."
+        desc: "Monitor workshops across Dubai, Abu Dhabi, and Sharjah from a single cloud dashboard where included in your plan."
       },
       {
         badge: "Parts & Procurement",
-        title: "Spare Parts & OEM Inventory",
-        desc: "Track fast-moving lubricants, OEM parts, and aftermarket spares in AED with low-stock alerts and supplier purchase orders."
+        title: "Spare Parts & Stock Tracking",
+        desc: "Track lubricants, OEM parts, and aftermarket spares in AED with low-stock alerts and supplier purchase records."
       },
       {
-        badge: "Extreme Climate Care",
-        title: "AC & Desert Climate Service Reminders",
-        desc: "Automate service alerts for summer AC checkups, radiator flushes, air filter changes, and battery health inspections tailored for GCC climates."
+        badge: "Service Follow-Up",
+        title: "Service Reminders & Customer History",
+        desc: "Maintain complete vehicle service history by registration number and track upcoming periodic maintenance due dates."
       },
       {
         badge: "Technician Tracking",
-        title: "Mechanic Productivity & Clocking",
-        desc: "Assign work orders to technicians, monitor labor hours in AED, and track mechanic productivity with biometric & selfie attendance."
+        title: "Mechanic Workload & Time Tracking",
+        desc: "Assign work orders to technicians, monitor job progress, and manage workshop staff access with role-based permissions."
       }
     ],
     workshopTypes: [
-      { title: "Luxury & German Car Garages", desc: "Specialized workflows for Mercedes, BMW, Audi, and Porsche multi-point checkups and diagnostics." },
-      { title: "Auto Repair & Quick Lube Centers", desc: "Fast-paced oil change, brake replacement, and routine periodic maintenance scheduling." },
-      { title: "Car Detailing & PPF Studios", desc: "Ceramic coating, paint protection film, and interior detailing stage tracking with photo proofs." },
-      { title: "Fleet Maintenance Workshops", desc: "Manage corporate commercial fleets, taxi fleets, and rental car maintenance contracts across the Emirates." }
+      { title: "Independent Mechanical Garages", desc: "Manage customer records, vehicle intake, job cards, estimates, parts, and invoices in one place." },
+      { title: "Multi-Service & Quick Lube Centers", desc: "Fast job intake, repeat customer records, periodic service tracking, and structured billing." },
+      { title: "Detailing & PPF Studios", desc: "Track appointments, before-and-after inspection photos, service packages, and customer billing." },
+      { title: "Fleet Maintenance Workshops", desc: "Organize commercial vehicle records, complete service histories, job tracking, and reports." }
     ],
     faqs: [
       {
-        question: "Does GarageSaarthi support UAE Federal Tax Authority (FTA) 5% VAT invoices?",
-        answer: "Yes, GarageSaarthi generates 100% compliant UAE Tax Invoices featuring your TRN (Tax Registration Number), clear 5% VAT line items, labor and parts splits, and downloadable PDF invoices in AED."
+        question: "Does GarageSaarthi support invoicing in AED for UAE workshops?",
+        answer: "Yes, GarageSaarthi lets you prepare itemized repair estimates and customer invoices in AED with clear parts and labor breakdowns."
       },
       {
-        question: "Can I use GarageSaarthi across multiple garage branches in Dubai and Abu Dhabi?",
-        answer: "Yes! GarageSaarthi provides built-in multi-branch management. Workshop owners can monitor revenue, job cards, parts inventory, and mechanic attendance across Al Quoz, Mussafah, Sharjah, and other locations from one unified dashboard."
+        question: "Can I use GarageSaarthi across multiple garage branches in the UAE?",
+        answer: "Yes. Multi-branch visibility is included in our Business plan (up to 5 branches) and custom Enterprise plans so you can monitor workshops across Emirates from one dashboard."
       },
       {
-        question: "How do WhatsApp customer notifications work in the UAE?",
-        answer: "You can automatically send service reminders, digital job cards, estimate approval requests, and invoice payment links to car owners' WhatsApp numbers with 1-click."
+        question: "Is onboarding and support available for UAE workshops?",
+        answer: "Yes. Our onboarding and customer support team assists UAE workshops remotely from India via video demos, guided setup, and online support."
       },
       {
-        question: "Is GarageSaarthi suitable for luxury and European car workshops?",
-        answer: "Absolutely. With vehicle inspection photo logs, custom multi-point checklists, diagnostic fault notes, and odometer tracking, it is ideal for high-end European, Japanese, and American car garages."
+        question: "Is GarageSaarthi suitable for specialist and multi-brand workshops?",
+        answer: "Yes. With vehicle inspection photo logs, custom checklists, service history records, and odometer tracking, it works well for independent and specialist car garages."
       }
     ]
   },

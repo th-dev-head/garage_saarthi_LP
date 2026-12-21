@@ -63,6 +63,60 @@ for (const file of pageFiles) {
       errors.push(`[Missing FAQPage] ${route}`);
     }
   }
+
+  // Non-www canonical/JSON-LD URL check
+  if (/https?:\/\/garagesaarthi\.com/.test(txt)) {
+    errors.push(`[Non-www URL] ${route} contains https://garagesaarthi.com (use https://www.garagesaarthi.com)`);
+  }
+
+  // Validate BreadcrumbList itemListElement entries are all ListItem with position, name, and item
+  const blIdx = txt.indexOf("BreadcrumbList");
+  if (blIdx !== -1) {
+    const ileMatch = txt.slice(blIdx).match(/["']?itemListElement["']?\s*:\s*\[/);
+    if (ileMatch) {
+      let i = blIdx + ileMatch.index + ileMatch[0].length;
+      const startArr = i;
+      let depth = 1;
+      while (i < txt.length && depth > 0) {
+        if (txt[i] === "[") depth++;
+        else if (txt[i] === "]") depth--;
+        i++;
+      }
+      const arr = txt.slice(startArr, i - 1);
+      let objDepth = 0;
+      let objStart = -1;
+      const positions = new Set();
+      for (let j = 0; j < arr.length; j++) {
+        if (arr[j] === "{") {
+          if (objDepth === 0) objStart = j;
+          objDepth++;
+        } else if (arr[j] === "}") {
+          objDepth--;
+          if (objDepth === 0 && objStart !== -1) {
+            const obj = arr.slice(objStart, j + 1);
+            if (!/["']@type["']\s*:\s*["']ListItem["']/.test(obj)) {
+              errors.push(`[Invalid BreadcrumbList Item] ${route} contains non-ListItem object in itemListElement`);
+            }
+            const posMatch = obj.match(/["']?position["']?\s*:\s*(\d+)/);
+            if (!posMatch) {
+              errors.push(`[BreadcrumbList Missing position] ${route}`);
+            } else if (positions.has(posMatch[1])) {
+              errors.push(`[BreadcrumbList Duplicate position] ${route} position ${posMatch[1]}`);
+            } else {
+              positions.add(posMatch[1]);
+            }
+            if (!/["']?name["']?\s*:/.test(obj)) {
+              errors.push(`[BreadcrumbList Missing name] ${route}`);
+            }
+            if (!/["']?item["']?\s*:/.test(obj)) {
+              errors.push(`[BreadcrumbList Missing item] ${route}`);
+            }
+            objStart = -1;
+          }
+        }
+      }
+    }
+  }
 }
 
 for (const [title, routes] of titleMap.entries()) {

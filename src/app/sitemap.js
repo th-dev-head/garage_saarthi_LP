@@ -518,7 +518,13 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/locations/united-arab-emirates/`,
+      url: `${baseUrl}/uae/`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/uae/pricing/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.85,
@@ -635,6 +641,12 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/blogs/track-mechanic-productivity-incentives-garage/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/resources/blogs/stop-garage-billing-arguments-whatsapp-estimates/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,

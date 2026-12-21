@@ -144,7 +144,7 @@ const Header = () => {
   };
 
   const locationsList = [
-    { name: "United Arab Emirates", href: "/locations/united-arab-emirates/", code: "ae", currency: "AED", tax: "5% VAT" },
+    { name: "United Arab Emirates", href: "/uae/", code: "ae", currency: "AED", tax: "AED Pricing" },
     { name: "Saudi Arabia", href: "/locations/saudi-arabia/", code: "sa", currency: "SAR", tax: "15% ZATCA" },
     { name: "India", href: "/locations/india/", code: "in", currency: "INR", tax: "18% GST" },
     { name: "United States", href: "/locations/united-states/", code: "us", currency: "USD", tax: "Sales Tax" },

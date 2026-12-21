@@ -65,20 +65,20 @@ const jsonLd = {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://www.garagesaarthi.com",
+          item: "https://www.garagesaarthi.com/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Solutions",
-          item: "https://www.garagesaarthi.com/solutions",
+          item: "https://www.garagesaarthi.com/solutions/",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Garage Management Software India",
           item:
-            "https://www.garagesaarthi.com/solutions/garage-management-software-india",
+            "https://www.garagesaarthi.com/solutions/garage-management-software-india/",
         },
       ],
     },

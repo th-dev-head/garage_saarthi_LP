@@ -65,20 +65,20 @@ const jsonLd = {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://www.garagesaarthi.com",
+          item: "https://www.garagesaarthi.com/",
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Solutions",
-          item: "https://www.garagesaarthi.com/solutions",
+          item: "https://www.garagesaarthi.com/solutions/",
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "Best Workshop Management Software",
           item:
-            "https://www.garagesaarthi.com/solutions/best-workshop-management-software",
+            "https://www.garagesaarthi.com/solutions/best-workshop-management-software/",
         },
       ],
     },
