@@ -43,6 +43,7 @@ export async function getCachedBlogs() {
                 })
               : "Recent",
             excerpt: b.excerpt,
+            coverImage: b.coverImage || null,
             author: b.author || {
               name: "GarageSaarthi Editorial Team",
               role: "Automotive Operations Specialist",
