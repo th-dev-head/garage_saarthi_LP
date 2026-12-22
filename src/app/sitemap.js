@@ -50,6 +50,36 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/videos/`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/videos/dashboard-explained/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/videos/create-account-free-trial/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/videos/how-to-login/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/videos/ai-assistance-tutorial/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/features/ai/`,
       lastModified,
       changeFrequency: "weekly",

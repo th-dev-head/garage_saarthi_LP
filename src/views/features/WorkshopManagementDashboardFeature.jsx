@@ -1,6 +1,8 @@
 import PageLayout from "@/src/components/common/PageLayout";
 import React from "react";
 import WMDHero from "../../components/features/workshop-management-dashboard/WMDHero";
+import VideoEmbedSection from "@/src/components/common/VideoEmbedSection";
+import { getVideosBySlugs } from "@/src/data/videosData";
 import WMDDefinition from "../../components/features/workshop-management-dashboard/WMDDefinition";
 import WMDProblem from "../../components/features/workshop-management-dashboard/WMDProblem";
 import WMDCoreCapabilities from "../../components/features/workshop-management-dashboard/WMDCoreCapabilities";
@@ -13,9 +15,18 @@ import WMDFAQ from "../../components/features/workshop-management-dashboard/WMDF
 import WMDFinalCTA from "../../components/features/workshop-management-dashboard/WMDFinalCTA";
 
 export default function WorkshopManagementDashboardFeature() {
+  const dashboardVideos = getVideosBySlugs(["dashboard-explained"]);
+
   return (
     <PageLayout>
       <WMDHero />
+      <VideoEmbedSection
+        videos={dashboardVideos}
+        badge="Dashboard Walkthrough"
+        heading="Watch the Dashboard Overview Tutorial"
+        subheading="Learn how to track live job cards, revenue collections, staff attendance, and spare parts stock in English or Hindi."
+        bgClass="bg-slate-50"
+      />
       <WMDDefinition />
       <WMDProblem />
       <WMDCoreCapabilities />

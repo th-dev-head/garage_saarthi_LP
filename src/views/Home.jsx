@@ -3,7 +3,9 @@ import React from 'react';
 import Hero from '../components/Hero';
 import ProductDefinition from '../components/ProductDefinition';
 import DashboardFeatures from '../components/DashboardFeatures';
-import DemoVideoSection from '../components/DemoVideoSection';
+import DemoVideoSection from "../components/DemoVideoSection";
+import VideoEmbedSection from "@/src/components/common/VideoEmbedSection";
+import { getVideosBySlugs } from "@/src/data/videosData";
 import IndustrialBenefits from "../components/IndustrialBenefits";
 import DigitalOperations from "../components/DigitalOperations";
 import SmartDashboard from "../components/SmartDashboard";
@@ -19,12 +21,27 @@ import FAQSection from "../components/FAQSection";
 import FinalCTA from "../components/FinalCTA";
 import ContactSection from "../components/ContactSection";
 
-const Home = () => {
+const Home = ({ showGettingStartedVideos = false }) => {
+  const gettingStartedVideos = showGettingStartedVideos
+    ? getVideosBySlugs(["create-account-free-trial", "how-to-login"])
+    : [];
+
   return (
     <PageLayout className="bg-white">
       <Hero />
-      <DashboardFeatures />
-      {/* <DemoVideoSection /> */}
+      {showGettingStartedVideos ? (
+        <VideoEmbedSection
+          videos={gettingStartedVideos}
+          badge="Getting Started"
+          heading="Create Your Account & Login in Minutes"
+          subheading="Watch step-by-step setup and login tutorials in English or Hindi right after downloading the app."
+          bgClass="bg-slate-50"
+          showTabs
+        />
+      ) : (
+        <DashboardFeatures />
+      )}
+      <DemoVideoSection bgClass={showGettingStartedVideos ? "bg-white" : "bg-slate-50"} />
       <IndustrialBenefits />
       <DigitalOperations />
       <SmartDashboard />
