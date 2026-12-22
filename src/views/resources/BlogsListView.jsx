@@ -106,15 +106,34 @@ function MidGridCTA({ onClick }) {
         </p>
       </div>
       <Button
-        variant="hero"
+        variant="trial"
         onClick={onClick}
-        className="shrink-0 !py-3 !px-6 text-sm cursor-pointer shadow-lg hover:shadow-orange-500/25 transition-all"
+        icon={<FaArrowRight className="w-3.5 h-3.5" />}
+        className="shrink-0"
       >
         Start 7-Day Free Trial
-        <FaArrowRight className="w-3.5 h-3.5 ml-2" />
       </Button>
     </div>
   );
+}
+
+function getPaginationItems(currentPage, totalPages) {
+  if (totalPages <= 7) {
+    return Array.from({ length: totalPages }, (_, i) => i + 1);
+  }
+
+  const items = [1];
+  if (currentPage > 3) items.push("start-ellipsis");
+
+  const start = Math.max(2, currentPage - 1);
+  const end = Math.min(totalPages - 1, currentPage + 1);
+  for (let i = start; i <= end; i++) {
+    items.push(i);
+  }
+
+  if (currentPage < totalPages - 2) items.push("end-ellipsis");
+  items.push(totalPages);
+  return items;
 }
 
 export default function BlogsListView() {
@@ -145,17 +164,30 @@ export default function BlogsListView() {
     });
   }, [blogsList, selectedTag, searchQuery]);
 
-  const showFeatured =
-    selectedTag === "all" &&
-    !searchQuery.trim() &&
-    currentPage === 1 &&
-    filteredBlogs.length > 1;
+  const hasFeaturedOnPage1 =
+    selectedTag === "all" && !searchQuery.trim() && filteredBlogs.length > 1;
+  const showFeatured = hasFeaturedOnPage1 && currentPage === 1;
   const featuredBlog = showFeatured ? filteredBlogs[0] : null;
-  const gridSource = showFeatured ? filteredBlogs.slice(1) : filteredBlogs;
+  const gridSource = hasFeaturedOnPage1 ? filteredBlogs.slice(1) : filteredBlogs;
 
   const totalPages = Math.max(1, Math.ceil(gridSource.length / ITEMS_PER_PAGE));
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
   const displayedBlogs = gridSource.slice(startIndex, startIndex + ITEMS_PER_PAGE);
+
+  const totalMatching = filteredBlogs.length;
+  const showingStart =
+    totalMatching === 0 ? 0 : showFeatured ? 1 : (hasFeaturedOnPage1 ? 1 : 0) + startIndex + 1;
+  const showingEnd =
+    totalMatching === 0
+      ? 0
+      : showFeatured
+      ? 1 + displayedBlogs.length
+      : (hasFeaturedOnPage1 ? 1 : 0) + startIndex + displayedBlogs.length;
+
+  const paginationItems = useMemo(
+    () => getPaginationItems(currentPage, totalPages),
+    [currentPage, totalPages]
+  );
 
   const firstRowBlogs = displayedBlogs.slice(0, 3);
   const remainingBlogs = displayedBlogs.slice(3);
@@ -258,7 +290,7 @@ export default function BlogsListView() {
               <span>The GarageSaarthi Blog</span>
             </span>
 
-            <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
+            <h1 className="text-3xl md:text-5xl font-bold tracking-tight mb-6 leading-tight">
               Garage Management{" "}
               <GradientUnderline>Articles & Actionable Guides</GradientUnderline>
             </h1>
@@ -352,6 +384,25 @@ export default function BlogsListView() {
             </div>
           </div>
 
+          {/* Results Summary Caption */}
+          {totalMatching > 0 && (
+            <div className="mb-5 flex items-center justify-between text-xs sm:text-sm text-[#6B7280]">
+              <p>
+                Showing{" "}
+                <span className="font-semibold text-[#111827]">
+                  {showingStart}–{showingEnd}
+                </span>{" "}
+                of <span className="font-semibold text-[#111827]">{totalMatching}</span>{" "}
+                {totalMatching === 1 ? "article" : "articles"}
+              </p>
+              {totalPages > 1 && (
+                <p className="text-xs text-slate-400 font-medium">
+                  Page {currentPage} of {totalPages}
+                </p>
+              )}
+            </div>
+          )}
+
           {/* Featured Top Article */}
           {featuredBlog && (
             <article className="mb-8 bg-white rounded-2xl border border-slate-200/80 hover:border-[#B02E0C]/40 shadow-sm hover:shadow-md transition-all overflow-hidden group grid grid-cols-1 lg:grid-cols-12">
@@ -376,7 +427,7 @@ export default function BlogsListView() {
                   </span>
                 </div>
 
-                <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[#111827] group-hover:text-[#B02E0C] transition-colors leading-tight">
+                <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#111827] group-hover:text-[#B02E0C] transition-colors leading-tight">
                   <Link href={`/resources/blogs/${featuredBlog.slug}/`}>
                     {featuredBlog.title}
                   </Link>
@@ -459,20 +510,31 @@ export default function BlogsListView() {
                 <FaChevronLeft className="w-2.5 h-2.5" /> Previous
               </button>
 
-              {Array.from({ length: totalPages }, (_, i) => i + 1).map((pageNum) => (
-                <button
-                  key={pageNum}
-                  type="button"
-                  onClick={() => handlePageChange(pageNum)}
-                  className={`w-9 h-9 rounded-xl text-xs font-bold transition-all cursor-pointer ${
-                    currentPage === pageNum
-                      ? "bg-[#B02E0C] text-white shadow-xs"
-                      : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-50"
-                  }`}
-                >
-                  {pageNum}
-                </button>
-              ))}
+              {paginationItems.map((item) =>
+                typeof item === "string" ? (
+                  <span
+                    key={item}
+                    aria-hidden="true"
+                    className="w-8 h-9 flex items-center justify-center text-xs font-bold text-slate-400 select-none"
+                  >
+                    …
+                  </span>
+                ) : (
+                  <button
+                    key={item}
+                    type="button"
+                    onClick={() => handlePageChange(item)}
+                    aria-current={currentPage === item ? "page" : undefined}
+                    className={`w-9 h-9 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                      currentPage === item
+                        ? "bg-[#B02E0C] text-white shadow-xs"
+                        : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-50"
+                    }`}
+                  >
+                    {item}
+                  </button>
+                )
+              )}
 
               <button
                 type="button"
