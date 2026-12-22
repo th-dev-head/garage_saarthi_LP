@@ -103,7 +103,7 @@ export default function BlogDetailView({ blog, relatedBlogs = [] }) {
           </span>
 
           {/* Title */}
-          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold tracking-tight mb-6 leading-tight max-w-3xl">
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-bold tracking-tight mb-6 leading-tight max-w-3xl">
             {blog.title}
           </h1>
 
