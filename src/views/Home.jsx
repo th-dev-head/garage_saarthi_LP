@@ -41,10 +41,10 @@ const Home = ({ showGettingStartedVideos = false }) => {
       ) : (
         <DashboardFeatures />
       )}
-      <DemoVideoSection bgClass={showGettingStartedVideos ? "bg-white" : "bg-slate-50"} />
       <IndustrialBenefits />
       <DigitalOperations />
       <SmartDashboard />
+      <DemoVideoSection bgClass="bg-white" />
       <MultiBranchPromo />
       <CustomerRetentionPromo />
       <StaffManagementPromo />
