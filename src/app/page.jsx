@@ -20,31 +20,5 @@ export const metadata = {
 };
 
 export default function Page() {
-  const videoJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    name: "GarageSaarthi Complete Platform Demo – Garage Management Software",
-    description:
-      "Full walkthrough of GarageSaarthi garage management software: workshop setup, digital job cards, spare parts inventory, GST billing, and customer management.",
-    thumbnailUrl: "https://i.ytimg.com/vi/ZdR4eZQX4H4/maxresdefault.jpg",
-    uploadDate: "2026-01-15T00:00:00+05:30",
-    contentUrl: "https://www.youtube.com/watch?v=ZdR4eZQX4H4",
-    embedUrl: "https://www.youtube.com/embed/ZdR4eZQX4H4",
-    publisher: {
-      "@id": "https://www.garagesaarthi.com/#organization",
-    },
-    about: {
-      "@id": "https://www.garagesaarthi.com/#software",
-    },
-  };
-
-  return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
-      />
-      <Home />
-    </>
-  );
+  return <Home />;
 }

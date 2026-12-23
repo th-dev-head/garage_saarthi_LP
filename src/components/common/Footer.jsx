@@ -205,6 +205,7 @@ const Footer = () => {
               <h3 className="text-text-dark font-bold text-sm tracking-wide uppercase">Support &amp; Tools</h3>
               <ul className="space-y-2.5">
                 {[
+                  { label: "Video Tutorials", link: "/videos/" },
                   { label: "Free Calculators", link: "/resources/tools/" },
                   { label: "Trust Centre", link: "/trust/" },
                   { label: "Help & Documentation", link: "https://help.garagesaarthi.com/", external: true },
