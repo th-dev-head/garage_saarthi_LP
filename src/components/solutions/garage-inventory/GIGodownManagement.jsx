@@ -140,47 +140,47 @@ export default function GIGodownManagement() {
             </div>
 
             {/* Selected Item Transfer Visual Card */}
-            <div className="p-4 bg-slate-900 text-white rounded-2xl space-y-4 border border-slate-800">
+            <div className="p-4 bg-slate-50 text-slate-900 rounded-2xl space-y-4 border border-slate-200">
               <div className="flex justify-between items-center text-xs">
                 <div>
-                  <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Item Selected</span>
-                  <h4 className="font-bold text-sm text-white">{activeItem.name}</h4>
+                  <span className="text-[10px] text-slate-500 uppercase font-bold tracking-wider">Item Selected</span>
+                  <h4 className="font-bold text-sm text-slate-900">{activeItem.name}</h4>
                 </div>
-                <span className="text-xs font-mono text-primary-light bg-primary/20 px-2 py-0.5 rounded">
+                <span className="text-xs font-mono text-[#B02E0C] bg-[#EFE9E7] px-2 py-0.5 rounded font-semibold">
                   {activeItem.sku}
                 </span>
               </div>
 
               {/* Balances Before Transfer */}
               <div className="grid grid-cols-2 gap-3 text-xs">
-                <div className="p-3 bg-slate-800 rounded-xl border border-slate-700">
-                  <span className="text-[10px] text-slate-400 uppercase font-bold block">🏢 Godown Warehouse</span>
-                  <span className="text-sm font-bold text-amber-400 block mt-0.5">
+                <div className="p-3 bg-white rounded-xl border border-slate-200">
+                  <span className="text-[10px] text-slate-500 uppercase font-bold block">🏢 Godown Warehouse</span>
+                  <span className="text-sm font-bold text-amber-700 block mt-0.5">
                     {activeItem.godown} {activeItem.unit} Available
                   </span>
                 </div>
-                <div className="p-3 bg-slate-800 rounded-xl border border-slate-700">
-                  <span className="text-[10px] text-slate-400 uppercase font-bold block">🏪 Shop Floor (Active)</span>
-                  <span className="text-sm font-bold text-emerald-400 block mt-0.5">
+                <div className="p-3 bg-white rounded-xl border border-slate-200">
+                  <span className="text-[10px] text-slate-500 uppercase font-bold block">🏪 Shop Floor (Active)</span>
+                  <span className="text-sm font-bold text-emerald-700 block mt-0.5">
                     {activeItem.shop} {activeItem.unit} Current
                   </span>
                 </div>
               </div>
 
               {/* Transfer Direction & Projected Preview */}
-              <div className="p-3 bg-slate-950/80 rounded-xl border border-slate-800 text-xs space-y-2">
-                <div className="flex justify-between items-center text-slate-300">
+              <div className="p-3 bg-white rounded-xl border border-slate-200 text-xs space-y-2">
+                <div className="flex justify-between items-center text-slate-700">
                   <span className="font-semibold flex items-center gap-1.5">
-                    <FaExchangeAlt className="w-3 h-3 text-primary" /> Transfer Qty:
+                    <FaExchangeAlt className="w-3 h-3 text-[#B02E0C]" /> Transfer Qty:
                   </span>
-                  <span className="font-bold text-white text-sm">+{activeItem.transfer} {activeItem.unit}</span>
+                  <span className="font-bold text-slate-900 text-sm">+{activeItem.transfer} {activeItem.unit}</span>
                 </div>
 
-                <div className="border-t border-slate-800 pt-2 flex justify-between items-center text-[11px]">
-                  <span className="text-slate-400">Projected Balances:</span>
-                  <div className="font-mono text-slate-200">
-                    Godown: <span className="text-amber-400 font-bold">{activeItem.godown - activeItem.transfer}</span> | Shop:{" "}
-                    <span className="text-emerald-400 font-bold">{activeItem.shop + activeItem.transfer} {activeItem.unit}</span>
+                <div className="border-t border-slate-100 pt-2 flex justify-between items-center text-[11px]">
+                  <span className="text-slate-500">Projected Balances:</span>
+                  <div className="font-mono text-slate-700">
+                    Godown: <span className="text-amber-700 font-bold">{activeItem.godown - activeItem.transfer}</span> | Shop:{" "}
+                    <span className="text-emerald-700 font-bold">{activeItem.shop + activeItem.transfer} {activeItem.unit}</span>
                   </div>
                 </div>
               </div>

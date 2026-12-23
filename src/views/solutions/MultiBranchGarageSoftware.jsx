@@ -2,6 +2,7 @@ import PageLayout from "@/src/components/common/PageLayout";
 import React from "react";
 
 import MBHero from "../../components/solutions/multi-branch/MBHero";
+import MBVisualHighlight from "../../components/solutions/multi-branch/MBVisualHighlight";
 import MBDefinition from "../../components/solutions/multi-branch/MBDefinition";
 import MBCentralized from "../../components/solutions/multi-branch/MBCentralized";
 import MBOperations from "../../components/solutions/multi-branch/MBOperations";
@@ -25,6 +26,7 @@ export default function MultiBranchGarageSoftware() {
       <MBHero />
       <MBDefinition />
       <MBCentralized />
+      <MBVisualHighlight bgClass="bg-white" />
       <MBOperations />
       <MBCentralVisibility />
       <MBBranchReports />

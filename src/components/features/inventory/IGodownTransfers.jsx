@@ -176,26 +176,26 @@ export default function IGodownTransfers() {
         {/* Interactive Dual-Panel Showcase */}
         <div className="bg-white rounded-xl border border-slate-200 shadow-xl overflow-hidden">
           {/* Top Bar with Mode Switcher */}
-          <div className="p-4 md:p-6 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-4 border-b border-slate-800">
+          <div className="p-4 md:p-6 bg-slate-50 text-[#111827] flex flex-wrap items-center justify-between gap-4 border-b border-slate-200">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-primary/20 border border-primary/40 flex items-center justify-center text-primary font-bold">
+              <div className="w-10 h-10 rounded-xl bg-[#EFE9E7] border border-primary/15 flex items-center justify-center text-primary font-bold">
                 <FaExchangeAlt className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-base md:text-lg font-bold">Godown Warehouse &amp; Transfer Hub</h3>
-                <p className="text-xs text-slate-400">Live multi-location stock routing &amp; audit logging engine</p>
+                <h3 className="text-base md:text-lg font-bold text-[#111827]">Godown Warehouse &amp; Transfer Hub</h3>
+                <p className="text-xs text-[#6B7280]">Live multi-location stock routing &amp; audit logging engine</p>
               </div>
             </div>
 
             {/* View Mode Tabs */}
-            <div className="flex bg-slate-800 p-1 rounded-xl border border-slate-700 text-xs">
+            <div className="flex bg-white p-1 rounded-xl border border-slate-200 text-xs shadow-2xs">
               <button
                 type="button"
                 onClick={() => setActiveTab("transfer")}
                 className={`px-3.5 py-1.5 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
                   activeTab === "transfer"
-                    ? "bg-primary text-white shadow"
-                    : "text-slate-300 hover:text-white"
+                    ? "bg-primary text-white shadow-xs"
+                    : "text-slate-600 hover:text-slate-900"
                 }`}
               >
                 <FaExchangeAlt className="w-3 h-3" /> Quick Stock Transfer
@@ -205,8 +205,8 @@ export default function IGodownTransfers() {
                 onClick={() => setActiveTab("history")}
                 className={`px-3.5 py-1.5 rounded-lg font-semibold transition-all cursor-pointer flex items-center gap-1.5 ${
                   activeTab === "history"
-                    ? "bg-primary text-white shadow"
-                    : "text-slate-300 hover:text-white"
+                    ? "bg-primary text-white shadow-xs"
+                    : "text-slate-600 hover:text-slate-900"
                 }`}
               >
                 <FaHistory className="w-3 h-3" /> Transfer Audit Ledger
@@ -311,12 +311,12 @@ export default function IGodownTransfers() {
 
               {/* Right Column: Quantity, Projected Balances & Transfer Action */}
               <div className="lg:col-span-6 space-y-6">
-                <div className="p-6 bg-slate-900 text-white rounded-2xl space-y-5 border border-slate-800 shadow-md">
-                  <div className="flex items-center justify-between border-b border-slate-800 pb-3">
-                    <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
+                <div className="p-6 bg-slate-50 text-[#111827] rounded-2xl space-y-5 border border-slate-200/80 shadow-xs">
+                  <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+                    <span className="text-xs font-bold uppercase tracking-wider text-slate-700">
                       3. Transfer Parameters
                     </span>
-                    <span className="text-xs text-primary-light font-semibold bg-primary/20 px-2.5 py-0.5 rounded-full">
+                    <span className="text-xs text-primary font-semibold bg-[#EFE9E7] px-2.5 py-0.5 rounded-full">
                       Real-time Validation
                     </span>
                   </div>
@@ -324,13 +324,13 @@ export default function IGodownTransfers() {
                   {/* Quantity Input */}
                   <div className="space-y-2">
                     <div className="flex justify-between items-center text-xs">
-                      <label htmlFor="transfer-qty-input" className="text-slate-300 font-semibold">
+                      <label htmlFor="transfer-qty-input" className="text-slate-700 font-semibold">
                         Transfer Quantity ({selectedItem.unit})
                       </label>
                       <button
                         type="button"
                         onClick={() => setTransferQty(sourceAvailable)}
-                        className="text-primary-light hover:underline font-bold text-[11px] cursor-pointer"
+                        className="text-primary hover:underline font-bold text-[11px] cursor-pointer"
                       >
                         Transfer Max ({sourceAvailable})
                       </button>
@@ -343,7 +343,7 @@ export default function IGodownTransfers() {
                         max={sourceAvailable}
                         value={transferQty}
                         onChange={(e) => setTransferQty(Math.max(1, Number(e.target.value) || 1))}
-                        className="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-2.5 text-white font-bold text-base focus:outline-hidden focus:border-primary"
+                        className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2.5 text-[#111827] font-bold text-base focus:outline-hidden focus:border-primary"
                       />
                       <div className="flex gap-1.5">
                         {[5, 10, 20].map((quickQty) => (
@@ -351,7 +351,7 @@ export default function IGodownTransfers() {
                             key={quickQty}
                             type="button"
                             onClick={() => setTransferQty(Math.min(quickQty, sourceAvailable))}
-                            className="px-2.5 py-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 rounded-lg text-xs font-bold text-slate-200 cursor-pointer"
+                            className="px-2.5 py-2 bg-white hover:bg-[#EFE9E7] border border-slate-200 rounded-lg text-xs font-bold text-slate-700 hover:text-primary cursor-pointer transition-colors"
                           >
                             +{quickQty}
                           </button>
@@ -362,17 +362,17 @@ export default function IGodownTransfers() {
 
                   {/* Transfer Reason */}
                   <div className="space-y-2">
-                    <label htmlFor="transfer-reason-select" className="text-xs text-slate-300 font-semibold block">
+                    <label htmlFor="transfer-reason-select" className="text-xs text-slate-700 font-semibold block">
                       Transfer Reason / Audit Note
                     </label>
                     <select
                       id="transfer-reason-select"
                       value={selectedReason}
                       onChange={(e) => setSelectedReason(e.target.value)}
-                      className="w-full bg-slate-800 border border-slate-700 rounded-xl px-4 py-2 text-xs text-white focus:outline-hidden focus:border-primary cursor-pointer"
+                      className="w-full bg-white border border-slate-200 rounded-xl px-4 py-2 text-xs text-[#111827] focus:outline-hidden focus:border-primary cursor-pointer"
                     >
                       {transferReasons.map((reason, idx) => (
-                        <option key={idx} value={reason} className="bg-slate-900 text-white">
+                        <option key={idx} value={reason} className="bg-white text-[#111827]">
                           {reason}
                         </option>
                       ))}
@@ -380,28 +380,28 @@ export default function IGodownTransfers() {
                   </div>
 
                   {/* Live Projected Balances Display */}
-                  <div className="p-4 bg-slate-950/80 rounded-xl border border-slate-800 space-y-3">
-                    <div className="flex items-center gap-1.5 text-xs font-bold text-slate-300">
+                  <div className="p-4 bg-white rounded-xl border border-slate-200 space-y-3">
+                    <div className="flex items-center gap-1.5 text-xs font-bold text-slate-700">
                       <FaInfoCircle className="text-primary w-3.5 h-3.5" />
                       <span>Projected Live Balance Preview</span>
                     </div>
 
                     <div className="grid grid-cols-2 gap-3 text-xs">
-                      <div className="p-2.5 bg-slate-900 rounded-lg border border-slate-800">
-                        <span className="text-[10px] text-slate-400 block">{sourceName}</span>
+                      <div className="p-2.5 bg-slate-50 rounded-lg border border-slate-200/80">
+                        <span className="text-[10px] text-slate-500 block">{sourceName}</span>
                         <div className="flex items-center gap-2 mt-1">
-                          <span className="line-through text-slate-500 font-semibold">{sourceAvailable}</span>
-                          <span className="font-bold text-amber-400 text-sm">➔ {sourceProjected}</span>
-                          <span className="text-[10px] text-slate-400">{selectedItem.unit}</span>
+                          <span className="line-through text-slate-400 font-semibold">{sourceAvailable}</span>
+                          <span className="font-bold text-amber-600 text-sm">➔ {sourceProjected}</span>
+                          <span className="text-[10px] text-slate-500">{selectedItem.unit}</span>
                         </div>
                       </div>
 
-                      <div className="p-2.5 bg-slate-900 rounded-lg border border-slate-800">
-                        <span className="text-[10px] text-slate-400 block">{destName}</span>
+                      <div className="p-2.5 bg-slate-50 rounded-lg border border-slate-200/80">
+                        <span className="text-[10px] text-slate-500 block">{destName}</span>
                         <div className="flex items-center gap-2 mt-1">
-                          <span className="line-through text-slate-500 font-semibold">{destCurrent}</span>
-                          <span className="font-bold text-emerald-400 text-sm">➔ {destProjected}</span>
-                          <span className="text-[10px] text-slate-400">{selectedItem.unit}</span>
+                          <span className="line-through text-slate-400 font-semibold">{destCurrent}</span>
+                          <span className="font-bold text-emerald-600 text-sm">➔ {destProjected}</span>
+                          <span className="text-[10px] text-slate-500">{selectedItem.unit}</span>
                         </div>
                       </div>
                     </div>
@@ -411,14 +411,14 @@ export default function IGodownTransfers() {
                   <button
                     type="button"
                     onClick={handleSimulateTransfer}
-                    className="w-full py-3 bg-gradient-to-r from-primary to-orange-600 hover:from-primary-dark hover:to-orange-700 text-white font-bold rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 cursor-pointer text-sm"
+                    className="w-full py-3 bg-gradient-to-r from-primary to-orange-600 hover:from-primary-dark hover:to-orange-700 text-white font-bold rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer text-sm"
                   >
                     <FaCheckCircle className="w-4 h-4" /> Execute Stock Transfer
                   </button>
 
                   {transferredSuccess && (
-                    <div className="p-3 bg-emerald-950/80 border border-emerald-600/60 rounded-xl text-emerald-300 text-xs flex items-center gap-2 animate-fadeIn">
-                      <FaCheckCircle className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl text-emerald-700 text-xs flex items-center gap-2 animate-fadeIn">
+                      <FaCheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
                       <span>
                         Transferred <strong>{validQty} {selectedItem.unit}</strong> to {destName} successfully! Audit logged.
                       </span>

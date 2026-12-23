@@ -16,7 +16,7 @@ import {
 } from "react-icons/fa";
 import GradientUnderline from "../../common/GradientUnderline";
 
-export default function VMInteractiveDemo() {
+export default function VMInteractiveDemo({ bgClass = "bg-white" }) {
   const [selectedSupplierId, setSelectedSupplierId] = useState("1");
   const [filterType, setFilterType] = useState("ALL"); // ALL | PURCHASE | PAYMENT
   const [showPaymentModal, setShowPaymentModal] = useState(false);
@@ -182,7 +182,7 @@ export default function VMInteractiveDemo() {
   });
 
   return (
-    <section id="supplier-ledger-demo" className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center scroll-mt-20">
+    <section id="supplier-ledger-demo" className={`py-16 md:py-24 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center scroll-mt-20`}>
       <div className="mx-auto max-w-full lg:max-w-5xl 2xl:max-w-full w-full">
         
         {/* Header */}

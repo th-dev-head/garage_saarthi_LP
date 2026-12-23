@@ -327,12 +327,6 @@ export default function sitemap() {
       changeFrequency: "monthly",
       priority: 0.9,
     },
-    {
-      url: `${baseUrl}/feature/`,
-      lastModified,
-      changeFrequency: "monthly",
-      priority: 0.7,
-    },
 
     // Workshop Operations Features
     {
@@ -683,6 +677,12 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/blogs/oem-vs-oes-vs-aftermarket-parts-pricing-guide/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/resources/blogs/garage-service-reminder-whatsapp-retention/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,

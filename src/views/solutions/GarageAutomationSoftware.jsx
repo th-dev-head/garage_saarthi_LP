@@ -6,6 +6,9 @@ import GAProblem from "../../components/solutions/garage-automation/GAProblem";
 import GAWorkflow from "../../components/solutions/garage-automation/GAWorkflow";
 import GAManualVsAuto from "../../components/solutions/garage-automation/GAManualVsAuto";
 import GAConnected from "../../components/solutions/garage-automation/GAConnected";
+import GAutoVisualHighlight from "../../components/solutions/garage-automation/GAutoVisualHighlight";
+import VideoEmbedSection from "@/src/components/common/VideoEmbedSection";
+import { getVideosBySlugs } from "@/src/data/videosData";
 import GAServiceReminders from "../../components/solutions/garage-automation/GAServiceReminders";
 import GABilling from "../../components/solutions/garage-automation/GABilling";
 import GAInventory from "../../components/solutions/garage-automation/GAInventory";
@@ -20,6 +23,8 @@ import GAFAQ from "../../components/solutions/garage-automation/GAFAQ";
 import GAFinalCTA from "../../components/solutions/garage-automation/GAFinalCTA";
 
 export default function GarageAutomationSoftware() {
+  const aiVideos = getVideosBySlugs(["ai-assistance-tutorial"]);
+
   return (
     <PageLayout>      
       <GAHero />
@@ -27,6 +32,14 @@ export default function GarageAutomationSoftware() {
       <GAWorkflow />
       <GAManualVsAuto />
       <GAConnected />
+      <GAutoVisualHighlight bgClass="bg-slate-50" />
+      <VideoEmbedSection
+        videos={aiVideos}
+        badge="AI Video Tutorial"
+        heading="See GarageSaarthi AI Assistant in Action"
+        subheading="Watch how automated workshop workflows pair with natural-language AI insights over live job cards, dues, and stock alerts — available in English and Hindi."
+        bgClass="bg-white"
+      />
       <GAServiceReminders />
       <GABilling />
       <GAInventory />

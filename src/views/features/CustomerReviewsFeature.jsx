@@ -9,6 +9,7 @@ import CRRatingModules from "../../components/features/customer-reviews/CRRating
 import CRReviewChannels from "../../components/features/customer-reviews/CRReviewChannels";
 import CRWorkflow from "../../components/features/customer-reviews/CRWorkflow";
 import CRWorkshopTypes from "../../components/features/customer-reviews/CRWorkshopTypes";
+import CRVisualHighlight from "../../components/features/customer-reviews/CRVisualHighlight";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import CRFAQ from "../../components/features/customer-reviews/CRFAQ";
@@ -25,8 +26,9 @@ export default function CustomerReviewsFeature() {
       <CRReviewChannels />
       <CRWorkflow />
       <CRWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
+      <CRVisualHighlight bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
       <CRFAQ />
       <CRFinalCTA />
     </PageLayout>

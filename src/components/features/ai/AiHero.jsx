@@ -1,12 +1,13 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { FaArrowRight, FaRobot, FaShieldAlt, FaCheckCircle } from "react-icons/fa";
 import { FRONTEND_URL } from "@/src/config/env";
 import PlayStoreBadge from "../../common/PlayStoreBadge";
 import AppStoreBadge from "../../common/AppStoreBadge";
 import { trackEvent } from "@/src/utils/pixel";
+import aiCopilotImg from "../../../assets/optimized/ai/ai-copilot-hero.webp";
 
 const sampleQueries = [
   {
@@ -27,6 +28,8 @@ const sampleQueries = [
 ];
 
 export default function AiHero() {
+  const [selectedQueryIdx, setSelectedQueryIdx] = useState(0);
+
   const handleTrialClick = () => {
     trackEvent("ai_cta_click", {
       page_path: "/features/ai/",
@@ -42,8 +45,8 @@ export default function AiHero() {
       <div className="absolute -top-32 -right-32 w-[500px] h-[500px] bg-orange-500/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute -bottom-24 -left-24 w-[400px] h-[400px] bg-primary/10 rounded-full blur-3xl pointer-events-none" />
 
-      <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div className="mx-auto max-w-6xl w-full relative z-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 items-center">
           {/* Left Copy */}
           <div className="space-y-6">
             <span className="text-xs uppercase tracking-widest bg-orange-600/30 text-orange-400 px-3 py-1.5 rounded-full border border-orange-500/20 font-semibold mb-2 inline-block">
@@ -90,28 +93,57 @@ export default function AiHero() {
 
           {/* Right Concept / Capability Preview Card */}
           <div className="flex justify-center md:justify-end w-full">
-            <div className="bg-white/10 backdrop-blur-md border border-white/10 rounded-2xl p-6 shadow-2xl w-full max-w-[360px] lg:max-w-md">
-              <div className="flex justify-between items-center pb-4 mb-4 border-b border-white/10">
+            <div className="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 md:p-6 shadow-2xl w-full max-w-md lg:max-w-lg space-y-4">
+              <div className="flex justify-between items-center pb-3 border-b border-white/10">
                 <span className="text-xs font-bold text-white flex items-center gap-2">
-                  <FaRobot className="text-amber-400 w-4 h-4" /> Illustrative Copilot Queries
+                  <span className="relative flex h-2.5 w-2.5">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75" />
+                    <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-orange-500" />
+                  </span>
+                  <FaRobot className="text-amber-400 w-4 h-4" /> Interactive Copilot Preview
                 </span>
                 <span className="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded font-semibold inline-flex items-center gap-1">
                   <FaShieldAlt className="w-2.5 h-2.5" /> Read-Only Scoped
                 </span>
               </div>
-              <div className="space-y-3.5">
-                {sampleQueries.map((item, idx) => (
-                  <div key={idx} className="bg-white/5 p-3.5 rounded-xl border border-white/5 space-y-1">
-                    <span className="text-[10px] uppercase tracking-wider text-orange-300 font-semibold block">
-                      {item.module}
-                    </span>
-                    <p className="text-xs font-bold text-white">&ldquo;{item.prompt}&rdquo;</p>
-                    <p className="text-[11px] text-slate-300 flex items-start gap-1.5 pt-0.5">
-                      <FaCheckCircle className="w-3 h-3 text-emerald-400 shrink-0 mt-0.5" />
-                      <span>{item.answer}</span>
-                    </p>
-                  </div>
-                ))}
+
+              <div className="overflow-hidden rounded-xl border border-white/10 bg-slate-900/60">
+                <img
+                  src={typeof aiCopilotImg === "object" ? aiCopilotImg.src : aiCopilotImg}
+                  alt="GarageSaarthi AI Workshop Copilot live dashboard and chat interface"
+                  width={960}
+                  height={540}
+                  className="w-full h-auto object-cover aspect-video"
+                />
+              </div>
+
+              <div className="space-y-2.5">
+                {sampleQueries.map((item, idx) => {
+                  const isSelected = selectedQueryIdx === idx;
+                  return (
+                    <button
+                      key={idx}
+                      type="button"
+                      onClick={() => setSelectedQueryIdx(idx)}
+                      className={`w-full text-left p-3 rounded-xl border transition-all duration-200 cursor-pointer space-y-1 ${
+                        isSelected
+                          ? "bg-white/15 border-orange-400/50 shadow-sm"
+                          : "bg-white/5 border-white/5 hover:bg-white/10"
+                      }`}
+                    >
+                      <span className="text-[10px] uppercase tracking-wider text-orange-300 font-semibold block">
+                        {item.module}
+                      </span>
+                      <p className="text-xs font-bold text-white">&ldquo;{item.prompt}&rdquo;</p>
+                      {isSelected && (
+                        <p className="text-[11px] text-slate-200 flex items-start gap-1.5 pt-1">
+                          <FaCheckCircle className="w-3 h-3 text-emerald-400 shrink-0 mt-0.5" />
+                          <span>{item.answer}</span>
+                        </p>
+                      )}
+                    </button>
+                  );
+                })}
               </div>
             </div>
           </div>

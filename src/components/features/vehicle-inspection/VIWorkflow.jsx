@@ -2,7 +2,7 @@ import React from "react";
 import { FaCarSide, FaMobileScreen, FaWrench, FaShareNodes } from "react-icons/fa6";
 import GradientUnderline from "../../common/GradientUnderline";
 
-export default function VIWorkflow() {
+export default function VIWorkflow({ bgClass = "bg-slate-50" }) {
   const steps = [
     {
       num: "01",
@@ -31,7 +31,7 @@ export default function VIWorkflow() {
   ];
 
   return (
-    <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
+    <section className={`py-20 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block mb-3">

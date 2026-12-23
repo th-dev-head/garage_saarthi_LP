@@ -356,71 +356,71 @@ export default function IMInteractiveDemo() {
               </div>
 
               {/* Right Liability Settlement Card (7 Cols) */}
-              <div className="md:col-span-7 bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-xl p-5 flex flex-col justify-between shadow-lg">
+              <div className="md:col-span-7 bg-slate-50 text-[#111827] border border-slate-200/80 rounded-xl p-5 flex flex-col justify-between shadow-xs">
                 <div>
-                  <div className="flex justify-between items-center pb-3 border-b border-white/10 mb-4">
-                    <span className="text-xs font-bold uppercase tracking-wider text-amber-400">
+                  <div className="flex justify-between items-center pb-3 border-b border-slate-200 mb-4">
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#B02E0C]">
                       Automated Liability Settlement Matrix
                     </span>
-                    <span className="text-[10px] font-mono bg-white/10 px-2 py-0.5 rounded text-slate-300">
+                    <span className="text-[10px] font-mono bg-white border border-slate-200 px-2 py-0.5 rounded text-slate-700 font-semibold">
                       Total Bill: ₹{totalBillEstimate.toLocaleString()}
                     </span>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
-                    <div className="bg-emerald-500/10 border border-emerald-500/20 p-3.5 rounded-xl">
-                      <span className="text-[10px] text-emerald-300 uppercase tracking-wide block font-semibold">
+                    <div className="bg-emerald-50 border border-emerald-200 p-3.5 rounded-xl">
+                      <span className="text-[10px] text-emerald-800 uppercase tracking-wide block font-semibold">
                         Insurance Company Share (Cashless)
                       </span>
-                      <p className="text-2xl font-black text-emerald-400 mt-1">
+                      <p className="text-2xl font-bold text-emerald-700 mt-1">
                         ₹{insuranceNetCashless.toLocaleString()}
                       </p>
-                      <span className="text-[10px] text-slate-300 block mt-1">
+                      <span className="text-[10px] text-emerald-700/80 block mt-1">
                         Direct payout to workshop bank account
                       </span>
                     </div>
 
-                    <div className="bg-amber-500/10 border border-amber-500/20 p-3.5 rounded-xl">
-                      <span className="text-[10px] text-amber-300 uppercase tracking-wide block font-semibold">
+                    <div className="bg-amber-50 border border-amber-200 p-3.5 rounded-xl">
+                      <span className="text-[10px] text-amber-800 uppercase tracking-wide block font-semibold">
                         Customer Liability Share
                       </span>
-                      <p className="text-2xl font-black text-amber-400 mt-1">
+                      <p className="text-2xl font-bold text-amber-700 mt-1">
                         ₹{customerLiability.toLocaleString()}
                       </p>
-                      <span className="text-[10px] text-slate-300 block mt-1">
+                      <span className="text-[10px] text-amber-700/80 block mt-1">
                         Collected before gate pass release
                       </span>
                     </div>
                   </div>
 
-                  <div className="text-[11px] space-y-1 text-slate-300 bg-white/5 p-3 rounded-lg border border-white/5">
+                  <div className="text-[11px] space-y-1.5 text-slate-600 bg-white p-3.5 rounded-lg border border-slate-200/80">
                     <div className="flex justify-between">
                       <span>Total Parts MRP:</span>
-                      <span className="font-semibold text-white">₹{totalPartsCost.toLocaleString()}</span>
+                      <span className="font-semibold text-[#111827]">₹{totalPartsCost.toLocaleString()}</span>
                     </div>
-                    <div className="flex justify-between text-rose-300">
+                    <div className="flex justify-between text-rose-600">
                       <span>Less Depreciation on Parts:</span>
-                      <span>-₹{totalDepreciation.toLocaleString()}</span>
+                      <span className="font-medium">-₹{totalDepreciation.toLocaleString()}</span>
                     </div>
                     <div className="flex justify-between">
                       <span>Plus Approved Labor Charges:</span>
-                      <span className="font-semibold text-white">+₹{laborCost.toLocaleString()}</span>
+                      <span className="font-semibold text-[#111827]">+₹{laborCost.toLocaleString()}</span>
                     </div>
-                    <div className="flex justify-between text-rose-300">
+                    <div className="flex justify-between text-rose-600">
                       <span>Less Compulsory Deductible &amp; Salvage:</span>
-                      <span>-₹{(compulsoryDeductible + salvageDeduction).toLocaleString()}</span>
+                      <span className="font-medium">-₹{(compulsoryDeductible + salvageDeduction).toLocaleString()}</span>
                     </div>
                   </div>
                 </div>
 
-                <div className="pt-4 mt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2">
-                  <span className="text-[11px] text-emerald-300 flex items-center gap-1.5">
+                <div className="pt-4 mt-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-[11px] text-emerald-700 font-medium flex items-center gap-1.5">
                     <FaCheckDouble /> All IRDAI calculations validated &bull; Zero error guarantee
                   </span>
                   <button
                     type="button"
                     onClick={() => setClaimStage("Settled")}
-                    className="px-4 py-2 rounded-lg bg-primary hover:bg-primary-dark text-white font-bold text-xs shadow transition-all"
+                    className="px-4 py-2 rounded-lg bg-primary hover:bg-primary-hover text-white font-bold text-xs shadow-xs transition-all cursor-pointer"
                   >
                     Disburse &amp; Close Claim
                   </button>

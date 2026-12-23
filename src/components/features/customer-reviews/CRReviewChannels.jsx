@@ -60,19 +60,19 @@ export default function CRReviewChannels() {
         </div>
 
         {/* Right Side Visual Review Card Mockup */}
-        <div className="bg-slate-900 rounded-xl p-6 shadow-xl border border-slate-800 text-white space-y-4 max-w-md mx-auto w-full">
-          <div className="flex items-center gap-3 pb-3 border-b border-slate-800">
+        <div className="bg-slate-50 rounded-2xl p-6 shadow-sm border border-slate-200/80 text-[#111827] space-y-4 max-w-md mx-auto w-full">
+          <div className="flex items-center gap-3 pb-3 border-b border-slate-200">
             <div className="w-8 h-8 rounded-full bg-amber-500 flex items-center justify-center font-bold text-xs text-white">
               G
             </div>
             <div>
-              <h4 className="text-xs font-bold text-white">Google Business Profile</h4>
-              <p className="text-[10px] text-amber-400">Apex Auto Garage • 4.9 ★★★★★ (240+ reviews)</p>
+              <h4 className="text-xs font-bold text-[#111827]">Google Business Profile</h4>
+              <p className="text-[10px] text-amber-600 font-semibold">Apex Auto Garage • 4.9 ★★★★★ (240+ reviews)</p>
             </div>
           </div>
 
-          <div className="bg-slate-800/90 rounded-2xl p-4 space-y-3 text-xs border border-slate-700/60 font-sans">
-            <p className="text-slate-200">
+          <div className="bg-white rounded-2xl p-4 space-y-3 text-xs border border-slate-200/80 font-sans shadow-2xs">
+            <p className="text-slate-800">
               🌟 <strong>How was your experience at Apex Auto Garage?</strong>
             </p>
             <div className="flex justify-center gap-2 py-2">
@@ -80,12 +80,12 @@ export default function CRReviewChannels() {
                 <FaStar key={star} className="w-6 h-6 text-amber-400 cursor-pointer hover:scale-110 transition-transform" />
               ))}
             </div>
-            <p className="text-[11px] text-slate-300 text-center leading-relaxed">
-              "Great service! Quick AC repair & transparent pricing. Highly recommended!"
+            <p className="text-[11px] text-[#6B7280] text-center leading-relaxed">
+              &ldquo;Great service! Quick AC repair &amp; transparent pricing. Highly recommended!&rdquo;
             </p>
-            <div className="pt-2 flex justify-between items-center text-[10px] text-slate-400 border-t border-slate-700">
+            <div className="pt-2 flex justify-between items-center text-[10px] text-slate-500 border-t border-slate-100">
               <span>Verified Customer Feedback</span>
-              <span className="text-amber-400 font-semibold">Posted on Google Maps</span>
+              <span className="text-amber-600 font-semibold">Posted on Google Maps</span>
             </div>
           </div>
         </div>

@@ -3,9 +3,9 @@ import Link from "next/link";
 import GradientUnderline from "../../common/GradientUnderline";
 import { FaArrowRight } from "react-icons/fa";
 
-export default function HistServiceAlerts() {
+export default function HistServiceAlerts({ bgClass = "bg-slate-50" }) {
   return (
-    <section className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
+    <section className={`py-16 md:py-24 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-4xl w-full text-center space-y-6">
         <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block">
           Customer Retention

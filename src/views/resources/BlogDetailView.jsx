@@ -399,6 +399,27 @@ export default function BlogDetailView({ blog, relatedBlogs = [] }) {
                   <span>Car Garage Software</span>
                   <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
                 </Link>
+                <Link
+                  href="/features/ai/"
+                  className="p-3.5 rounded-xl border border-[#B02E0C]/20 bg-[#EFE9E7]/45 hover:border-primary/50 hover:bg-[#EFE9E7]/70 transition-colors font-semibold text-slate-900 flex items-center justify-between gap-2"
+                >
+                  <span>AI Garage Copilot</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/features/reports/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Reports &amp; Performance</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/features/vendor-management/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Vendor &amp; PO Management</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
               </div>
             </div>
 

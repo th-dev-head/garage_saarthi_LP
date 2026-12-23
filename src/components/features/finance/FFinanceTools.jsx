@@ -26,10 +26,10 @@ const fFinanceTools = [
 ];
 
 const fLedgerSummary = [
-  { label: "Total Billing Revenue", value: "₹1,24,500.00", valClass: "font-bold text-emerald-400", labelClass: "text-slate-300", hasBorder: true },
-  { label: "Spare Parts Expense", value: "₹52,000.00", valClass: "font-bold text-rose-400", labelClass: "text-slate-300", hasBorder: true },
-  { label: "Mechanic Commissions", value: "₹14,500.00", valClass: "font-bold text-rose-400", labelClass: "text-slate-300", hasBorder: true },
-  { label: "Net Workshop Profit", value: "₹58,000.00 (46.5%)", valClass: "font-bold text-amber-400 text-sm", labelClass: "font-bold text-white", hasBorder: false }
+  { label: "Total Billing Revenue", value: "₹1,24,500.00", valClass: "font-bold text-emerald-700", labelClass: "text-slate-600", hasBorder: true },
+  { label: "Spare Parts Expense", value: "₹52,000.00", valClass: "font-bold text-rose-600", labelClass: "text-slate-600", hasBorder: true },
+  { label: "Mechanic Commissions", value: "₹14,500.00", valClass: "font-bold text-rose-600", labelClass: "text-slate-600", hasBorder: true },
+  { label: "Net Workshop Profit", value: "₹58,000.00 (46.5%)", valClass: "font-bold text-emerald-700 text-sm", labelClass: "font-bold text-slate-900", hasBorder: false }
 ];
 
 export default function FFinanceTools() {
@@ -67,26 +67,26 @@ export default function FFinanceTools() {
         </div>
 
         {/* Right Side Visual Financial Ledger Card Mockup */}
-        <div className="bg-slate-900 rounded-xl p-6 shadow-xl border border-slate-800 text-white space-y-4 max-w-md mx-auto w-full">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="bg-white rounded-2xl p-6 shadow-md border border-slate-200 text-slate-900 space-y-4 max-w-md mx-auto w-full">
+          <div className="flex items-center justify-between pb-3 border-b border-slate-200">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center justify-center font-bold text-xs">
                 P&L
               </div>
               <div>
-                <h4 className="text-xs font-bold text-white">Daily Financial Ledger</h4>
-                <p className="text-[10px] text-slate-400">July 2026 Summary</p>
+                <h4 className="text-xs font-bold text-slate-900">Daily Financial Ledger</h4>
+                <p className="text-[10px] text-slate-500">July 2026 Summary</p>
               </div>
             </div>
-            <span className="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded font-semibold">Audited</span>
+            <span className="text-[10px] text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full font-semibold">Audited</span>
           </div>
 
-          <div className="bg-slate-800/90 rounded-2xl p-4 space-y-3 text-xs border border-slate-700/60 font-sans">
+          <div className="bg-slate-50 rounded-xl p-4 space-y-3 text-xs border border-slate-200/80 font-sans">
             {fLedgerSummary.map((item, idx) => (
               <div
                 key={idx}
                 className={`flex justify-between items-center ${
-                  item.hasBorder ? "pb-2 border-b border-slate-700" : "pt-1"
+                  item.hasBorder ? "pb-2 border-b border-slate-200" : "pt-1"
                 }`}
               >
                 <span className={item.labelClass}>{item.label}</span>

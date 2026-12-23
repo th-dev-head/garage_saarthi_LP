@@ -46,7 +46,7 @@ const Hero = () => {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/60 backdrop-blur-[1px]" />
+        <div className="absolute inset-0 bg-black/65" />
       </div>
 
       {/* Hero Content */}

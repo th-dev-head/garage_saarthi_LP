@@ -189,38 +189,38 @@ export default function IBarcodeManagement() {
           </div>
 
           {/* Right Column: Live Scanner Hub & Quick Stock-In */}
-          <div className="lg:col-span-6 bg-slate-900 text-white border border-slate-800 rounded-xl p-6 sm:p-8 space-y-5 flex flex-col justify-between shadow-xl">
+          <div className="lg:col-span-6 bg-slate-50 text-[#111827] border border-slate-200/80 rounded-xl p-6 sm:p-8 space-y-5 flex flex-col justify-between shadow-sm">
             <div className="space-y-4">
               {/* Header */}
-              <div className="flex items-center justify-between border-b border-slate-800 pb-3">
-                <div className="flex items-center gap-2 text-sm font-bold text-white">
-                  <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
+              <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+                <div className="flex items-center gap-2 text-sm font-bold text-[#111827]">
+                  <div className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
                   <span>Scanner Hub &amp; Quick Stock In</span>
                 </div>
-                <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
                   USB Gun Active
                 </span>
               </div>
 
               {/* Scanned Barcode Search Bar */}
-              <div className="bg-slate-800/90 border border-slate-700 rounded-2xl p-3 flex items-center justify-between gap-3">
-                <div className="flex items-center gap-2 text-xs font-mono text-emerald-400">
+              <div className="bg-white border border-slate-200 rounded-2xl p-3 flex items-center justify-between gap-3">
+                <div className="flex items-center gap-2 text-xs font-mono text-emerald-700 font-semibold">
                   <FaBarcode className="text-sm text-slate-400" />
                   <span className="tracking-wider">GS-MOT-710010W50</span>
                 </div>
-                <span className="text-[10px] bg-slate-700 text-slate-300 px-2 py-0.5 rounded font-semibold flex items-center gap-1">
-                  <FaBolt className="text-amber-400 text-[9px]" /> 35ms Auto-Lookup
+                <span className="text-[10px] bg-slate-100 text-slate-700 px-2 py-0.5 rounded font-semibold flex items-center gap-1">
+                  <FaBolt className="text-amber-500 text-[9px]" /> 35ms Auto-Lookup
                 </span>
               </div>
 
               {/* Matched Spare Part Card */}
-              <div className="bg-slate-800/60 border border-slate-700/80 rounded-2xl p-4 space-y-3">
+              <div className="bg-white border border-slate-200/80 rounded-2xl p-4 space-y-3">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h4 className="text-xs font-bold text-white">Motul 7100 4T 10W-50 Engine Oil</h4>
-                    <p className="text-[10px] text-slate-400">Category: Engine Oils &amp; Lubricants</p>
+                    <h4 className="text-xs font-bold text-[#111827]">Motul 7100 4T 10W-50 Engine Oil</h4>
+                    <p className="text-[10px] text-[#6B7280]">Category: Engine Oils &amp; Lubricants</p>
                   </div>
-                  <span className="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">
+                  <span className="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded">
                     Matched
                   </span>
                 </div>
@@ -228,8 +228,8 @@ export default function IBarcodeManagement() {
                 {/* Stock Stats Grid */}
                 <div className="grid grid-cols-2 gap-2 text-xs pt-1">
                   {itemStats.map((stat, idx) => (
-                    <div key={idx} className="bg-slate-900/60 p-2 rounded-xl border border-slate-800">
-                      <span className="text-[10px] text-slate-400 block">{stat.label}</span>
+                    <div key={idx} className="bg-slate-50 p-2 rounded-xl border border-slate-200/70">
+                      <span className="text-[10px] text-[#6B7280] block">{stat.label}</span>
                       <span className={`text-xs ${stat.valColor}`}>{stat.value}</span>
                     </div>
                   ))}
@@ -237,19 +237,19 @@ export default function IBarcodeManagement() {
               </div>
 
               {/* Quick Stock-In Form */}
-              <div className="bg-slate-800/40 border border-slate-700/60 rounded-2xl p-4 space-y-3">
-                <span className="text-xs font-bold text-slate-300 block">Quick Stock In (1-Tap Entry)</span>
+              <div className="bg-white border border-slate-200/80 rounded-2xl p-4 space-y-3">
+                <span className="text-xs font-bold text-slate-700 block">Quick Stock In (1-Tap Entry)</span>
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="space-y-1">
-                    <label className="text-[10px] text-slate-400">Add Quantity</label>
-                    <div className="bg-slate-900 border border-slate-700 px-3 py-2 rounded-xl font-bold text-emerald-400 flex items-center justify-between">
+                    <label className="text-[10px] text-[#6B7280]">Add Quantity</label>
+                    <div className="bg-slate-50 border border-slate-200 px-3 py-2 rounded-xl font-bold text-emerald-700 flex items-center justify-between">
                       <span>+ 10 Units</span>
-                      <FaPlus className="text-[10px] text-slate-500" />
+                      <FaPlus className="text-[10px] text-slate-400" />
                     </div>
                   </div>
                   <div className="space-y-1">
-                    <label className="text-[10px] text-slate-400">Purchase Rate</label>
-                    <div className="bg-slate-900 border border-slate-700 px-3 py-2 rounded-xl font-semibold text-slate-200">
+                    <label className="text-[10px] text-[#6B7280]">Purchase Rate</label>
+                    <div className="bg-slate-50 border border-slate-200 px-3 py-2 rounded-xl font-semibold text-slate-800">
                       ₹ 620.00
                     </div>
                   </div>
@@ -260,7 +260,7 @@ export default function IBarcodeManagement() {
             {/* Quick Action Button */}
             <button
               type="button"
-              className="w-full bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black py-2.5 px-4 rounded-xl text-xs flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20 transition-all cursor-pointer"
+              className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 px-4 rounded-xl text-xs flex items-center justify-center gap-2 shadow-sm transition-all cursor-pointer"
             >
               <FaCheckCircle /> Update Stock (+10 Liters)
             </button>

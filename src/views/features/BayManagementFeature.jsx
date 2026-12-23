@@ -5,6 +5,7 @@ import BayHero from "../../components/features/bay-management/BayHero";
 import BayDefinition from "../../components/features/bay-management/BayDefinition";
 import BayCapabilities from "../../components/features/bay-management/BayCapabilities";
 import BayStatusAndTypes from "../../components/features/bay-management/BayStatusAndTypes";
+import BayVisualHighlight from "../../components/features/bay-management/BayVisualHighlight";
 import BayComparisonAndIntegrations from "../../components/features/bay-management/BayComparisonAndIntegrations";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
@@ -18,6 +19,7 @@ export default function BayManagementFeature() {
       <BayDefinition />
       <BayCapabilities />
       <BayStatusAndTypes />
+      <BayVisualHighlight bgClass="bg-slate-50" />
       <BayComparisonAndIntegrations />
       <CloudAccessCommon bgClass="bg-white" />
       <TestimonialsGrid bgClass="bg-slate-50" />

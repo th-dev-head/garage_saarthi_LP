@@ -6,6 +6,7 @@ import JCMDefinition from "../../components/features/job-card-management/JCMDefi
 import JCMPaperVsDigital from "../../components/features/job-card-management/JCMPaperVsDigital";
 import JCMCoreCapabilities from "../../components/features/job-card-management/JCMCoreCapabilities";
 import JCMDetails from "../../components/features/job-card-management/JCMDetails";
+import JCMVisualHighlight from "../../components/features/job-card-management/JCMVisualHighlight";
 import JCMMechanicClocking from "../../components/features/job-card-management/JCMMechanicClocking";
 import JCMStaffPrivacy from "../../components/features/job-card-management/JCMStaffPrivacy";
 import JCMResolutionAudit from "../../components/features/job-card-management/JCMResolutionAudit";
@@ -26,6 +27,7 @@ export default function JobCardManagementFeature() {
       <JCMPaperVsDigital />
       <JCMCoreCapabilities />
       <JCMDetails />
+      <JCMVisualHighlight bgClass="bg-white" />
       <JCMMechanicClocking />
       <JCMStaffPrivacy bgClass="bg-slate-50" />
       <JCMResolutionAudit bgClass="bg-white" />

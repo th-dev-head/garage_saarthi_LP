@@ -1,7 +1,7 @@
 import React from "react";
 import AccordionFAQ from "../../common/AccordionFAQ";
 
-export default function WAFAQ() {
+export default function WAFAQ({ className = "bg-white" }) {
   const faqs = [
     {
       question: "Do I need an official WhatsApp Business API account?",
@@ -31,7 +31,7 @@ export default function WAFAQ() {
       titleHighlight="FAQs"
       subtitle="Everything you need to know about GarageSaarthi automated WhatsApp messaging."
       faqs={faqs}
-      className="bg-white"
+      className={className}
     />
   );
 }

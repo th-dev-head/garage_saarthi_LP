@@ -5,6 +5,7 @@ import GEHero from "../../components/solutions/garage-erp/GEHero";
 import GEDefinition from "../../components/solutions/garage-erp/GEDefinition";
 import GEConnectedOperations from "../../components/solutions/garage-erp/GEConnectedOperations";
 import GECentralized from "../../components/solutions/garage-erp/GECentralized";
+import GEVisualHighlight from "../../components/solutions/garage-erp/GEVisualHighlight";
 import GEWorkflow from "../../components/solutions/garage-erp/GEWorkflow";
 import GEInventoryOperations from "../../components/solutions/garage-erp/GEInventoryOperations";
 import GECustomerVehicle from "../../components/solutions/garage-erp/GECustomerVehicle";
@@ -28,6 +29,7 @@ export default function GarageERPSoftware() {
       <GEDefinition />
       <GEConnectedOperations />
       <GECentralized />
+      <GEVisualHighlight bgClass="bg-slate-50" />
       <GEWorkflow />
       <GEInventoryOperations />
       <GECustomerVehicle />

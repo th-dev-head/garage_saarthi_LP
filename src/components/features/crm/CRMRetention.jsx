@@ -10,7 +10,7 @@ const retentionFields = [
   { label: "Action", val: "WhatsApp Greeting & 10% Coupon Sent ✅", valClass: "text-emerald-600 font-bold" }
 ];
 
-export default function CRMRetention() {
+export default function CRMRetention({ bgClass = "bg-slate-50" }) {
   const checkPoints = [
     "Maintain organized service records connected to customer & vehicle profiles.",
     "Auto-schedule Birthday & Anniversary WhatsApp wishes with personalized discount offers.",
@@ -19,7 +19,7 @@ export default function CRMRetention() {
   ];
 
   return (
-    <section className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
+    <section className={`py-16 md:py-24 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         {/* Left text */}
         <div>

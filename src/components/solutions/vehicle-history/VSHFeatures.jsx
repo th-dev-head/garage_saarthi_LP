@@ -50,12 +50,12 @@ export default function VSHFeatures() {
               </Link>
             </div>
           ))}
-          <div className="bg-slate-900 text-white rounded-2xl p-6 flex flex-col justify-between shadow-sm border border-slate-800">
+          <div className="bg-[#EFE9E7]/55 text-slate-900 rounded-2xl p-6 flex flex-col justify-between shadow-sm border border-[#B02E0C]/15">
             <div>
-              <h3 className="text-sm font-bold mb-2">View All Features</h3>
-              <p className="text-xs text-slate-300 mb-6">Explore the full power of GarageSaarthi platform.</p>
+              <h3 className="text-sm font-bold mb-2 text-slate-900">View All Features</h3>
+              <p className="text-xs text-slate-600 mb-6">Explore the full power of GarageSaarthi platform.</p>
             </div>
-            <Link href="/features/" className="flex items-center gap-1 text-xs text-orange-400 font-bold hover:underline mt-auto self-start">
+            <Link href="/features/" className="flex items-center gap-1 text-xs text-[#B02E0C] font-bold hover:underline mt-auto self-start">
               Explore All <FaArrowRight className="w-2.5 h-2.5" />
             </Link>
           </div>

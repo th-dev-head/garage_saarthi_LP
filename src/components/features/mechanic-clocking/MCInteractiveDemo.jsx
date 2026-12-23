@@ -284,21 +284,21 @@ export default function MCInteractiveDemo() {
                 </div>
 
                 {/* Live Stopwatch Display Card */}
-                <div className="bg-slate-900 text-white rounded-2xl p-6 shadow-inner space-y-4">
-                  <div className="flex justify-between items-center pb-2 border-b border-white/10">
+                <div className="bg-slate-50 text-[#111827] border border-slate-200/80 rounded-2xl p-6 shadow-xs space-y-4">
+                  <div className="flex justify-between items-center pb-2 border-b border-slate-200">
                     <div>
-                      <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
+                      <span className="text-[10px] font-bold text-[#B02E0C] uppercase tracking-wider block">
                         ACTIVE SERVICE TIMER
                       </span>
-                      <h4 className="text-sm font-bold text-white mt-0.5">{currentTask.name}</h4>
+                      <h4 className="text-sm font-bold text-[#111827] mt-0.5">{currentTask.name}</h4>
                     </div>
                     <span
-                      className={`text-[10px] font-bold px-2 py-0.5 rounded ${
+                      className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full ${
                         currentTask.status === "IN_PROGRESS"
-                          ? "bg-emerald-500/20 text-emerald-400 border border-emerald-500/30"
+                          ? "bg-emerald-50 text-emerald-700 border border-emerald-200"
                           : currentTask.status === "PAUSED"
-                          ? "bg-rose-500/20 text-rose-400 border border-rose-500/30"
-                          : "bg-slate-700 text-slate-300"
+                          ? "bg-rose-50 text-rose-700 border border-rose-200"
+                          : "bg-slate-200 text-slate-700"
                       }`}
                     >
                       {currentTask.status}
@@ -307,11 +307,11 @@ export default function MCInteractiveDemo() {
 
                   {/* Main Big Timer */}
                   <div className="text-center py-2">
-                    <p className="text-4xl sm:text-5xl font-mono font-black tracking-widest text-emerald-400">
+                    <p className="text-4xl sm:text-5xl font-mono font-bold tracking-widest text-emerald-700">
                       {formatTime(currentTask.activeSeconds)}
                     </p>
                     {currentTask.status === "PAUSED" && currentTask.pauseReason && (
-                      <span className="text-xs text-rose-300 mt-1 inline-flex items-center gap-1 font-semibold">
+                      <span className="text-xs text-rose-700 mt-1 inline-flex items-center gap-1 font-semibold">
                         <FaExclamationTriangle className="text-[10px]" /> Paused: {currentTask.pauseReason}
                       </span>
                     )}
@@ -323,7 +323,7 @@ export default function MCInteractiveDemo() {
                       <button
                         type="button"
                         onClick={handleStart}
-                        className="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition-all"
+                        className="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs transition-all cursor-pointer"
                       >
                         <FaPlay className="text-[10px]" /> Clock In / Start
                       </button>
@@ -334,14 +334,14 @@ export default function MCInteractiveDemo() {
                         <button
                           type="button"
                           onClick={handlePause}
-                          className="flex-1 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition-all"
+                          className="flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs transition-all cursor-pointer"
                         >
                           <FaPause className="text-[10px]" /> Pause Timer
                         </button>
                         <button
                           type="button"
                           onClick={handleComplete}
-                          className="flex-1 py-2.5 rounded-xl bg-primary hover:bg-primary-dark text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition-all"
+                          className="flex-1 py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs transition-all cursor-pointer"
                         >
                           <FaCheckDouble className="text-[10px]" /> Mark Completed
                         </button>
@@ -353,14 +353,14 @@ export default function MCInteractiveDemo() {
                         <button
                           type="button"
                           onClick={handleStart}
-                          className="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition-all"
+                          className="flex-1 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs transition-all cursor-pointer"
                         >
                           <FaPlay className="text-[10px]" /> Resume Work
                         </button>
                         <button
                           type="button"
                           onClick={handleComplete}
-                          className="flex-1 py-2.5 rounded-xl bg-primary hover:bg-primary-dark text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition-all"
+                          className="flex-1 py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-xs transition-all cursor-pointer"
                         >
                           <FaCheckDouble className="text-[10px]" /> Mark Completed
                         </button>
@@ -368,7 +368,7 @@ export default function MCInteractiveDemo() {
                     )}
 
                     {currentTask.status === "COMPLETED" && (
-                      <div className="w-full text-center py-1 text-emerald-400 font-bold flex items-center justify-center gap-1.5">
+                      <div className="w-full text-center py-1 text-emerald-700 font-bold flex items-center justify-center gap-1.5">
                         <FaCheckCircle /> Task Completed &bull; Ready for Inspection
                       </div>
                     )}
@@ -376,12 +376,12 @@ export default function MCInteractiveDemo() {
 
                   {/* Pause Reason Selector */}
                   {currentTask.status === "IN_PROGRESS" && (
-                    <div className="pt-2 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-300">
+                    <div className="pt-2 border-t border-slate-200 flex items-center justify-between text-[11px] text-slate-600">
                       <span>Select Pause Reason:</span>
                       <select
                         value={selectedPauseReason}
                         onChange={(e) => setSelectedPauseReason(e.target.value)}
-                        className="bg-slate-800 border border-slate-700 rounded px-2 py-1 text-white text-[11px] focus:outline-none"
+                        className="bg-white border border-slate-200 rounded-lg px-2.5 py-1 text-[#111827] text-[11px] focus:outline-none focus:border-primary"
                       >
                         <option>Parts Waiting from Store</option>
                         <option>Lathe Machining Outsourced</option>

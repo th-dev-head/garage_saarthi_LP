@@ -36,6 +36,13 @@ export default function InsuranceManagementPage() {
         }
       },
       {
+        "@type": "WebPage",
+        "@id": "https://www.garagesaarthi.com/features/insurance-management/#webpage",
+        "name": "Insurance Claim & Cashless Garage Management | GarageSaarthi",
+        "url": "https://www.garagesaarthi.com/features/insurance-management/",
+        "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" }
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {

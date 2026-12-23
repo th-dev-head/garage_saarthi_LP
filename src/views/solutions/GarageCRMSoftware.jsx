@@ -9,6 +9,7 @@ import GCCustomerVehicle from "../../components/solutions/garage-crm/GCCustomerV
 import GCCustomerFollowUps from "../../components/solutions/garage-crm/GCCustomerFollowUps";
 import GCRetention from "../../components/solutions/garage-crm/GCRetention";
 import GCWorkflow from "../../components/solutions/garage-crm/GCWorkflow";
+import GCRMVisualHighlight from "../../components/solutions/garage-crm/GCRMVisualHighlight";
 import GCBusinessType from "../../components/solutions/garage-crm/GCBusinessType";
 import GCOperations from "../../components/solutions/garage-crm/GCOperations";
 import GCManualVsCrm from "../../components/solutions/garage-crm/GCManualVsCrm";
@@ -30,6 +31,7 @@ export default function GarageCRMSoftware() {
       <GCCustomerFollowUps />
       <GCRetention />
       <GCWorkflow />
+      <GCRMVisualHighlight bgClass="bg-slate-50" />
       <GCBusinessType />
       <GCOperations />
       <GCManualVsCrm />

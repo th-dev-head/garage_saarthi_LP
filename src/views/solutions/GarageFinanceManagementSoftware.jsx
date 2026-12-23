@@ -8,6 +8,7 @@ import GFMPayments from "../../components/solutions/garage-finance/GFMPayments";
 import GFMVisibility from "../../components/solutions/garage-finance/GFMVisibility";
 import GFMAccounting from "../../components/solutions/garage-finance/GFMAccounting";
 import GFMBilling from "../../components/solutions/garage-finance/GFMBilling";
+import GFMVisualHighlight from "../../components/solutions/garage-finance/GFMVisualHighlight";
 import GFMLoans from "../../components/solutions/garage-finance/GFMLoans";
 import GFMCaAccess from "../../components/solutions/garage-finance/GFMCaAccess";
 import GFMConnected from "../../components/solutions/garage-finance/GFMConnected";
@@ -29,6 +30,7 @@ export default function GarageFinanceManagementSoftware() {
       <GFMVisibility />
       <GFMAccounting />
       <GFMBilling />
+      <GFMVisualHighlight bgClass="bg-white" />
       <GFMLoans />
       <GFMCaAccess />
       <GFMConnected />

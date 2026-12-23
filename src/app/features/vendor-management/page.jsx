@@ -36,6 +36,13 @@ export default function VendorManagementPage() {
         }
       },
       {
+        "@type": "WebPage",
+        "@id": "https://www.garagesaarthi.com/features/vendor-management/#webpage",
+        "name": "Spare Parts Vendor & Purchase Order Tracking | GarageSaarthi",
+        "url": "https://www.garagesaarthi.com/features/vendor-management/",
+        "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" }
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {

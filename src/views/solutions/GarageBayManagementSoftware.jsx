@@ -4,6 +4,7 @@ import React from "react";
 import GBMSHero from "../../components/solutions/garage-bay-management/GBMSHero";
 import GBMSProblemROI from "../../components/solutions/garage-bay-management/GBMSProblemROI";
 import GBMSWorkflow from "../../components/solutions/garage-bay-management/GBMSWorkflow";
+import GBMSVisualHighlight from "../../components/solutions/garage-bay-management/GBMSVisualHighlight";
 import GBMSWorkshopTypes from "../../components/solutions/garage-bay-management/GBMSWorkshopTypes";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
@@ -17,8 +18,9 @@ export default function GarageBayManagementSoftware() {
       <GBMSProblemROI />
       <GBMSWorkflow />
       <GBMSWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
+      <GBMSVisualHighlight bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
       <GBMSFAQ />
       <GBMSFinalCTA />
     </PageLayout>

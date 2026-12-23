@@ -1,7 +1,7 @@
 import React from "react";
 import AccordionFAQ from "../../common/AccordionFAQ";
 
-export default function CRMFAQ() {
+export default function CRMFAQ({ className = "bg-slate-50" }) {
   const faqs = [
     {
       question: "What is garage CRM software?",
@@ -35,6 +35,7 @@ export default function CRMFAQ() {
       titleHighlight="FAQs"
       subtitle="Got questions about managing garage leads, customer retention, and automated WhatsApp follow-ups? We've got answers."
       faqs={faqs}
+      className={className}
     />
   );
 }

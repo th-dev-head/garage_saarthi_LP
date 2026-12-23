@@ -6,6 +6,7 @@ import GGPProblemDefinition from "../../components/solutions/garage-gate-pass/GG
 import GGPProductDefinition from "../../components/solutions/garage-gate-pass/GGPProductDefinition";
 import GGPFeatures from "../../components/solutions/garage-gate-pass/GGPFeatures";
 import GGPWorkflow from "../../components/solutions/garage-gate-pass/GGPWorkflow";
+import GGPVisualHighlight from "../../components/solutions/garage-gate-pass/GGPVisualHighlight";
 import GGPBusinessType from "../../components/solutions/garage-gate-pass/GGPBusinessType";
 import GGPCloudAccess from "../../components/solutions/garage-gate-pass/GGPCloudAccess";
 import GGPCustomerProof from "../../components/solutions/garage-gate-pass/GGPCustomerProof";
@@ -21,6 +22,7 @@ export default function GarageGatePassSoftware() {
       <GGPProductDefinition />
       <GGPFeatures />
       <GGPWorkflow />
+      <GGPVisualHighlight bgClass="bg-white" />
       <GGPBusinessType />
       <GGPCloudAccess />
       <GGPCustomerProof />

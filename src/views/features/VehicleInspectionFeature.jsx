@@ -4,6 +4,7 @@ import React from "react";
 import VIHero from "../../components/features/vehicle-inspection/VIHero";
 import VIDefinition from "../../components/features/vehicle-inspection/VIDefinition";
 import VICoreCapabilities from "../../components/features/vehicle-inspection/VICoreCapabilities";
+import VIVisualHighlight from "../../components/features/vehicle-inspection/VIVisualHighlight";
 import VIWorkflow from "../../components/features/vehicle-inspection/VIWorkflow";
 import VIPaperVsDigital from "../../components/features/vehicle-inspection/VIPaperVsDigital";
 import VIWorkshopTypes from "../../components/features/vehicle-inspection/VIWorkshopTypes";
@@ -19,11 +20,12 @@ export default function VehicleInspectionFeature() {
       <VIDefinition />
       <VIPaperVsDigital />
       <VICoreCapabilities />
-      <VIWorkflow />
-      <VIWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
-      <VIFAQ className="bg-slate-50" />
+      <VIVisualHighlight bgClass="bg-slate-50" />
+      <VIWorkflow bgClass="bg-white" />
+      <VIWorkshopTypes bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
+      <VIFAQ className="bg-white" />
       <VIFinalCTA />
     </PageLayout>
   );

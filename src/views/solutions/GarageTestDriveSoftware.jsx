@@ -5,6 +5,7 @@ import GTDHero from "../../components/solutions/garage-test-drive/GTDHero";
 import GTDProblemDefinition from "../../components/solutions/garage-test-drive/GTDProblemDefinition";
 import GTDProductDefinition from "../../components/solutions/garage-test-drive/GTDProductDefinition";
 import GTDFeatures from "../../components/solutions/garage-test-drive/GTDFeatures";
+import GTDVisualHighlight from "../../components/solutions/garage-test-drive/GTDVisualHighlight";
 import GTDWorkflow from "../../components/solutions/garage-test-drive/GTDWorkflow";
 import GTDBusinessType from "../../components/solutions/garage-test-drive/GTDBusinessType";
 import GTDCloudAccess from "../../components/solutions/garage-test-drive/GTDCloudAccess";
@@ -20,8 +21,9 @@ export default function GarageTestDriveSoftware() {
       <GTDProblemDefinition />
       <GTDProductDefinition />
       <GTDFeatures />
-      <GTDWorkflow />
-      <GTDBusinessType />
+      <GTDVisualHighlight bgClass="bg-slate-50" />
+      <GTDWorkflow bgClass="bg-white" />
+      <GTDBusinessType bgClass="bg-slate-50" />
       <GTDCloudAccess />
       <GTDCustomerProof />
       <GTDFreeTrial />

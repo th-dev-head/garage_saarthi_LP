@@ -5,6 +5,7 @@ import HistHero from "../../components/features/service-history/HistHero";
 import HistDefinition from "../../components/features/service-history/HistDefinition";
 import HistPaperVsDigital from "../../components/features/service-history/HistPaperVsDigital";
 import HistCoreCapabilities from "../../components/features/service-history/HistCoreCapabilities";
+import HistVisualHighlight from "../../components/features/service-history/HistVisualHighlight";
 import HistWorkflow from "../../components/features/service-history/HistWorkflow";
 import HistAccessRecords from "../../components/features/service-history/HistAccessRecords";
 import HistServiceAlerts from "../../components/features/service-history/HistServiceAlerts";
@@ -21,12 +22,13 @@ export default function VehicleServiceHistoryFeature() {
       <HistDefinition />
       <HistPaperVsDigital />
       <HistCoreCapabilities />
-      <HistWorkflow />
-      <HistAccessRecords />
-      <HistServiceAlerts />
-      <HistWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
+      <HistVisualHighlight bgClass="bg-slate-50" />
+      <HistWorkflow bgClass="bg-white" />
+      <HistAccessRecords bgClass="bg-slate-50" />
+      <HistServiceAlerts bgClass="bg-white" />
+      <HistWorkshopTypes bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
       <HistFAQ />
       <HistFinalCTA />
     </PageLayout>

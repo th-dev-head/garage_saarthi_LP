@@ -113,6 +113,26 @@ export default function GSIServices() {
           ))}
         </div>
 
+        <div className="mb-10 rounded-2xl border border-[#B02E0C]/15 bg-[#EFE9E7]/45 p-6 md:p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div className="space-y-1.5 max-w-2xl">
+            <span className="inline-block rounded-full bg-white border border-[#B02E0C]/15 px-3 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#B02E0C]">
+              New • AI Workspace
+            </span>
+            <h3 className="text-lg font-bold text-slate-900">
+              AI Garage Copilot for Indian Workshops
+            </h3>
+            <p className="text-xs md:text-sm text-slate-600 leading-relaxed">
+              Ask natural-language questions over live job cards, pending dues, and stock alerts — plus use AI Parts Finder (Photo ID) and 1-click AI PDF/Excel Reports.
+            </p>
+          </div>
+          <Link
+            href="/features/ai/"
+            className="shrink-0 inline-flex items-center gap-2 rounded-full bg-[#B02E0C] hover:bg-[#B83520] text-white px-5 py-2.5 text-xs sm:text-sm font-bold transition-colors shadow-xs"
+          >
+            Explore AI Copilot <FaArrowRight className="w-3 h-3" />
+          </Link>
+        </div>
+
         <div className="flex justify-center">
           <Link
             href="/features/"

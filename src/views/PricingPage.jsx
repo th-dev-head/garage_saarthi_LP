@@ -2,6 +2,7 @@
 
 import PageLayout from "@/src/components/common/PageLayout";
 import React, { useState, useEffect, useMemo } from 'react';
+import Link from 'next/link';
 import PricingHeader from '../components/pricing/PricingHeader';
 import PricingTabs from '../components/pricing/PricingTabs';
 import PricingCard from '../components/pricing/PricingCard';
@@ -123,10 +124,16 @@ export default function PricingPage() {
             ))}
           </div>
 
-          <div className="text-center mt-8 md:mt-10 mb-2 px-4">
+          <div className="text-center mt-8 md:mt-10 mb-2 px-4 flex flex-col items-center gap-2.5">
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 bg-slate-100/90 px-4 py-1.5 rounded-full border border-slate-200/80 shadow-xs">
               📌 Note: All listed prices are excluding GST. Applicable taxes will be calculated at checkout.
             </span>
+            <Link
+              href="/uae/pricing/"
+              className="text-xs font-semibold text-[#B02E0C] hover:underline"
+            >
+              Running a workshop in the UAE? View plans in AED →
+            </Link>
           </div>
 
           <PricingWalletTopup 

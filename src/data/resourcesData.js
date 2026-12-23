@@ -130,8 +130,8 @@ export const BLOGS_DATA = [
       href: "/resources/tools/garage-profit-margin-calculator/",
     },
     relatedFeature: {
-      title: "GarageSaarthi GST & Matrix Billing Software",
-      href: "/features/billing/",
+      title: "GarageSaarthi Live Reports & Profit Analytics",
+      href: "/features/reports/",
       badge: "Feature",
     },
   },
@@ -243,9 +243,9 @@ export const BLOGS_DATA = [
       href: "/resources/templates/garage-job-card-template/",
     },
     relatedFeature: {
-      title: "GarageSaarthi Digital Job Card & Gate Pass",
-      href: "/features/job-card-management/",
-      badge: "Feature",
+      title: "Garage Job Card Software",
+      href: "/solutions/garage-job-card-software/",
+      badge: "Solution",
     },
   },
   {

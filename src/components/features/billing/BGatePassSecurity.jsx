@@ -119,19 +119,19 @@ export default function BGatePassSecurity() {
         {/* Interactive Dual-Panel Showcase */}
         <div className="bg-white rounded-xl border border-slate-200 shadow-xl overflow-hidden">
           {/* Top Header */}
-          <div className="p-4 md:p-6 bg-slate-900 text-white flex flex-wrap items-center justify-between gap-4 border-b border-slate-800">
+          <div className="p-4 md:p-6 bg-slate-50 text-slate-900 flex flex-wrap items-center justify-between gap-4 border-b border-slate-200">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-primary/20 border border-primary/40 flex items-center justify-center text-primary font-bold">
+              <div className="w-10 h-10 rounded-xl bg-[#EFE9E7] border border-[#B02E0C]/15 flex items-center justify-center text-[#B02E0C] font-bold">
                 <FaShieldAlt className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-base md:text-lg font-bold">Digital Gate Pass &amp; Vehicle Exit Engine</h3>
-                <p className="text-xs text-slate-400">Live QR payment validation &amp; guard exit authorization</p>
+                <h3 className="text-base md:text-lg font-bold text-slate-900">Digital Gate Pass &amp; Vehicle Exit Engine</h3>
+                <p className="text-xs text-slate-500">Live QR payment validation &amp; guard exit authorization</p>
               </div>
             </div>
 
             {/* Quick Gate Pass Selector */}
-            <div className="flex bg-slate-800 p-1 rounded-xl border border-slate-700 text-xs">
+            <div className="flex bg-white p-1 rounded-xl border border-slate-200 text-xs">
               {sampleGatePasses.map((gp) => (
                 <button
                   key={gp.id}
@@ -184,11 +184,11 @@ export default function BGatePassSecurity() {
                 {/* Gate Pass Details Grid + QR Code */}
                 <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
                   {/* QR Box (4 Cols) */}
-                  <div className="sm:col-span-4 p-3 bg-slate-900 text-white rounded-xl text-center flex flex-col items-center justify-center space-y-2">
-                    <div className="w-24 h-24 bg-white p-2 rounded-lg flex items-center justify-center shadow-inner">
+                  <div className="sm:col-span-4 p-3 bg-slate-50 text-slate-900 border border-slate-200 rounded-xl text-center flex flex-col items-center justify-center space-y-2">
+                    <div className="w-24 h-24 bg-white p-2 rounded-lg border border-slate-200 flex items-center justify-center shadow-xs">
                       <FaQrcode className="w-20 h-20 text-slate-900" />
                     </div>
-                    <span className="text-[9px] text-slate-300 font-mono block">
+                    <span className="text-[9px] text-slate-500 font-mono block">
                       SCAN AT WORKSHOP GATE
                     </span>
                   </div>

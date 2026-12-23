@@ -126,16 +126,16 @@ export default function GPInteractiveDemo() {
         </div>
 
         {/* Interactive Container */}
-        <div className="bg-slate-900 rounded-xl border border-slate-800 shadow-2xl overflow-hidden text-white">
+        <div className="bg-slate-50 rounded-2xl border border-slate-200/80 shadow-sm overflow-hidden text-[#111827]">
           {/* Top Bar with Vehicle Scenario Switcher */}
-          <div className="p-4 md:p-6 bg-slate-950 border-b border-slate-800 flex flex-wrap items-center justify-between gap-4">
+          <div className="p-4 md:p-6 bg-white border-b border-slate-200 flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-primary/20 border border-primary/40 flex items-center justify-center text-primary">
+              <div className="w-10 h-10 rounded-xl bg-[#EFE9E7] border border-primary/15 flex items-center justify-center text-primary">
                 <FaShieldAlt className="w-5 h-5" />
               </div>
               <div>
-                <h3 className="text-sm md:text-base font-bold text-white">Interactive Gate Pass Simulator</h3>
-                <p className="text-xs text-slate-400">Select test scenario to simulate verification</p>
+                <h3 className="text-sm md:text-base font-bold text-[#111827]">Interactive Gate Pass Simulator</h3>
+                <p className="text-xs text-[#6B7280]">Select test scenario to simulate verification</p>
               </div>
             </div>
 
@@ -149,10 +149,10 @@ export default function GPInteractiveDemo() {
                     setSelectedId(p.id);
                     setScanResult(null);
                   }}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition-all ${
+                  className={`px-3 py-1.5 rounded-xl text-xs font-semibold cursor-pointer transition-all border ${
                     selectedId === p.id
-                      ? "bg-primary text-white shadow-md"
-                      : "bg-slate-800 text-slate-300 hover:text-white hover:bg-slate-700"
+                      ? "bg-primary text-white border-primary shadow-xs"
+                      : "bg-slate-50 text-slate-700 border-slate-200 hover:border-primary/40 hover:text-primary"
                   }`}
                 >
                   {p.vehicleNumber} ({p.paymentStatus})
@@ -162,11 +162,11 @@ export default function GPInteractiveDemo() {
           </div>
 
           {/* Sub Navigation Tabs */}
-          <div className="px-6 pt-4 bg-slate-900/90 border-b border-slate-800 flex gap-4 text-xs font-semibold">
+          <div className="px-6 pt-4 bg-white border-b border-slate-200 flex flex-wrap gap-4 text-xs font-semibold">
             <button
               onClick={() => setActiveTab("slip")}
               className={`pb-3 border-b-2 transition-all cursor-pointer flex items-center gap-2 ${
-                activeTab === "slip" ? "border-primary text-primary-light" : "border-transparent text-slate-400 hover:text-white"
+                activeTab === "slip" ? "border-primary text-primary" : "border-transparent text-slate-500 hover:text-slate-900"
               }`}
             >
               <FaReceipt /> Gate Pass Thermal Slip
@@ -174,7 +174,7 @@ export default function GPInteractiveDemo() {
             <button
               onClick={() => setActiveTab("guard")}
               className={`pb-3 border-b-2 transition-all cursor-pointer flex items-center gap-2 ${
-                activeTab === "guard" ? "border-primary text-primary-light" : "border-transparent text-slate-400 hover:text-white"
+                activeTab === "guard" ? "border-primary text-primary" : "border-transparent text-slate-500 hover:text-slate-900"
               }`}
             >
               <FaUserCheck /> Guard Mobile Scan View
@@ -182,7 +182,7 @@ export default function GPInteractiveDemo() {
             <button
               onClick={() => setActiveTab("audit")}
               className={`pb-3 border-b-2 transition-all cursor-pointer flex items-center gap-2 ${
-                activeTab === "audit" ? "border-primary text-primary-light" : "border-transparent text-slate-400 hover:text-white"
+                activeTab === "audit" ? "border-primary text-primary" : "border-transparent text-slate-500 hover:text-slate-900"
               }`}
             >
               <FaClock /> Cloud Audit Ledger
@@ -213,11 +213,11 @@ export default function GPInteractiveDemo() {
 
                   {/* QR & Details */}
                   <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
-                    <div className="sm:col-span-4 bg-slate-950 text-white rounded-2xl p-3 flex flex-col items-center justify-center space-y-1 text-center shadow-inner">
-                      <div className="w-24 h-24 bg-white p-2 rounded-xl flex items-center justify-center shadow">
+                    <div className="sm:col-span-4 bg-slate-50 border border-slate-200 rounded-2xl p-3 flex flex-col items-center justify-center space-y-1 text-center">
+                      <div className="w-24 h-24 bg-white p-2 rounded-xl flex items-center justify-center border border-slate-200/80 shadow-2xs">
                         <FaQrcode className="w-20 h-20 text-slate-900" />
                       </div>
-                      <span className="text-[9px] font-mono text-slate-400">SCAN AT EXIT</span>
+                      <span className="text-[9px] font-mono text-slate-500 font-semibold">SCAN AT EXIT</span>
                     </div>
 
                     <div className="sm:col-span-8 space-y-2 text-xs">
@@ -271,19 +271,19 @@ export default function GPInteractiveDemo() {
 
                 {/* Right Interactive Actions (5 Cols) */}
                 <div className="lg:col-span-5 space-y-4">
-                  <div className="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-5 space-y-3">
-                    <h4 className="font-bold text-white text-sm flex items-center gap-2">
-                      <FaPrint className="text-primary-light" /> Instant Print &amp; WhatsApp Actions
+                  <div className="bg-white border border-slate-200/80 rounded-2xl p-5 space-y-3 shadow-xs">
+                    <h4 className="font-bold text-[#111827] text-sm flex items-center gap-2">
+                      <FaPrint className="text-primary" /> Instant Print &amp; WhatsApp Actions
                     </h4>
-                    <p className="text-xs text-slate-300 leading-relaxed">
-                      Cashier can print directly to thermal receipt printers (2" / 3") or dispatch the PDF slip instantly over WhatsApp to the customer.
+                    <p className="text-xs text-[#6B7280] leading-relaxed">
+                      Cashier can print directly to thermal receipt printers (2&quot; / 3&quot;) or dispatch the PDF slip instantly over WhatsApp to the customer.
                     </p>
 
                     <div className="pt-2 flex flex-col gap-2">
                       <button
                         type="button"
                         onClick={handleScanSimulate}
-                        className="w-full py-2.5 px-4 bg-primary hover:bg-primary-dark text-white rounded-xl text-xs font-bold transition-all shadow cursor-pointer flex items-center justify-center gap-2"
+                        className="w-full py-2.5 px-4 bg-primary hover:bg-primary-hover text-white rounded-xl text-xs font-bold transition-all shadow-xs cursor-pointer flex items-center justify-center gap-2"
                       >
                         <FaUserCheck className="w-4 h-4" /> Simulate Guard Scanning This QR
                       </button>
@@ -293,14 +293,14 @@ export default function GPInteractiveDemo() {
                   {scanResult && (
                     <div className={`p-4 rounded-2xl text-xs flex items-start gap-3 animate-fadeIn border ${
                       scanResult.type === "success"
-                        ? "bg-emerald-950 text-emerald-300 border-emerald-700"
+                        ? "bg-emerald-50 text-emerald-800 border-emerald-200"
                         : scanResult.type === "error"
-                        ? "bg-red-950 text-red-300 border-red-700"
-                        : "bg-amber-950 text-amber-300 border-amber-700"
+                        ? "bg-red-50 text-red-800 border-red-200"
+                        : "bg-amber-50 text-amber-800 border-amber-200"
                     }`}>
-                      {scanResult.type === "success" && <FaCheckCircle className="w-5 h-5 text-emerald-400 shrink-0 mt-0.5" />}
-                      {scanResult.type === "error" && <FaTimesCircle className="w-5 h-5 text-red-400 shrink-0 mt-0.5" />}
-                      {scanResult.type === "warning" && <FaExclamationTriangle className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />}
+                      {scanResult.type === "success" && <FaCheckCircle className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />}
+                      {scanResult.type === "error" && <FaTimesCircle className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />}
+                      {scanResult.type === "warning" && <FaExclamationTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />}
                       <div>
                         <strong className="block font-bold text-sm">{scanResult.title}</strong>
                         <span className="opacity-90 mt-0.5 block">{scanResult.msg}</span>
@@ -312,25 +312,25 @@ export default function GPInteractiveDemo() {
             )}
 
             {activeTab === "guard" && (
-              <div className="max-w-xl mx-auto bg-slate-950 rounded-xl p-6 border border-slate-800 space-y-5">
-                <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+              <div className="max-w-xl mx-auto bg-white rounded-xl p-6 border border-slate-200/80 shadow-xs space-y-5">
+                <div className="flex items-center justify-between border-b border-slate-200 pb-3">
                   <div className="flex items-center gap-2">
                     <span className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
-                    <span className="text-xs font-bold text-slate-300">Guard Mobile Screen • Zero Login</span>
+                    <span className="text-xs font-bold text-slate-700">Guard Mobile Screen • Zero Login</span>
                   </div>
                   <span className="text-[10px] font-mono text-slate-500">HTTPS://GARAGESAARTHI.COM/VERIFY/..</span>
                 </div>
 
                 <div className={`p-5 rounded-2xl border text-center space-y-3 ${
                   pass.paymentStatus === "Paid"
-                    ? "bg-emerald-950/60 border-emerald-700/60 text-emerald-200"
-                    : "bg-red-950/60 border-red-700/60 text-red-200"
+                    ? "bg-emerald-50 border-emerald-200 text-emerald-900"
+                    : "bg-red-50 border-red-200 text-red-900"
                 }`}>
-                  <div className="w-12 h-12 mx-auto rounded-full flex items-center justify-center bg-white/10">
+                  <div className="w-12 h-12 mx-auto rounded-full flex items-center justify-center bg-white shadow-2xs">
                     {pass.paymentStatus === "Paid" ? (
-                      <FaCheckCircle className="w-7 h-7 text-emerald-400" />
+                      <FaCheckCircle className="w-7 h-7 text-emerald-600" />
                     ) : (
-                      <FaTimesCircle className="w-7 h-7 text-red-400" />
+                      <FaTimesCircle className="w-7 h-7 text-red-600" />
                     )}
                   </div>
                   <div>
@@ -338,23 +338,23 @@ export default function GPInteractiveDemo() {
                     <p className="text-xs opacity-80">{pass.vehicleModel} • {pass.customerName}</p>
                   </div>
 
-                  <div className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-white/20">
+                  <div className="inline-block px-3 py-1 rounded-full text-xs font-bold bg-white border border-slate-200/70">
                     {pass.paymentStatus === "Paid" ? "✓ PAYMENT CLEARED" : "✕ PAYMENT DUE AT CASHIER"}
                   </div>
 
                   <p className="text-xs font-mono">{pass.invoiceNumber} • {pass.invoiceAmount}</p>
                 </div>
 
-                <div className="text-xs text-slate-400 text-center">
-                  Guard clicks <strong>"Authorize Exit"</strong> upon physical inspection. The gate log is permanently recorded in the cloud.
+                <div className="text-xs text-[#6B7280] text-center">
+                  Guard clicks <strong>&quot;Authorize Exit&quot;</strong> upon physical inspection. The gate log is permanently recorded in the cloud.
                 </div>
               </div>
             )}
 
             {activeTab === "audit" && (
-              <div className="bg-slate-950 rounded-2xl border border-slate-800 overflow-x-auto">
-                <table className="w-full text-left text-xs text-slate-300">
-                  <thead className="bg-slate-900 text-slate-400 font-mono text-[11px] uppercase">
+              <div className="bg-white rounded-2xl border border-slate-200/80 overflow-x-auto shadow-xs">
+                <table className="w-full text-left text-xs text-slate-700">
+                  <thead className="bg-slate-50 text-slate-600 font-mono text-[11px] uppercase border-b border-slate-200">
                     <tr>
                       <th className="p-3">Gate Pass #</th>
                       <th className="p-3">Vehicle</th>
@@ -365,16 +365,16 @@ export default function GPInteractiveDemo() {
                       <th className="p-3">Audit Log</th>
                     </tr>
                   </thead>
-                  <tbody className="divide-y divide-slate-800">
+                  <tbody className="divide-y divide-slate-100">
                     {demoGatePasses.map((p) => (
-                      <tr key={p.id} className="hover:bg-slate-900/60">
-                        <td className="p-3 font-mono font-bold text-white">{p.gatePassNumber}</td>
-                        <td className="p-3 font-bold text-slate-200">{p.vehicleNumber}</td>
+                      <tr key={p.id} className="hover:bg-slate-50/80">
+                        <td className="p-3 font-mono font-bold text-[#111827]">{p.gatePassNumber}</td>
+                        <td className="p-3 font-bold text-slate-800">{p.vehicleNumber}</td>
                         <td className="p-3">{p.customerName}</td>
-                        <td className="p-3 text-primary-light font-semibold">{p.invoiceAmount}</td>
+                        <td className="p-3 text-primary font-semibold">{p.invoiceAmount}</td>
                         <td className="p-3">
                           <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                            p.paymentStatus === "Paid" ? "bg-emerald-900/60 text-emerald-300" : "bg-red-900/60 text-red-300"
+                            p.paymentStatus === "Paid" ? "bg-emerald-50 text-emerald-700 border border-emerald-200" : "bg-red-50 text-red-700 border border-red-200"
                           }`}>
                             {p.paymentStatus}
                           </span>
@@ -382,15 +382,15 @@ export default function GPInteractiveDemo() {
                         <td className="p-3">
                           <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
                             p.releaseStatus === "Authorized"
-                              ? "bg-emerald-500/20 text-emerald-300"
+                              ? "bg-emerald-50 text-emerald-700 border border-emerald-200"
                               : p.releaseStatus === "Blocked"
-                              ? "bg-red-500/20 text-red-300"
-                              : "bg-amber-500/20 text-amber-300"
+                              ? "bg-red-50 text-red-700 border border-red-200"
+                              : "bg-amber-50 text-amber-700 border border-amber-200"
                           }`}>
                             {p.releaseStatus}
                           </span>
                         </td>
-                        <td className="p-3 text-[11px] text-slate-400 truncate max-w-xs">{p.guardNote}</td>
+                        <td className="p-3 text-[11px] text-[#6B7280] truncate max-w-xs">{p.guardNote}</td>
                       </tr>
                     ))}
                   </tbody>

@@ -1,7 +1,7 @@
 import React from "react";
 import AccordionFAQ from "../../common/AccordionFAQ";
 
-export default function AuditLogsFAQ() {
+export default function AuditLogsFAQ({ className = "bg-white" }) {
   const faqs = [
     {
       question: "What actions are recorded in GarageSaarthi Audit Logs?",
@@ -36,7 +36,7 @@ export default function AuditLogsFAQ() {
       titleHighlight="FAQs"
       subtitle="Common questions about activity tracking, field-level change history, and security in GarageSaarthi."
       faqs={faqs}
-      className="bg-white"
+      className={className}
     />
   );
 }

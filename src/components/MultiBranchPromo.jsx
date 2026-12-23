@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { FaBuilding, FaExchangeAlt, FaChartLine, FaArrowRight } from "react-icons/fa";
+import multiBranchImg from "../assets/optimized/home/multi-branch-sync.webp";
 
 const features = [
   {
@@ -24,7 +25,7 @@ export default function MultiBranchPromo() {
   return (
     <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-12 items-center">
 
           {/* Left — Feature list */}
           <div>
@@ -58,18 +59,29 @@ export default function MultiBranchPromo() {
             </Link>
           </div>
 
-          {/* Right — Dark promo card */}
-          <div className="bg-gradient-to-tr from-slate-900 via-slate-800 to-orange-950 rounded-2xl p-8 text-white border border-slate-700/50 shadow-lg relative overflow-hidden group">
-            <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-orange-500/10 rounded-full blur-3xl group-hover:scale-125 transition-transform duration-700" />
-            <h3 className="text-2xl font-bold tracking-tight mb-4 text-orange-400">Scale Without Chaos</h3>
-            <p className="text-slate-300 text-sm leading-relaxed mb-6">
-              Whether you run 2 or 20 branches, maintain consistency in your workflow. Map user roles, assign managers to specific locations, and secure your workshop databases seamlessly.
-            </p>
-            <div className="border-t border-slate-700/60 pt-6 flex items-center justify-between">
-              <span className="text-xs font-semibold text-slate-400">Security standards</span>
-              <span className="text-xs font-bold text-orange-400 bg-orange-950/40 px-3 py-1 rounded-full border border-orange-500/20">
-                Multi-Branch Enabled
-              </span>
+          {/* Right — Visual promo card */}
+          <div className="group bg-white rounded-2xl p-6 md:p-7 border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 space-y-5">
+            <div className="overflow-hidden rounded-xl border border-slate-200/80 bg-slate-50">
+              <img
+                src={typeof multiBranchImg === "object" ? multiBranchImg.src : multiBranchImg}
+                alt="Multi-branch garage management dashboard syncing multiple auto workshops"
+                loading="lazy"
+                width={960}
+                height={540}
+                className="w-full h-auto object-cover aspect-video group-hover:scale-[1.03] transition-transform duration-300"
+              />
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-[#111827] mb-2">Scale Without Chaos</h3>
+              <p className="text-[#6B7280] text-sm leading-relaxed mb-4">
+                Whether you run 2 or 20 branches, maintain consistency in your workflow. Map user roles, assign managers to specific locations, and sync stock across workshops seamlessly.
+              </p>
+              <div className="border-t border-slate-100 pt-4 flex items-center justify-between">
+                <span className="text-xs font-semibold text-slate-500">Centralized Control</span>
+                <span className="text-xs font-bold text-[#B02E0C] bg-[#EFE9E7] px-3 py-1 rounded-full">
+                  Multi-Branch Enabled
+                </span>
+              </div>
             </div>
           </div>
 

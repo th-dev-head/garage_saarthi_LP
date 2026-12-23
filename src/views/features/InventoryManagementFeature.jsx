@@ -2,6 +2,7 @@ import PageLayout from "@/src/components/common/PageLayout";
 import React from "react";
 
 import IHero from "../../components/features/inventory/IHero";
+import IVisualHighlight from "../../components/features/inventory/IVisualHighlight";
 import IDefinition from "../../components/features/inventory/IDefinition";
 import IPaperVsDigital from "../../components/features/inventory/IPaperVsDigital";
 import ICoreCapabilities from "../../components/features/inventory/ICoreCapabilities";
@@ -26,6 +27,7 @@ export default function InventoryManagementFeature() {
       <ICoreCapabilities />
       <ILocationManagement />
       <IBarcodeManagement />
+      <IVisualHighlight bgClass="bg-slate-50" />
       <IGodownTransfers />
       <IUsageTracking />
       <ISpareParts />

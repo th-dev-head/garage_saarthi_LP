@@ -8,6 +8,7 @@ import GASelfieAttendance from "../../components/solutions/garage-attendance/GAS
 import GAMechanicTracking from "../../components/solutions/garage-attendance/GAMechanicTracking";
 import GAWorkshopTypes from "../../components/solutions/garage-attendance/GAWorkshopTypes";
 import GAWorkflow from "../../components/solutions/garage-attendance/GAWorkflow";
+import GAVisualHighlight from "../../components/solutions/garage-attendance/GAVisualHighlight";
 import GAManualVsSystem from "../../components/solutions/garage-attendance/GAManualVsSystem";
 import GAMultiBranch from "../../components/solutions/garage-attendance/GAMultiBranch";
 import GAWebMobile from "../../components/solutions/garage-attendance/GAWebMobile";
@@ -27,13 +28,14 @@ export default function GarageAttendanceSoftware() {
       <GAMechanicTracking bgClass="bg-slate-50" />
       <GAWorkshopTypes bgClass="bg-white" />
       <GAWorkflow bgClass="bg-slate-50" />
-      <GAManualVsSystem bgClass="bg-white" />
-      <GAMultiBranch bgClass="bg-slate-50" />
-      <GAWebMobile bgClass="bg-white" />
-      <GAEcosystem bgClass="bg-slate-50" />
-      <GAWhySaarthi bgClass="bg-white" />
-      <GAPricing bgClass="bg-slate-50" />
-      <GAFAQ className="bg-white" />
+      <GAVisualHighlight bgClass="bg-white" />
+      <GAManualVsSystem bgClass="bg-slate-50" />
+      <GAMultiBranch bgClass="bg-white" />
+      <GAWebMobile bgClass="bg-slate-50" />
+      <GAEcosystem bgClass="bg-white" />
+      <GAWhySaarthi bgClass="bg-slate-50" />
+      <GAPricing bgClass="bg-white" />
+      <GAFAQ className="bg-slate-50" />
       <GAFinalCTA />
     </PageLayout>
   );

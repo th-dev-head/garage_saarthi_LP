@@ -36,6 +36,13 @@ export default function MechanicClockingPage() {
         }
       },
       {
+        "@type": "WebPage",
+        "@id": "https://www.garagesaarthi.com/features/mechanic-clocking/#webpage",
+        "name": "Mechanic Time Clock & Labour Efficiency | GarageSaarthi",
+        "url": "https://www.garagesaarthi.com/features/mechanic-clocking/",
+        "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" }
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {
