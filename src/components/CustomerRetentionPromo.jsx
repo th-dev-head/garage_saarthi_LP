@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { FaWhatsapp, FaBell, FaHistory, FaArrowRight, FaGift } from "react-icons/fa";
+import retentionImg from "../assets/optimized/home/customer-retention-whatsapp.webp";
 
 const features = [
   {
@@ -31,18 +32,29 @@ export default function CustomerRetentionPromo() {
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
 
-          {/* Left — Dark promo card */}
-          <div className="order-2 md:order-1 bg-gradient-to-tr from-slate-900 via-slate-800 to-orange-950 rounded-2xl p-8 text-white border border-slate-700/50 shadow-lg relative overflow-hidden group">
-            <div className="absolute -top-10 -right-10 w-48 h-48 bg-orange-500/10 rounded-full blur-3xl group-hover:scale-125 transition-transform duration-700" />
-            <h3 className="text-2xl font-bold tracking-tight mb-4 text-orange-400">Boost Retention by 35%</h3>
-            <p className="text-slate-300 text-sm leading-relaxed mb-6">
-              Organized customer records combined with vehicle history timelines let you target customers with precision. Send upcoming service follow-ups right on time and boost your workshop's repeat bookings.
-            </p>
-            <div className="border-t border-slate-700/60 pt-6 flex items-center justify-between">
-              <span className="text-xs font-semibold text-slate-400">Communication setup</span>
-              <span className="text-xs font-bold text-orange-400 bg-orange-950/40 px-3 py-1 rounded-full border border-orange-500/20">
-                Reminders Live
-              </span>
+          {/* Left — Visual promo card */}
+          <div className="order-2 md:order-1 group bg-white rounded-2xl p-6 md:p-7 border border-slate-200/80 shadow-sm hover:shadow-md transition-all duration-300 space-y-5">
+            <div className="overflow-hidden rounded-xl border border-slate-200/80 bg-slate-50">
+              <img
+                src={typeof retentionImg === "object" ? retentionImg.src : retentionImg}
+                alt="Automated WhatsApp service reminders and customer retention for garages"
+                loading="lazy"
+                width={960}
+                height={540}
+                className="w-full h-auto object-cover aspect-video group-hover:scale-[1.03] transition-transform duration-300"
+              />
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-[#111827] mb-2">Boost Retention by 35%</h3>
+              <p className="text-[#6B7280] text-sm leading-relaxed mb-4">
+                Organized customer records combined with vehicle history timelines let you target customers with precision. Send upcoming service follow-ups right on time and boost your workshop&apos;s repeat bookings.
+              </p>
+              <div className="border-t border-slate-100 pt-4 flex items-center justify-between">
+                <span className="text-xs font-semibold text-slate-500">Communication setup</span>
+                <span className="text-xs font-bold text-[#B02E0C] bg-[#EFE9E7] px-3 py-1 rounded-full">
+                  Reminders Live
+                </span>
+              </div>
             </div>
           </div>
 

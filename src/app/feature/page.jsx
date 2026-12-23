@@ -7,8 +7,9 @@ export const metadata = {
   keywords:
     "garage software features India, workshop management tools, auto repair software features, garage billing features, digital job card garage India",
   alternates: {
-    canonical: "https://www.garagesaarthi.com/feature/",
+    canonical: "https://www.garagesaarthi.com/features/",
   },
+  robots: "noindex, follow",
   openGraph: {
     title: "GarageSaarthi Features – Smart Tools for Auto Workshops",
     description:

@@ -3,7 +3,7 @@ import GarageGatePassSoftware from "@/src/views/solutions/GarageGatePassSoftware
 export const metadata = {
   title: "Garage Gate Pass & QR Exit App India | GarageSaarthi",
   description:
-    "QR-code enabled garage gate pass software for auto repair shops & workshops in India. Zero unauthorized vehicle exits, unpaid bill prevention, thermal slip printing, and mobile guard QR scanning.",
+    "Prevent unpaid vehicle drive-aways with QR-code garage gate pass software. Print thermal exit slips, verify clearance in 2 seconds, and start your 7-day free trial.",
   keywords:
     "garage gate pass software, workshop gate pass software, digital gate pass for garage, vehicle exit verification software, workshop gate pass generator, auto repair gate pass app, qr code gate pass garage, car service center gate pass, bike workshop gate pass, workshop security software, vehicle release software, thermal gate pass printer, vehicle exit ledger software, garage perimeter security app, auto workshop gate management, unpaid vehicle exit prevention, restricted exit pass garage, mandatory delivery photo inspection software, payment lock gate pass garage, enforce media vehicle delivery app",
   alternates: {

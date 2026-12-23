@@ -8,6 +8,7 @@ import WACoreCapabilities from "../../components/features/whatsapp-automation/WA
 import WAWorkflow from "../../components/features/whatsapp-automation/WAWorkflow";
 import WAMessagingTypes from "../../components/features/whatsapp-automation/WAMessagingTypes";
 import WAWorkshopTypes from "../../components/features/whatsapp-automation/WAWorkshopTypes";
+import WAVisualHighlight from "../../components/features/whatsapp-automation/WAVisualHighlight";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import WAFAQ from "../../components/features/whatsapp-automation/WAFAQ";
@@ -23,9 +24,10 @@ export default function WhatsAppAutomationFeature() {
       <WAWorkflow />
       <WAMessagingTypes />
       <WAWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-white" />
-      <TestimonialsGrid bgClass="bg-slate-50" />
-      <WAFAQ />
+      <WAVisualHighlight bgClass="bg-white" />
+      <CloudAccessCommon bgClass="bg-slate-50" />
+      <TestimonialsGrid bgClass="bg-white" />
+      <WAFAQ className="bg-slate-50" />
       <WAFinalCTA />
     </PageLayout>
   );

@@ -36,6 +36,13 @@ export default function GarageInsuranceClaimSoftwarePage() {
         }
       },
       {
+        "@type": "WebPage",
+        "@id": "https://www.garagesaarthi.com/solutions/garage-insurance-claim-software/#webpage",
+        "name": "Garage Insurance Claim & Cashless Workshop Software | GarageSaarthi",
+        "url": "https://www.garagesaarthi.com/solutions/garage-insurance-claim-software/",
+        "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" }
+      },
+      {
         "@type": "BreadcrumbList",
         "itemListElement": [
           {

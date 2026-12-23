@@ -2,6 +2,7 @@ import PageLayout from "@/src/components/common/PageLayout";
 import React from "react";
 
 import BHero from "../../components/features/billing/BHero";
+import BVisualHighlight from "../../components/features/billing/BVisualHighlight";
 import BDefinition from "../../components/features/billing/BDefinition";
 import BPaperVsDigital from "../../components/features/billing/BPaperVsDigital";
 import BCoreCapabilities from "../../components/features/billing/BCoreCapabilities";
@@ -26,6 +27,7 @@ export default function BillingInvoicingFeature() {
       <BCoreCapabilities />
       <BWorkflow />
       <BGSTBilling />
+      <BVisualHighlight bgClass="bg-slate-50" />
       <BMaxDiscountGuard />
       <BInvoiceThemes />
       <BGatePassSecurity />

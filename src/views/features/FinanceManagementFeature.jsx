@@ -9,6 +9,7 @@ import FWorkflow from "../../components/features/finance/FWorkflow";
 import FFinanceTools from "../../components/features/finance/FFinanceTools";
 import FCategoryAnalytics from "../../components/features/finance/FCategoryAnalytics";
 import FWorkshopTypes from "../../components/features/finance/FWorkshopTypes";
+import FVisualHighlight from "../../components/features/finance/FVisualHighlight";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import FFAQ from "../../components/features/finance/FFAQ";
@@ -25,8 +26,9 @@ export default function FinanceManagementFeature() {
       <FCategoryAnalytics />
       <FFinanceTools />
       <FWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
+      <FVisualHighlight bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
       <FFAQ />
       <FFinalCTA />
     </PageLayout>

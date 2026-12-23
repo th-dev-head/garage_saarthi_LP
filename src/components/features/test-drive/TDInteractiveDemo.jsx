@@ -32,7 +32,7 @@ const DAMAGE_COLORS = {
   Other: { bg: "bg-slate-100", text: "text-slate-800", dot: "bg-slate-500", border: "border-slate-400" },
 };
 
-export default function TDInteractiveDemo() {
+export default function TDInteractiveDemo({ bgClass = "bg-white" }) {
   const containerRef = useRef(null);
   const [modalMode, setModalMode] = useState("start");
   const [dialogTab, setDialogTab] = useState("trip");
@@ -110,7 +110,7 @@ export default function TDInteractiveDemo() {
   };
 
   return (
-    <section id="interactive-demo" className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center scroll-mt-20">
+    <section id="interactive-demo" className={`py-16 md:py-24 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center scroll-mt-20`}>
       <div className="mx-auto max-w-full lg:max-w-5xl 2xl:max-w-full w-full">
         
         {/* Header */}

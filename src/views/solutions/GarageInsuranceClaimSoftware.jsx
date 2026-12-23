@@ -5,6 +5,7 @@ import GICProblemDefinition from "../../components/solutions/garage-insurance-cl
 import GICProductDefinition from "../../components/solutions/garage-insurance-claim/GICProductDefinition";
 import GICFeatures from "../../components/solutions/garage-insurance-claim/GICFeatures";
 import GICWorkflow from "../../components/solutions/garage-insurance-claim/GICWorkflow";
+import GICVisualHighlight from "../../components/solutions/garage-insurance-claim/GICVisualHighlight";
 import GICBusinessType from "../../components/solutions/garage-insurance-claim/GICBusinessType";
 import GICCloudAccess from "../../components/solutions/garage-insurance-claim/GICCloudAccess";
 import GICCustomerProof from "../../components/solutions/garage-insurance-claim/GICCustomerProof";
@@ -20,6 +21,7 @@ export default function GarageInsuranceClaimSoftware() {
       <GICProductDefinition />
       <GICFeatures />
       <GICWorkflow />
+      <GICVisualHighlight bgClass="bg-slate-50" />
       <GICBusinessType />
       <GICCloudAccess />
       <GICCustomerProof />

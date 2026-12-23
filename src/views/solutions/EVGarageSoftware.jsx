@@ -7,6 +7,7 @@ import EVDefinition from "../../components/solutions/ev-garage/EVDefinition";
 import EVJobCards from "../../components/solutions/ev-garage/EVJobCards";
 import EVCustomerVehicle from "../../components/solutions/ev-garage/EVCustomerVehicle";
 import EVInventory from "../../components/solutions/ev-garage/EVInventory";
+import EVVisualHighlight from "../../components/solutions/ev-garage/EVVisualHighlight";
 import EVBillingFinance from "../../components/solutions/ev-garage/EVBillingFinance";
 import EVServiceAlerts from "../../components/solutions/ev-garage/EVServiceAlerts";
 import EVCRM from "../../components/solutions/ev-garage/EVCRM";
@@ -28,6 +29,7 @@ export default function EVGarageSoftware() {
       <EVJobCards />
       <EVCustomerVehicle />
       <EVInventory />
+      <EVVisualHighlight bgClass="bg-slate-50" />
       <EVBillingFinance />
       <EVServiceAlerts />
       <EVCRM />

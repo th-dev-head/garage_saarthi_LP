@@ -80,34 +80,34 @@ export default function WAMessagingTypes() {
         </div>
 
         {/* Right Side Visual WhatsApp Chat Mockup */}
-        <div className="bg-slate-900 rounded-xl p-6 shadow-xl border border-slate-800 text-white space-y-4 max-w-md mx-auto w-full">
-          <div className="flex items-center gap-3 pb-3 border-b border-slate-800">
-            <div className="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center font-bold text-xs text-white">
+        <div className="bg-white rounded-2xl p-6 shadow-md border border-slate-200 text-slate-900 space-y-4 max-w-md mx-auto w-full">
+          <div className="flex items-center gap-3 pb-3 border-b border-slate-200">
+            <div className="w-8 h-8 rounded-full bg-emerald-600 flex items-center justify-center font-bold text-xs text-white">
               GS
             </div>
             <div>
-              <h4 className="text-xs font-bold text-white">Shree Ram Auto Garage</h4>
-              <p className="text-[10px] text-emerald-400">Verified Workshop Account</p>
+              <h4 className="text-xs font-bold text-slate-900">Shree Ram Auto Garage</h4>
+              <p className="text-[10px] text-emerald-700 font-medium">Verified Workshop Account</p>
             </div>
           </div>
 
-          <div className="bg-slate-800/90 rounded-2xl p-4 space-y-2 text-xs border border-slate-700/60 font-sans">
-            <p className="text-slate-200">
+          <div className="bg-emerald-50/70 rounded-xl p-4 space-y-2 text-xs border border-emerald-200/80 font-sans">
+            <p className="text-slate-900">
               🛠️ <strong>Hi Rajesh Patel,</strong>
             </p>
-            <p className="text-slate-300 text-[11px] leading-relaxed">
+            <p className="text-slate-700 text-[11px] leading-relaxed">
               Your vehicle <strong>Maruti Suzuki Swift (GJ 06 AB 9876)</strong> is ready for pickup after general servicing & brake pad replacement.
             </p>
-            <div className="bg-slate-900/70 p-3 rounded-xl border border-slate-700 text-[10px] space-y-1.5">
-              <div className="flex justify-between font-bold text-white">
+            <div className="bg-white p-3 rounded-xl border border-slate-200 text-[10px] space-y-1.5">
+              <div className="flex justify-between font-bold text-slate-900">
                 <span>Total Amount Due:</span>
-                <span className="text-emerald-400">₹3,450.00</span>
+                <span className="text-emerald-700">₹3,450.00</span>
               </div>
-              <span className="text-slate-400 block">Invoice #INV-4092 attached (PDF)</span>
+              <span className="text-slate-500 block">Invoice #INV-4092 attached (PDF)</span>
             </div>
-            <div className="pt-2 flex justify-between items-center text-[10px] text-slate-400 border-t border-slate-700">
+            <div className="pt-2 flex justify-between items-center text-[10px] text-slate-500 border-t border-emerald-200/70">
               <span>Sent via GarageSaarthi</span>
-              <span className="text-emerald-400 font-semibold">✓✓ Delivered</span>
+              <span className="text-emerald-700 font-semibold">✓✓ Delivered</span>
             </div>
           </div>
         </div>

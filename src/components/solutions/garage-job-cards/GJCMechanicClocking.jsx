@@ -105,34 +105,34 @@ export default function GJCMechanicClocking({ bgClass = "bg-white" }) {
             </div>
 
             {/* Selected Job Card Preview */}
-            <div className="p-4 bg-slate-900 text-white rounded-2xl space-y-4 border border-slate-800">
+            <div className="p-4 bg-slate-50 text-slate-900 rounded-2xl space-y-4 border border-slate-200">
               <div className="flex justify-between items-start text-xs">
                 <div>
-                  <span className="font-mono text-xs font-bold text-primary-light">#{sampleTask.jobCardNumber}</span>
-                  <h4 className="font-bold text-sm text-white mt-0.5">{sampleTask.serviceName}</h4>
-                  <p className="text-[11px] text-slate-400 mt-0.5">{sampleTask.vehicle}</p>
+                  <span className="font-mono text-xs font-bold text-[#B02E0C]">#{sampleTask.jobCardNumber}</span>
+                  <h4 className="font-bold text-sm text-slate-900 mt-0.5">{sampleTask.serviceName}</h4>
+                  <p className="text-[11px] text-slate-500 mt-0.5">{sampleTask.vehicle}</p>
                 </div>
-                <span className="text-[10px] bg-slate-800 border border-slate-700 px-2 py-0.5 rounded text-emerald-400 font-mono font-bold">
+                <span className="text-[10px] bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full text-emerald-700 font-mono font-bold">
                   {sampleTask.efficiency} Efficiency
                 </span>
               </div>
 
               {/* Timers */}
               <div className="grid grid-cols-2 gap-3 text-center">
-                <div className="p-3 bg-slate-950/80 rounded-xl border border-slate-800">
-                  <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider block">
+                <div className="p-3 bg-white rounded-xl border border-slate-200">
+                  <span className="text-[10px] text-slate-500 uppercase font-bold tracking-wider block">
                     Active Working
                   </span>
-                  <span className="font-mono text-xl sm:text-2xl font-black text-emerald-400 block mt-0.5">
+                  <span className="font-mono text-xl sm:text-2xl font-bold text-emerald-700 block mt-0.5">
                     {sampleTask.activeTime}
                   </span>
                 </div>
 
-                <div className="p-3 bg-slate-950/80 rounded-xl border border-slate-800">
-                  <span className="text-[10px] text-slate-400 uppercase font-bold tracking-wider block">
+                <div className="p-3 bg-white rounded-xl border border-slate-200">
+                  <span className="text-[10px] text-slate-500 uppercase font-bold tracking-wider block">
                     Break Duration
                   </span>
-                  <span className="font-mono text-xl sm:text-2xl font-black text-amber-400 block mt-0.5">
+                  <span className="font-mono text-xl sm:text-2xl font-bold text-amber-700 block mt-0.5">
                     {sampleTask.breakTime}
                   </span>
                 </div>

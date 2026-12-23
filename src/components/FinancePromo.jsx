@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
-import { FaCreditCard, FaCoins, FaHandHoldingUsd, FaUserTie, FaArrowLeft, FaArrowRight } from "react-icons/fa";
+import { FaCreditCard, FaCoins, FaHandHoldingUsd, FaUserTie, FaArrowRight } from "react-icons/fa";
+import financeImg from "../assets/optimized/home/finance-billing-ca.webp";
 
 export default function FinancePromo() {
   const financeFeatures = [
@@ -13,13 +14,27 @@ export default function FinancePromo() {
   return (
     <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full">
-        <div className="text-center mb-12">
-          <h2 className="text-2xl md:text-4xl font-bold text-text-dark mb-4">
-            Keep Garage Finances Organized <span className="relative inline-block">and Give Your CA Access.<span className="absolute -bottom-1 left-0 w-full h-1 rounded-full bg-[linear-gradient(90deg,#B02E0C_0%,#FF643C_100%)]"></span></span>
-          </h2>
-          <p className="text-slate-600 max-w-2xl mx-auto">
-            Keep your workshop cash flows under control. Generate audit-ready reports and share them with your chartered accountant.
-          </p>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12">
+          <div className="lg:col-span-5 order-2 lg:order-1">
+            <div className="group overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-50 shadow-sm">
+              <img
+                src={typeof financeImg === "object" ? financeImg.src : financeImg}
+                alt="Garage finance tracking, GST billing invoices, expenses, and CA reports"
+                loading="lazy"
+                width={960}
+                height={540}
+                className="w-full h-auto object-cover aspect-video group-hover:scale-[1.03] transition-transform duration-300"
+              />
+            </div>
+          </div>
+          <div className="lg:col-span-7 order-1 lg:order-2 text-center lg:text-left">
+            <h2 className="text-2xl md:text-4xl font-bold text-text-dark mb-4">
+              Keep Garage Finances Organized <span className="relative inline-block">and Give Your CA Access.<span className="absolute -bottom-1 left-0 w-full h-1 rounded-full bg-[linear-gradient(90deg,#B02E0C_0%,#FF643C_100%)]"></span></span>
+            </h2>
+            <p className="text-slate-600 max-w-2xl mx-auto lg:mx-0">
+              Keep your workshop cash flows under control. Generate audit-ready reports and share them with your chartered accountant.
+            </p>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">

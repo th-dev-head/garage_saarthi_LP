@@ -5,6 +5,7 @@ import SRHero from "../../components/solutions/service-reminder/SRHero";
 import SRDefinition from "../../components/solutions/service-reminder/SRDefinition";
 import SRHowItWorks from "../../components/solutions/service-reminder/SRHowItWorks";
 import SRWhatsApp from "../../components/solutions/service-reminder/SRWhatsApp";
+import SRVisualHighlight from "../../components/solutions/service-reminder/SRVisualHighlight";
 import SRDueTracking from "../../components/solutions/service-reminder/SRDueTracking";
 import SRCustomerFollowUp from "../../components/solutions/service-reminder/SRCustomerFollowUp";
 import SRVehicleMaintenance from "../../components/solutions/service-reminder/SRVehicleMaintenance";
@@ -26,6 +27,7 @@ export default function ServiceReminderSoftware() {
       <SRDefinition />
       <SRHowItWorks />
       <SRWhatsApp />
+      <SRVisualHighlight bgClass="bg-slate-50" />
       <SRDueTracking />
       <SRCustomerFollowUp />
       <SRVehicleMaintenance />

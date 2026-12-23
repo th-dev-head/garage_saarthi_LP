@@ -111,7 +111,7 @@ export default function LocationIndexView() {
             {ALL_LOCATIONS.map((loc) => (
               <Link
                 key={loc.slug}
-                href={`/locations/${loc.slug}/`}
+                href={loc.code === "AE" ? "/uae/" : `/locations/${loc.slug}/`}
                 className="group bg-slate-50 border border-slate-200/80 p-6 rounded-2xl hover:shadow-lg hover:border-primary/40 hover:-translate-y-1 transition-all duration-200 flex flex-col justify-between"
               >
                 <div>

@@ -8,12 +8,17 @@ import {
   FaCoins,
 } from "react-icons/fa";
 import GradientUnderline from "../../common/GradientUnderline";
+import aiPartsFinderImg from "../../../assets/optimized/ai/ai-parts-finder.webp";
+import aiReportsImg from "../../../assets/optimized/ai/ai-reports-builder.webp";
+import aiNewsCreditsImg from "../../../assets/optimized/ai/ai-news-credits.webp";
 
 const workspaceTabs = [
   {
     badge: "Parts Tab",
     icon: FaSearch,
     secondaryIcon: FaCamera,
+    image: aiPartsFinderImg,
+    alt: "AI Spare Parts Finder scanning brake disc and oil filter by photo or Make and Model",
     title: "AI Parts Finder & Photo Identification",
     desc: "Search spare parts by Make, Model, Year, and Variant—or upload a photo of any damaged part to identify it with estimated INR pricing and instant workshop inventory matches.",
     highlights: [
@@ -23,21 +28,25 @@ const workspaceTabs = [
     ],
   },
   {
-    badge: "Reports Tab",
+    badge: "Report Studio",
     icon: FaChartBar,
     secondaryIcon: FaFilePdf,
-    title: "AI Analytics & Custom Report Builder",
-    desc: "Visualize multi-month revenue, expenses, and profit trends with interactive charts, then generate custom business reports and export them in one click.",
+    image: aiReportsImg,
+    alt: "AI Report Studio with inline KPI cards and Bar, Line, and Pie charts for PDF and Excel export",
+    title: "Report Studio & Inline AI Chat Charts",
+    desc: "Ask for multi-month comparisons inside AI chat to get inline KPI cards and Bar, Line, or Pie charts—then open Report Studio to preview and export full business reports.",
     highlights: [
-      "3-to-12 month Revenue, Expense & Profit interactive Bar and Pie charts",
-      "Pick exact sections: Job Cards, Top Customers, Inventory & Staff Performance",
-      "Live report preview with instant 1-click PDF and Excel export",
+      "Inline AI chat KPI cards, Bar, Line & Pie charts with key insights",
+      "Live Revenue vs. Expenses charts & expense category breakdowns",
+      "Preview monthly performance reports with 1-click PDF & Excel export",
     ],
   },
   {
     badge: "News Hub Tab",
     icon: FaNewspaper,
     secondaryIcon: FaCoins,
+    image: aiNewsCreditsImg,
+    alt: "Automotive News Hub feed and AI Credits Wallet balance in GarageSaarthi",
     title: "Automotive News Hub & AI Credits Wallet",
     desc: "Stay updated on Indian automotive launches, EV technology, and OEM safety recalls inside your workspace—with transparent pay-as-you-go AI credit top-ups.",
     highlights: [
@@ -70,16 +79,27 @@ export default function AiWorkspaceModules({ bgClass = "bg-slate-50" }) {
             return (
               <div
                 key={idx}
-                className="bg-white rounded-2xl p-6 md:p-7 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between space-y-5"
+                className="group bg-white rounded-2xl p-6 md:p-7 border border-slate-200/80 shadow-sm hover:-translate-y-1 hover:shadow-md transition-all duration-300 flex flex-col justify-between space-y-5"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <div className="w-11 h-11 rounded-xl bg-[#EFE9E7] text-primary flex items-center justify-center">
+                    <div className="w-11 h-11 rounded-xl bg-[#EFE9E7] text-primary flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                       <Icon className="w-5 h-5" />
                     </div>
                     <span className="text-[11px] font-bold uppercase tracking-wider text-primary bg-[#EFE9E7] px-3 py-1 rounded-full">
                       {tab.badge}
                     </span>
+                  </div>
+
+                  <div className="overflow-hidden rounded-xl border border-slate-200/80 bg-slate-50">
+                    <img
+                      src={typeof tab.image === "object" ? tab.image.src : tab.image}
+                      alt={tab.alt}
+                      loading="lazy"
+                      width={960}
+                      height={540}
+                      className="w-full h-auto object-cover aspect-video group-hover:scale-[1.03] transition-transform duration-300"
+                    />
                   </div>
 
                   <h3 className="text-lg md:text-xl font-bold text-slate-900">

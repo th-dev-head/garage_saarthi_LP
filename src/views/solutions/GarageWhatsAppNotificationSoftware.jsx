@@ -7,6 +7,7 @@ import GWNProductDefinition from "../../components/solutions/garage-whatsapp-not
 import GWNWorkflow from "../../components/solutions/garage-whatsapp-notification/GWNWorkflow";
 import GWNServiceDue from "../../components/solutions/garage-whatsapp-notification/GWNServiceDue";
 import GWNAutomation from "../../components/solutions/garage-whatsapp-notification/GWNAutomation";
+import GWNVisualHighlight from "../../components/solutions/garage-whatsapp-notification/GWNVisualHighlight";
 import GWNCommunication from "../../components/solutions/garage-whatsapp-notification/GWNCommunication";
 import GWNRetention from "../../components/solutions/garage-whatsapp-notification/GWNRetention";
 import GWNBusinessTypes from "../../components/solutions/garage-whatsapp-notification/GWNBusinessTypes";
@@ -27,6 +28,7 @@ export default function GarageWhatsAppNotificationSoftware() {
       <GWNWorkflow />
       <GWNServiceDue />
       <GWNAutomation />
+      <GWNVisualHighlight bgClass="bg-white" />
       <GWNCommunication />
       <GWNRetention />
       <GWNBusinessTypes />

@@ -6,6 +6,7 @@ import AppointmentsDefinition from "../../components/features/appointments/Appoi
 import AppointmentsPickupDrop from "../../components/features/appointments/AppointmentsPickupDrop";
 import AppointmentsCoreCapabilities from "../../components/features/appointments/AppointmentsCoreCapabilities";
 import AppointmentsWorkflow from "../../components/features/appointments/AppointmentsWorkflow";
+import AppointmentsVisualHighlight from "../../components/features/appointments/AppointmentsVisualHighlight";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import AppointmentsFAQ from "../../components/features/appointments/AppointmentsFAQ";
@@ -19,8 +20,9 @@ export default function AppointmentsFeature() {
       <AppointmentsPickupDrop />
       <AppointmentsCoreCapabilities />
       <AppointmentsWorkflow />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
+      <AppointmentsVisualHighlight bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
       <AppointmentsFAQ />
       <AppointmentsFinalCTA />
     </PageLayout>

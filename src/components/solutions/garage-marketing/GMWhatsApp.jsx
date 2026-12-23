@@ -51,19 +51,19 @@ export default function GMWhatsApp() {
           </div>
 
           {/* Right Visual Box */}
-          <div className="lg:col-span-5 bg-emerald-900/90 text-white border border-emerald-700 rounded-xl p-6 md:p-8 shadow-xl space-y-4">
-            <div className="flex items-center gap-3 border-b border-emerald-700 pb-3">
-              <FaWhatsapp className="text-2xl text-emerald-400" />
-              <h4 className="text-xs font-bold text-slate-100 uppercase tracking-wide">
+          <div className="lg:col-span-5 bg-emerald-50/70 text-slate-900 border border-emerald-200 rounded-2xl p-6 md:p-8 shadow-sm space-y-4">
+            <div className="flex items-center gap-3 border-b border-emerald-200 pb-3">
+              <FaWhatsapp className="text-2xl text-emerald-600" />
+              <h4 className="text-xs font-bold text-slate-900 uppercase tracking-wide">
                 Direct WhatsApp Workflow
               </h4>
             </div>
-            <p className="text-xs text-slate-200 leading-relaxed">
+            <p className="text-xs text-slate-700 leading-relaxed">
               Send personalized greetings, discount vouchers, job card approval links, and final bill receipts to your clients with one click.
             </p>
-            <div className="bg-slate-900/60 p-4 rounded-2xl border border-emerald-700/50 space-y-2">
-              <p className="text-[11px] font-bold text-emerald-400">Supported Operational Messaging</p>
-              <p className="text-[10px] text-slate-300">
+            <div className="bg-white p-4 rounded-xl border border-emerald-200/80 space-y-2">
+              <p className="text-[11px] font-bold text-emerald-700">Supported Operational Messaging</p>
+              <p className="text-[10px] text-slate-600">
                 Uses official template workflows to ensure high delivery compliance and professional customer experience.
               </p>
             </div>

@@ -6,6 +6,7 @@ import GPDefinition from "../../components/solutions/garage-payroll/GPDefinition
 import GPPayrollCapabilities from "../../components/solutions/garage-payroll/GPPayrollCapabilities";
 import GPAttendanceConnection from "../../components/solutions/garage-payroll/GPAttendanceConnection";
 import GPLeaveStaffManagement from "../../components/solutions/garage-payroll/GPLeaveStaffManagement";
+import GPVisualHighlight from "../../components/solutions/garage-payroll/GPVisualHighlight";
 import GPWorkshopTypes from "../../components/solutions/garage-payroll/GPWorkshopTypes";
 import GPManualVsSystem from "../../components/solutions/garage-payroll/GPManualVsSystem";
 import GPEcosystem from "../../components/solutions/garage-payroll/GPEcosystem";
@@ -24,6 +25,7 @@ export default function GaragePayrollSoftware() {
       <GPPayrollCapabilities />
       <GPAttendanceConnection />
       <GPLeaveStaffManagement />
+      <GPVisualHighlight bgClass="bg-white" />
       <GPWorkshopTypes />
       <GPManualVsSystem />
       <GPEcosystem />

@@ -7,6 +7,7 @@ import GPPaperVsDigital from "../../components/features/gate-pass/GPPaperVsDigit
 import GPCoreCapabilities from "../../components/features/gate-pass/GPCoreCapabilities";
 import GPWorkflow from "../../components/features/gate-pass/GPWorkflow";
 import GPInteractiveDemo from "../../components/features/gate-pass/GPInteractiveDemo";
+import GPVisualHighlight from "../../components/features/gate-pass/GPVisualHighlight";
 import GPRestrictedExit from "../../components/features/gate-pass/GPRestrictedExit";
 import GPWorkshopTypes from "../../components/features/gate-pass/GPWorkshopTypes";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
@@ -23,11 +24,12 @@ export default function GatePassFeature() {
       <GPCoreCapabilities />
       <GPWorkflow />
       <GPInteractiveDemo />
-      <GPRestrictedExit bgClass="bg-slate-50" />
-      <GPWorkshopTypes bgClass="bg-white" />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
-      <GPFAQ className="bg-slate-50" />
+      <GPVisualHighlight bgClass="bg-slate-50" />
+      <GPRestrictedExit bgClass="bg-white" />
+      <GPWorkshopTypes bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
+      <GPFAQ className="bg-white" />
       <GPFinalCTA />
     </PageLayout>
   );

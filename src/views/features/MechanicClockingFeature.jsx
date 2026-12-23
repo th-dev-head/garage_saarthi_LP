@@ -7,6 +7,7 @@ import MCCoreCapabilities from "../../components/features/mechanic-clocking/MCCo
 import MCWorkflow from "../../components/features/mechanic-clocking/MCWorkflow";
 import MCInteractiveDemo from "../../components/features/mechanic-clocking/MCInteractiveDemo";
 import MCWorkshopTypes from "../../components/features/mechanic-clocking/MCWorkshopTypes";
+import MCVisualHighlight from "../../components/features/mechanic-clocking/MCVisualHighlight";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import MCFAQ from "../../components/features/mechanic-clocking/MCFAQ";
@@ -22,9 +23,10 @@ export default function MechanicClockingFeature() {
       <MCWorkflow />
       <MCInteractiveDemo />
       <MCWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-white" />
-      <TestimonialsGrid bgClass="bg-slate-50" />
-      <MCFAQ />
+      <MCVisualHighlight bgClass="bg-white" />
+      <CloudAccessCommon bgClass="bg-slate-50" />
+      <TestimonialsGrid bgClass="bg-white" />
+      <MCFAQ className="bg-slate-50" />
       <MCFinalCTA />
     </PageLayout>
   );

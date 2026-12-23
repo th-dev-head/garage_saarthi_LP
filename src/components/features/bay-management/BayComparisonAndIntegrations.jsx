@@ -73,10 +73,10 @@ export default function BayComparisonAndIntegrations() {
           <div className="overflow-x-auto bg-white rounded-2xl border border-slate-200/80 shadow-sm">
             <table className="w-full text-left border-collapse">
               <thead>
-                <tr className="bg-slate-900 text-white text-xs md:text-sm">
+                <tr className="bg-slate-50 text-slate-900 border-b border-slate-200 text-xs md:text-sm">
                   <th className="p-4 font-bold">Workshop Operation</th>
-                  <th className="p-4 font-bold text-slate-300">Manual Whiteboard / Registers</th>
-                  <th className="p-4 font-bold text-orange-400">GarageSaarthi Bay Manager</th>
+                  <th className="p-4 font-bold text-slate-500">Manual Whiteboard / Registers</th>
+                  <th className="p-4 font-bold text-[#B02E0C]">GarageSaarthi Bay Manager</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-200 text-xs md:text-sm">

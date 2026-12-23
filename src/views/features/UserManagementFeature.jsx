@@ -9,6 +9,7 @@ import UMStaffDetails from "../../components/features/user-management/UMStaffDet
 import UMAnnouncements from "../../components/features/user-management/UMAnnouncements";
 import UMWorkflow from "../../components/features/user-management/UMWorkflow";
 import UMWorkshopTypes from "../../components/features/user-management/UMWorkshopTypes";
+import UMVisualHighlight from "../../components/features/user-management/UMVisualHighlight";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
 import TestimonialsGrid from "../../components/common/TestimonialsGrid";
 import UMFAQ from "../../components/features/user-management/UMFAQ";
@@ -25,9 +26,10 @@ export default function UserManagementFeature() {
       <UMAnnouncements />
       <UMWorkflow />
       <UMWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-slate-50" />
-      <TestimonialsGrid bgClass="bg-white" />
-      <UMFAQ className="bg-slate-50" />
+      <UMVisualHighlight bgClass="bg-slate-50" />
+      <CloudAccessCommon bgClass="bg-white" />
+      <TestimonialsGrid bgClass="bg-slate-50" />
+      <UMFAQ className="bg-white" />
       <UMFinalCTA />
     </PageLayout>
   );

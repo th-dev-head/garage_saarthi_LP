@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { FaPlayCircle, FaPlay, FaArrowRight } from "react-icons/fa";
+import { useVisitorCountry } from "@/src/hooks/useVisitorCountry";
 
 export default function VideoEmbedSection({
   videos = [],
@@ -12,6 +13,9 @@ export default function VideoEmbedSection({
   bgClass = "bg-slate-50",
   showTabs = false,
 }) {
+  const visitor = useVisitorCountry();
+  const isIndia = visitor.code === "IN";
+
   const [activeIndex, setActiveIndex] = useState(0);
   const [lang, setLang] = useState("en");
   const [isPlaying, setIsPlaying] = useState(false);
@@ -19,7 +23,16 @@ export default function VideoEmbedSection({
   const activeVideo = videos[activeIndex] || videos[0];
   if (!activeVideo) return null;
 
-  const currentMedia = activeVideo[lang] || activeVideo.en;
+  const effectiveLang = isIndia ? lang : "en";
+  const currentMedia = activeVideo[effectiveLang] || activeVideo.en;
+  const showTopicTabs = showTabs && videos.length > 1;
+
+  const rawSubheading = subheading || activeVideo.summary;
+  const displaySubheading = isIndia
+    ? rawSubheading
+    : rawSubheading
+        ?.replace(/\s*[—-]\s*available in English and Hindi\.?/i, ".")
+        .replace(/\s+in English (?:or|and) Hindi(?=\.|,|\s|$)/i, "");
 
   const handleTabChange = (index) => {
     setActiveIndex(index);
@@ -45,62 +58,66 @@ export default function VideoEmbedSection({
             {heading || activeVideo.heading}
           </h2>
           <p className="mt-2 text-sm sm:text-base text-[#6B7280]">
-            {subheading || activeVideo.summary}
+            {displaySubheading}
           </p>
         </div>
 
-        {/* Optional topic tabs + English / Hindi toggle */}
-        <div className="mb-5 flex flex-wrap items-center justify-center gap-3">
-          {showTabs && videos.length > 1 && (
-            <div
-              className="inline-flex flex-wrap items-center justify-center gap-1 rounded-full border border-slate-200 bg-slate-100 p-1"
-              role="tablist"
-              aria-label="Choose video tutorial"
-            >
-              {videos.map((item, idx) => (
-                <button
-                  key={item.slug}
-                  type="button"
-                  role="tab"
-                  aria-selected={activeIndex === idx}
-                  onClick={() => handleTabChange(idx)}
-                  className={`rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
-                    activeIndex === idx
-                      ? "bg-[#B02E0C] text-white shadow-xs"
-                      : "text-slate-600 hover:text-slate-900"
-                  }`}
-                >
-                  {idx + 1}. {item.topic}
-                </button>
-              ))}
-            </div>
-          )}
-
-          <div
-            className="inline-flex items-center bg-slate-100 p-1 rounded-full border border-slate-200"
-            role="group"
-            aria-label="Select video language"
-          >
-            {[
-              { code: "en", label: "English" },
-              { code: "hi", label: "हिंदी" },
-            ].map((option) => (
-              <button
-                key={option.code}
-                type="button"
-                aria-pressed={lang === option.code}
-                onClick={() => handleLangChange(option.code)}
-                className={`px-5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
-                  lang === option.code
-                    ? "bg-[#B02E0C] text-white shadow-xs"
-                    : "text-slate-600 hover:text-slate-900"
-                }`}
+        {/* Optional topic tabs + English / Hindi toggle (India only) */}
+        {(showTopicTabs || isIndia) && (
+          <div className="mb-5 flex flex-wrap items-center justify-center gap-3">
+            {showTopicTabs && (
+              <div
+                className="inline-flex flex-wrap items-center justify-center gap-1 rounded-full border border-slate-200 bg-slate-100 p-1"
+                role="tablist"
+                aria-label="Choose video tutorial"
               >
-                {option.label}
-              </button>
-            ))}
+                {videos.map((item, idx) => (
+                  <button
+                    key={item.slug}
+                    type="button"
+                    role="tab"
+                    aria-selected={activeIndex === idx}
+                    onClick={() => handleTabChange(idx)}
+                    className={`rounded-full px-4 py-1.5 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                      activeIndex === idx
+                        ? "bg-[#B02E0C] text-white shadow-xs"
+                        : "text-slate-600 hover:text-slate-900"
+                    }`}
+                  >
+                    {idx + 1}. {item.topic}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {isIndia && (
+              <div
+                className="inline-flex items-center bg-slate-100 p-1 rounded-full border border-slate-200"
+                role="group"
+                aria-label="Select video language"
+              >
+                {[
+                  { code: "en", label: "English" },
+                  { code: "hi", label: "हिंदी" },
+                ].map((option) => (
+                  <button
+                    key={option.code}
+                    type="button"
+                    aria-pressed={effectiveLang === option.code}
+                    onClick={() => handleLangChange(option.code)}
+                    className={`px-5 py-1.5 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                      effectiveLang === option.code
+                        ? "bg-[#B02E0C] text-white shadow-xs"
+                        : "text-slate-600 hover:text-slate-900"
+                    }`}
+                  >
+                    {option.label}
+                  </button>
+                ))}
+              </div>
+            )}
           </div>
-        </div>
+        )}
 
         {/* Lazy click-to-load video player (fast on mobile, no VideoObject schema here) */}
         <div

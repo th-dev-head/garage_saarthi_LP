@@ -6,6 +6,7 @@ import GIDefinition from "../../components/solutions/garage-inventory/GIDefiniti
 import GISpareParts from "../../components/solutions/garage-inventory/GISpareParts";
 import GIStockManagement from "../../components/solutions/garage-inventory/GIStockManagement";
 import GIGodownManagement from "../../components/solutions/garage-inventory/GIGodownManagement";
+import GIVisualHighlight from "../../components/solutions/garage-inventory/GIVisualHighlight";
 import GIAutomotiveParts from "../../components/solutions/garage-inventory/GIAutomotiveParts";
 import GIWorkshopTypes from "../../components/solutions/garage-inventory/GIWorkshopTypes";
 import GIConnectedOperations from "../../components/solutions/garage-inventory/GIConnectedOperations";
@@ -27,6 +28,7 @@ export default function GarageInventorySoftware() {
       <GISpareParts />
       <GIStockManagement />
       <GIGodownManagement />
+      <GIVisualHighlight bgClass="bg-white" />
       <GIAutomotiveParts />
       <GIWorkshopTypes />
       <GIConnectedOperations />

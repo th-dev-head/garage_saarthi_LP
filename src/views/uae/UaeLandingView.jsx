@@ -33,33 +33,33 @@ import { trackUaeEvent } from "@/src/utils/pixel";
 const coreCapabilities = [
   {
     icon: FaCar,
-    title: "Customer & Vehicle Records",
-    desc: "Keep owner contacts, registration numbers, odometer readings, and complete past service history searchable in seconds.",
+    title: "Customer, Vehicle & Policy Records",
+    desc: "Store owner contacts, plate numbers, odometer logs, insurance policy details, and complete vehicle service history searchable in seconds.",
   },
   {
     icon: FaClipboardList,
     title: "Digital Job Cards & Inspections",
-    desc: "Log customer complaints, intake inspection notes, photos, and assigned repair work from check-in to job completion.",
+    desc: "Capture complaints, optional inline inspection reports with damage photos, Free Text line items, versioned estimates, and customer approval links.",
   },
   {
     icon: FaFileInvoiceDollar,
-    title: "Estimates & AED Invoicing",
-    desc: "Prepare clear itemized repair quotations and convert approved work into customer invoices in AED.",
+    title: "AED Invoicing, TRN & IBAN PDFs",
+    desc: "Generate clean AED invoices where you can add your TRN, IBAN & SWIFT/BIC bank details, use the Auto Round-Off ON/OFF toggle, and download Bulk ZIP exports.",
   },
   {
     icon: FaCubes,
-    title: "Parts & Inventory Tracking",
-    desc: "Monitor spare parts stock levels, supplier purchases, and parts issued against active job cards.",
+    title: "Multi-Godown Parts & AI Finder",
+    desc: "Track shop and godown stock levels, flexible job card stock fetch modes, optional fast-add fields, 1-click duplicate items, and AI photo part lookup.",
   },
   {
     icon: FaCalendarCheck,
-    title: "Appointments & Follow-Up",
-    desc: "Schedule workshop appointments, track upcoming periodic service dates, and manage customer follow-ups.",
+    title: "Appointments & WhatsApp Updates",
+    desc: "Schedule service appointments, share PDF estimates and bills via WhatsApp, and send automated follow-ups for periodic maintenance.",
   },
   {
     icon: FaUsersCog,
-    title: "Staff, Roles & Reports",
-    desc: "Assign role-based permissions for advisors and technicians, and track daily jobs, expenses, and workshop reports.",
+    title: "Staff Roles, Report Studio & AI",
+    desc: "Control advisor and technician permissions, explore 8 built-in reports with multi-sheet Excel exports, and ask AI Copilot for live KPI charts.",
   },
 ];
 

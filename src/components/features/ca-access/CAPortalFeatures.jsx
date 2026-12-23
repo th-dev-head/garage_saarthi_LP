@@ -60,36 +60,36 @@ export default function CAPortalFeatures() {
         </div>
 
         {/* Right Side Visual CA Portal Permissions Card Mockup */}
-        <div className="bg-slate-900 rounded-xl p-6 shadow-xl border border-slate-800 text-white space-y-4 max-w-md mx-auto w-full">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="bg-white rounded-2xl p-6 shadow-md border border-slate-200 text-slate-900 space-y-4 max-w-md mx-auto w-full">
+          <div className="flex items-center justify-between pb-3 border-b border-slate-200">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 flex items-center justify-center font-bold text-xs">
                 CA
               </div>
               <div>
-                <h4 className="text-xs font-bold text-white">Accountant Role & Permissions</h4>
-                <p className="text-[10px] text-slate-400">CA Portal • Read-Only Active</p>
+                <h4 className="text-xs font-bold text-slate-900">Accountant Role & Permissions</h4>
+                <p className="text-[10px] text-slate-500">CA Portal • Read-Only Active</p>
               </div>
             </div>
-            <span className="text-[10px] text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded font-semibold">Verified</span>
+            <span className="text-[10px] text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full font-semibold">Verified</span>
           </div>
 
-          <div className="bg-slate-800/90 rounded-2xl p-4 space-y-3 text-xs border border-slate-700/60 font-sans">
-            <div className="flex justify-between items-center pb-2 border-b border-slate-700">
-              <span className="text-slate-300">Sales & Revenue Ledger</span>
-              <span className="font-bold text-emerald-400">View & Export</span>
+          <div className="bg-slate-50 rounded-xl p-4 space-y-3 text-xs border border-slate-200/80 font-sans">
+            <div className="flex justify-between items-center pb-2 border-b border-slate-200">
+              <span className="text-slate-600">Sales & Revenue Ledger</span>
+              <span className="font-bold text-emerald-700">View & Export</span>
             </div>
-            <div className="flex justify-between items-center pb-2 border-b border-slate-700">
-              <span className="text-slate-300">GSTR-1 & 3B Spreadsheets</span>
-              <span className="font-bold text-emerald-400">View & Export</span>
+            <div className="flex justify-between items-center pb-2 border-b border-slate-200">
+              <span className="text-slate-600">GSTR-1 & 3B Spreadsheets</span>
+              <span className="font-bold text-emerald-700">View & Export</span>
             </div>
-            <div className="flex justify-between items-center pb-2 border-b border-slate-700">
-              <span className="text-slate-300">Vendor Purchase Bills</span>
-              <span className="font-bold text-emerald-400">View & Export</span>
+            <div className="flex justify-between items-center pb-2 border-b border-slate-200">
+              <span className="text-slate-600">Vendor Purchase Bills</span>
+              <span className="font-bold text-emerald-700">View & Export</span>
             </div>
             <div className="flex justify-between items-center pt-1">
-              <span className="text-slate-300">Master Garage Settings</span>
-              <span className="font-bold text-rose-400 text-xs">Restricted (No Access)</span>
+              <span className="text-slate-600">Master Garage Settings</span>
+              <span className="font-bold text-rose-600 text-xs">Restricted (No Access)</span>
             </div>
           </div>
         </div>

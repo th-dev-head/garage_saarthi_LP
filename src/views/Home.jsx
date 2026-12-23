@@ -9,6 +9,7 @@ import { getVideosBySlugs } from "@/src/data/videosData";
 import IndustrialBenefits from "../components/IndustrialBenefits";
 import DigitalOperations from "../components/DigitalOperations";
 import SmartDashboard from "../components/SmartDashboard";
+import AiAssistancePromo from "../components/AiAssistancePromo";
 import MultiBranchPromo from "../components/MultiBranchPromo";
 import CustomerRetentionPromo from "../components/CustomerRetentionPromo";
 import StaffManagementPromo from "../components/StaffManagementPromo";
@@ -41,10 +42,11 @@ const Home = ({ showGettingStartedVideos = false }) => {
       ) : (
         <DashboardFeatures />
       )}
-      <DemoVideoSection bgClass={showGettingStartedVideos ? "bg-white" : "bg-slate-50"} />
       <IndustrialBenefits />
       <DigitalOperations />
       <SmartDashboard />
+      <AiAssistancePromo bgClass="bg-slate-50" />
+      <DemoVideoSection bgClass="bg-white" />
       <MultiBranchPromo />
       <CustomerRetentionPromo />
       <StaffManagementPromo />

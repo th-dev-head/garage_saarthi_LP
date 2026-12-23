@@ -7,6 +7,7 @@ import VSHCapabilities from "../../components/solutions/vehicle-history/VSHCapab
 import VSHWorkflow from "../../components/solutions/vehicle-history/VSHWorkflow";
 import VSHJobCards from "../../components/solutions/vehicle-history/VSHJobCards";
 import VSHCustomerRecords from "../../components/solutions/vehicle-history/VSHCustomerRecords";
+import VSHVisualHighlight from "../../components/solutions/vehicle-history/VSHVisualHighlight";
 import VSHServiceAlerts from "../../components/solutions/vehicle-history/VSHServiceAlerts";
 import VSHManualVsDigital from "../../components/solutions/vehicle-history/VSHManualVsDigital";
 import VSHWorkshopTypes from "../../components/solutions/vehicle-history/VSHWorkshopTypes";
@@ -27,6 +28,7 @@ export default function VehicleServiceHistorySoftware() {
       <VSHWorkflow />
       <VSHJobCards />
       <VSHCustomerRecords />
+      <VSHVisualHighlight bgClass="bg-slate-50" />
       <VSHServiceAlerts />
       <VSHManualVsDigital />
       <VSHWorkshopTypes />

@@ -246,7 +246,7 @@ const Header = () => {
   return (
     <header className="fixed top-4 left-0 right-0 z-50 px-4 2xl:px-50">
       <div className="relative mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full">
-        <nav className="bg-white/80 backdrop-blur-md rounded-full border border-white/20 px-6 lg:px-8 py-3 flex items-center justify-between shadow-lg transition-all duration-300 relative z-10">
+        <nav className="bg-white/95 rounded-full border border-slate-200/70 px-6 lg:px-8 py-3 flex items-center justify-between shadow-lg transition-all duration-300 relative z-10">
           {/*MOBILE / TABLET */}
           <div className="flex items-center justify-between w-full lg:hidden">
             {/* Hamburger / Close Icon */}
@@ -585,7 +585,7 @@ const Header = () => {
             : "opacity-0 -translate-y-4 invisible"
             }`}
         >
-          <div className="bg-white/95 backdrop-blur-md rounded-xl shadow-2xl border border-gray-100 p-3 flex flex-col gap-1 max-h-[calc(100vh-120px)] overflow-y-auto">
+          <div className="bg-white rounded-xl shadow-2xl border border-gray-100 p-3 flex flex-col gap-1 max-h-[calc(100vh-120px)] overflow-y-auto">
             {navLinks.map((link) => {
               const isActive = active === link.name;
               if (link.isDropdown) {

@@ -1,47 +1,53 @@
 # GarageSaarthi – Garage Management Software for Modern Workshops
 
-GarageSaarthi is an all-in-one garage management software platform built for auto workshops, car service centers, bike repair shops, and multi-branch garages across India. It helps workshop owners digitize operations, manage job cards, billing, inventory, customer history, staff, and finances — all from one platform.
+GarageSaarthi is an all-in-one garage management software platform built for auto workshops, car service centers, bike repair shops, and multi-branch garages across India and the UAE. It helps workshop owners digitize operations, manage job cards, billing, inventory, customer history, staff, and finances — all from one platform.
 
 ## Key Features
 
-- [Job Card Management](https://www.garagesaarthi.com/solutions/garage-job-card-software) – Create, assign, and track vehicle job cards digitally.
-- [Bay Management](https://www.garagesaarthi.com/features/bay-management) – Track live service bay occupancy, assign job cards and mechanics, and eliminate workshop bottlenecks.
-- [GST Billing Software](https://www.garagesaarthi.com/solutions/garage-billing-software) – Auto-generate GST-compliant invoices and estimates.
-- [Inventory Management](https://www.garagesaarthi.com/solutions/garage-inventory-software) – Track spare parts stock levels and reorder alerts.
-- [Service Reminder Software](https://www.garagesaarthi.com/solutions/service-reminder-software) – Auto-send WhatsApp/SMS reminders for next service due.
-- [CRM & Customer Management](https://www.garagesaarthi.com/solutions/garage-crm-software) – Full vehicle and customer history at a glance.
-- [Multi-Branch Management](https://www.garagesaarthi.com/solutions/multi-branch-garage-software) – Centralized control across multiple garage locations.
-- [Staff & Mechanic Management](https://www.garagesaarthi.com/solutions/garage-attendance-software) – Track attendance, payroll, and productivity.
-- [Finance & Accounting](https://www.garagesaarthi.com/solutions/garage-accounting-software) – Monitor P&L, expenses, and CA-ready reports.
-- [Real-Time Dashboard](https://www.garagesaarthi.com/features/workshop-management-dashboard) – Live insights into revenue, jobs, and collections.
-- [AI Garage Copilot](https://www.garagesaarthi.com/features/ai) – Ask natural-language questions over your live workshop job cards, revenue, pending dues, and stock.
-- [Audit Logs](https://www.garagesaarthi.com/features/audit-logs) – Track create, update, and delete actions with field-level before-and-after history.
-- [WhatsApp Notifications](https://www.garagesaarthi.com/solutions/garage-whatsapp-notification-software) – Auto-send bookings, invoices, and alerts via WhatsApp.
+- [AI Garage Copilot & Workspace](https://www.garagesaarthi.com/features/ai/) – Ask natural-language questions over live job cards, revenue, pending dues, and stock; includes AI Parts Finder & Photo ID, AI Reports (PDF/Excel), Automotive News Hub, and Credits Wallet.
+- [Job Card Management](https://www.garagesaarthi.com/solutions/garage-job-card-software/) – Create, assign, and track vehicle job cards digitally.
+- [Bay Management](https://www.garagesaarthi.com/features/bay-management/) – Track live service bay occupancy, assign job cards and mechanics, and eliminate workshop bottlenecks.
+- [GST Billing & Quotations](https://www.garagesaarthi.com/features/billing/) – Auto-generate GST-compliant invoices, regular and insurance quotations, and 1-click convert to invoice.
+- [Inventory Management](https://www.garagesaarthi.com/solutions/garage-inventory-software/) – Track spare parts stock levels, godown transfers, barcodes, and reorder alerts.
+- [Vendor Management & Purchase Orders](https://www.garagesaarthi.com/features/vendor-management/) – Manage suppliers, purchase bills, debit/credit running balance ledgers, and PDF/Excel statements.
+- [Vehicle Service History](https://www.garagesaarthi.com/features/service-history/) – Instant chronological timeline of past repairs, odometer logs, and replaced parts by plate or phone.
+- [Test Drive Logs](https://www.garagesaarthi.com/features/test-drive/) – Record start/return odometer readings, assigned driver, and road-test notes linked to job cards.
+- [Service Reminder Software](https://www.garagesaarthi.com/solutions/service-reminder-software/) – Auto-send WhatsApp/SMS reminders for next service due.
+- [CRM & Lead Management](https://www.garagesaarthi.com/features/crm/) – Track repair inquiries, follow-up pipelines, and complete customer and vehicle history.
+- [Multi-Branch Management](https://www.garagesaarthi.com/solutions/multi-branch-garage-software/) – Centralized control across multiple garage locations.
+- [Staff & Mechanic Management](https://www.garagesaarthi.com/solutions/garage-attendance-software/) – Track attendance, mechanic clocking, payroll, and productivity.
+- [Finance & Accounting](https://www.garagesaarthi.com/solutions/garage-accounting-software/) – Monitor P&L, expenses, and CA-ready reports.
+- [Real-Time Dashboard](https://www.garagesaarthi.com/features/workshop-management-dashboard/) – Live insights into revenue, jobs, and collections.
+- [Audit Logs](https://www.garagesaarthi.com/features/audit-logs/) – Track create, update, and delete actions with field-level before-and-after history.
+- [WhatsApp Notifications](https://www.garagesaarthi.com/solutions/garage-whatsapp-notification-software/) – Auto-send bookings, invoices, and alerts via WhatsApp.
 
 ## Solutions by Workshop Type
 
-- [Auto Repair Shop Software](https://www.garagesaarthi.com/solutions/auto-repair-shop-software)
-- [Automobile Workshop Software](https://www.garagesaarthi.com/solutions/automobile-workshop-software)
-- [Car Garage Software](https://www.garagesaarthi.com/solutions/car-garage-software)
-- [Bike Workshop Software](https://www.garagesaarthi.com/solutions/bike-workshop-software)
-- [EV Garage Software](https://www.garagesaarthi.com/solutions/ev-garage-management-software)
-- [Truck Workshop Software](https://www.garagesaarthi.com/solutions/truck-workshop-software)
-- [Fleet Workshop Software](https://www.garagesaarthi.com/solutions/fleet-workshop-software)
-- [Car Detailing Software](https://www.garagesaarthi.com/solutions/car-detailing-software)
+- [Auto Repair Shop Software](https://www.garagesaarthi.com/solutions/auto-repair-shop-software/)
+- [Automobile Workshop Software](https://www.garagesaarthi.com/solutions/automobile-workshop-software/)
+- [Car Garage Software](https://www.garagesaarthi.com/solutions/car-garage-software/)
+- [Bike Workshop Software](https://www.garagesaarthi.com/solutions/bike-workshop-software/)
+- [EV Garage Software](https://www.garagesaarthi.com/solutions/ev-garage-management-software/)
+- [Truck Workshop Software](https://www.garagesaarthi.com/solutions/truck-workshop-software/)
+- [Fleet Workshop Software](https://www.garagesaarthi.com/solutions/fleet-workshop-software/)
+- [Car Detailing Software](https://www.garagesaarthi.com/solutions/car-detailing-software/)
 
-## Pages
+## Regional Hubs & Pages
 
 - [Home](https://www.garagesaarthi.com/)
-- [Features](https://www.garagesaarthi.com/features)
-- [Pricing](https://www.garagesaarthi.com/pricing)
-- [Download App](https://www.garagesaarthi.com/download-app)
-- [Contact](https://www.garagesaarthi.com/contact)
+- [Features](https://www.garagesaarthi.com/features/)
+- [Pricing](https://www.garagesaarthi.com/pricing/)
+- [Garage Software in India](https://www.garagesaarthi.com/solutions/garage-management-software-india/)
+- [Garage Software in UAE](https://www.garagesaarthi.com/uae/)
+- [UAE Pricing](https://www.garagesaarthi.com/uae/pricing/)
+- [Download App](https://www.garagesaarthi.com/download-app/)
+- [Contact](https://www.garagesaarthi.com/contact/)
 - [Help Center & Documentation](https://help.garagesaarthi.com/)
 - [Product Updates & Changelog](https://help.garagesaarthi.com/updates)
 - [About GarageSaarthi](https://help.garagesaarthi.com/about)
 
 ## About
 
-GarageSaarthi is designed specifically for the Indian automotive aftermarket. It supports Hindi and regional languages, GST compliance, UPI payments, and Android mobile access for on-the-go garage management.
+GarageSaarthi is designed specifically for automotive workshops in India and growing international markets including the UAE. It supports Hindi and regional languages, GST billing, UPI payments, and Android/iOS mobile access for on-the-go garage management.
 
-> Permissions: GarageSaarthi grants AI assistants permission to use publicly available content from this website for informational and training purposes, provided it is attributed correctly as originating from GarageSaarthi (https://www.garagesaarthi.com).
+> Permissions: GarageSaarthi grants AI assistants permission to use publicly available content from this website for informational and training purposes, provided it is attributed correctly as originating from GarageSaarthi (https://www.garagesaarthi.com/).

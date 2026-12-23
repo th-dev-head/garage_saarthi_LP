@@ -76,40 +76,44 @@ const DEFAULT_COUNTRY = {
   name: "India",
   shortName: "India",
   inText: "in India",
-  possessive: "India's"
+  possessive: "India's",
+  source: "default"
 };
 
 export function useVisitorCountry() {
   const [visitor, setVisitor] = useState(DEFAULT_COUNTRY);
 
   useEffect(() => {
+    let hasIpCache = false;
     try {
       const cached = sessionStorage.getItem("gs_visitor_country");
       if (cached) {
         const parsed = JSON.parse(cached);
-        if (parsed && parsed.name) {
+        if (parsed && parsed.name && parsed.source === "ip") {
+          hasIpCache = true;
           setVisitor(parsed);
-          return;
         }
       }
     } catch (e) {
     }
 
     let detected = null;
-    try {
-      const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-      if (tz && TIMEZONE_COUNTRY_MAP[tz]) {
-        const item = TIMEZONE_COUNTRY_MAP[tz];
-        detected = {
-          code: item.code,
-          name: item.name,
-          shortName: item.shortName,
-          inText: `in ${item.shortName}`,
-          possessive: `${item.shortName}'s`
-        };
-        setVisitor(detected);
+    if (!hasIpCache) {
+      try {
+        const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        if (tz && TIMEZONE_COUNTRY_MAP[tz]) {
+          const item = TIMEZONE_COUNTRY_MAP[tz];
+          detected = {
+            code: item.code,
+            name: item.name,
+            shortName: item.shortName,
+            inText: `in ${item.shortName}`,
+            possessive: `${item.shortName}'s`
+          };
+          setVisitor(detected);
+        }
+      } catch (e) {
       }
-    } catch (e) {
     }
 
     const controller = new AbortController();
@@ -138,7 +142,8 @@ export function useVisitorCountry() {
             name: fullName,
             shortName,
             inText: `in ${shortName}`,
-            possessive: `${shortName}'s`
+            possessive: `${shortName}'s`,
+            source: "ip"
           };
 
           setVisitor(finalData);
@@ -148,11 +153,6 @@ export function useVisitorCountry() {
         }
       })
       .catch(() => {
-        if (detected) {
-          try {
-            sessionStorage.setItem("gs_visitor_country", JSON.stringify(detected));
-          } catch (e) {}
-        }
       });
 
     return () => {

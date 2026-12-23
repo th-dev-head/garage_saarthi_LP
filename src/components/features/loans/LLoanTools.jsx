@@ -60,38 +60,38 @@ export default function LLoanTools() {
         </div>
 
         {/* Right Side Visual Loan Schedule Card Mockup */}
-        <div className="bg-slate-900 rounded-xl p-6 shadow-xl border border-slate-800 text-white space-y-4 max-w-md mx-auto w-full">
-          <div className="flex items-center justify-between pb-3 border-b border-slate-800">
+        <div className="bg-white rounded-2xl p-6 shadow-md border border-slate-200 text-slate-900 space-y-4 max-w-md mx-auto w-full">
+          <div className="flex items-center justify-between pb-3 border-b border-slate-200">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-full bg-amber-50 text-amber-700 border border-amber-200 flex items-center justify-center font-bold text-xs">
                 EMI
               </div>
               <div>
-                <h4 className="text-xs font-bold text-white">Active Loan Tracker</h4>
-                <p className="text-[10px] text-slate-400">August 2026 Installments</p>
+                <h4 className="text-xs font-bold text-slate-900">Active Loan Tracker</h4>
+                <p className="text-[10px] text-slate-500">August 2026 Installments</p>
               </div>
             </div>
-            <span className="text-[10px] text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded font-semibold">2 Active Loans</span>
+            <span className="text-[10px] text-amber-700 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded-full font-semibold">2 Active Loans</span>
           </div>
 
-          <div className="bg-slate-800/90 rounded-2xl p-4 space-y-3 text-xs border border-slate-700/60 font-sans">
-            <div className="flex justify-between items-center pb-2 border-b border-slate-700">
+          <div className="bg-slate-50 rounded-xl p-4 space-y-3 text-xs border border-slate-200/80 font-sans">
+            <div className="flex justify-between items-center pb-2 border-b border-slate-200">
               <div>
-                <p className="font-bold text-white">Hydraulic Lift Equipment Loan</p>
-                <p className="text-[10px] text-slate-400">Due: 5th Aug • HDFC Bank</p>
+                <p className="font-bold text-slate-900">Hydraulic Lift Equipment Loan</p>
+                <p className="text-[10px] text-slate-500">Due: 5th Aug • HDFC Bank</p>
               </div>
-              <span className="font-bold text-amber-400">₹14,200/mo</span>
+              <span className="font-bold text-amber-700">₹14,200/mo</span>
             </div>
-            <div className="flex justify-between items-center pb-2 border-b border-slate-700">
+            <div className="flex justify-between items-center pb-2 border-b border-slate-200">
               <div>
-                <p className="font-bold text-white">Workshop Expansion Loan</p>
-                <p className="text-[10px] text-slate-400">Due: 10th Aug • ICICI Bank</p>
+                <p className="font-bold text-slate-900">Workshop Expansion Loan</p>
+                <p className="text-[10px] text-slate-500">Due: 10th Aug • ICICI Bank</p>
               </div>
-              <span className="font-bold text-amber-400">₹22,500/mo</span>
+              <span className="font-bold text-amber-700">₹22,500/mo</span>
             </div>
             <div className="flex justify-between items-center pt-1">
-              <span className="font-bold text-white">Total Monthly EMI Liability</span>
-              <span className="font-bold text-emerald-400 text-sm">₹36,700.00</span>
+              <span className="font-bold text-slate-900">Total Monthly EMI Liability</span>
+              <span className="font-bold text-emerald-700 text-sm">₹36,700.00</span>
             </div>
           </div>
         </div>

@@ -10,6 +10,7 @@ import GJCMechanicClocking from "../../components/solutions/garage-job-cards/GJC
 import GJCBusinessType from "../../components/solutions/garage-job-cards/GJCBusinessType";
 import GJCCustomerVehicle from "../../components/solutions/garage-job-cards/GJCCustomerVehicle";
 import GJCInventoryBilling from "../../components/solutions/garage-job-cards/GJCInventoryBilling";
+import GJCVisualHighlight from "../../components/solutions/garage-job-cards/GJCVisualHighlight";
 import GJCCloudAccess from "../../components/solutions/garage-job-cards/GJCCloudAccess";
 import GJCBenefits from "../../components/solutions/garage-job-cards/GJCBenefits";
 import GJCProductContext from "../../components/solutions/garage-job-cards/GJCProductContext";
@@ -31,13 +32,14 @@ export default function GarageJobCards() {
       <GJCBusinessType />
       <GJCCustomerVehicle />
       <GJCInventoryBilling />
-      <GJCCloudAccess bgClass="bg-white" />
-      <GJCBenefits bgClass="bg-slate-50" />
-      <GJCProductContext bgClass="bg-white" />
-      <GJCAdvanceOperations bgClass="bg-slate-50" />
-      <GJCCustomerProof bgClass="bg-white" />
-      <GJCFreeTrial bgClass="bg-slate-50" />
-      <GJCFAQ className="bg-white" />
+      <GJCVisualHighlight bgClass="bg-white" />
+      <GJCCloudAccess bgClass="bg-slate-50" />
+      <GJCBenefits bgClass="bg-white" />
+      <GJCProductContext bgClass="bg-slate-50" />
+      <GJCAdvanceOperations bgClass="bg-white" />
+      <GJCCustomerProof bgClass="bg-slate-50" />
+      <GJCFreeTrial bgClass="bg-white" />
+      <GJCFAQ className="bg-slate-50" />
       <GCFinalCTA />
     </PageLayout>
   );

@@ -7,6 +7,7 @@ import GBProductDefinition from "../../components/solutions/garage-billing/GBPro
 import GBFeatures from "../../components/solutions/garage-billing/GBFeatures";
 import GBWorkflow from "../../components/solutions/garage-billing/GBWorkflow";
 import GBGSTBilling from "../../components/solutions/garage-billing/GBGSTBilling";
+import GBVisualHighlight from "../../components/solutions/garage-billing/GBVisualHighlight";
 import GBBusinessType from "../../components/solutions/garage-billing/GBBusinessType";
 import GBCloudAccess from "../../components/solutions/garage-billing/GBCloudAccess";
 import GBInventoryConnection from "../../components/solutions/garage-billing/GBInventoryConnection";
@@ -28,6 +29,7 @@ export default function GarageBillingSoftware() {
       <GBFeatures />
       <GBWorkflow />
       <GBGSTBilling />
+      <GBVisualHighlight bgClass="bg-slate-50" />
       <GBBusinessType />
       <GBCloudAccess />
       <GBInventoryConnection />

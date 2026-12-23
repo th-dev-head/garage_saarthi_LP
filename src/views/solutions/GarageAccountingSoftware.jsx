@@ -8,6 +8,7 @@ import GACProblem from "../../components/solutions/garage-accounting/GACProblem"
 import GACExpenseManagement from "../../components/solutions/garage-accounting/GACExpenseManagement";
 import GACBilling from "../../components/solutions/garage-accounting/GACBilling";
 import GACCaAccess from "../../components/solutions/garage-accounting/GACCaAccess";
+import GACVisualHighlight from "../../components/solutions/garage-accounting/GACVisualHighlight";
 import GACConnected from "../../components/solutions/garage-accounting/GACConnected";
 import GACWebMobile from "../../components/solutions/garage-accounting/GACWebMobile";
 import GACMultiBranch from "../../components/solutions/garage-accounting/GACMultiBranch";
@@ -27,6 +28,7 @@ export default function GarageAccountingSoftware() {
       <GACExpenseManagement />
       <GACBilling />
       <GACCaAccess />
+      <GACVisualHighlight bgClass="bg-white" />
       <GACConnected />
       <GACWebMobile />
       <GACMultiBranch />

@@ -55,31 +55,31 @@ export default function SRWhatsAppIntegration() {
         </div>
 
         {/* Right Side WhatsApp Preview Mockup */}
-        <div className="bg-slate-900 rounded-xl p-6 shadow-xl border border-slate-800 text-white space-y-4 max-w-md mx-auto w-full">
-          <div className="flex items-center gap-3 pb-3 border-b border-slate-800">
-            <div className="w-8 h-8 rounded-full bg-emerald-500 flex items-center justify-center font-bold text-xs text-white">
+        <div className="bg-white rounded-2xl p-6 shadow-md border border-slate-200 text-slate-900 space-y-4 max-w-md mx-auto w-full">
+          <div className="flex items-center gap-3 pb-3 border-b border-slate-200">
+            <div className="w-8 h-8 rounded-full bg-emerald-600 flex items-center justify-center font-bold text-xs text-white">
               GS
             </div>
             <div>
-              <h4 className="text-xs font-bold text-white">GarageSaarthi Service Bot</h4>
-              <p className="text-[10px] text-emerald-400">Verified Business Account</p>
+              <h4 className="text-xs font-bold text-slate-900">GarageSaarthi Service Bot</h4>
+              <p className="text-[10px] text-emerald-700 font-medium">Verified Business Account</p>
             </div>
           </div>
 
-          <div className="bg-slate-800/90 rounded-2xl p-4 space-y-2 text-xs border border-slate-700/60 font-sans">
-            <p className="text-slate-200">
+          <div className="bg-emerald-50/70 rounded-xl p-4 space-y-2 text-xs border border-emerald-200/80 font-sans">
+            <p className="text-slate-900">
               🚗 <strong>Dear Suresh Mehta,</strong>
             </p>
-            <p className="text-slate-300 text-[11px] leading-relaxed">
+            <p className="text-slate-700 text-[11px] leading-relaxed">
               Your <strong>Honda City (GJ 05 CD 5678)</strong> is due for its 6-Month Periodic Maintenance Service. Regular oil & filter changes protect your engine performance.
             </p>
-            <div className="bg-slate-900/60 p-2.5 rounded-xl border border-slate-700 text-[10px] space-y-1">
-              <span className="text-amber-400 font-bold block">🎁 Special Offer: 15% OFF Labor Charge</span>
-              <span className="text-slate-400 block">Valid for bookings made this week!</span>
+            <div className="bg-white p-2.5 rounded-xl border border-slate-200 text-[10px] space-y-1">
+              <span className="text-[#B02E0C] font-bold block">🎁 Special Offer: 15% OFF Labor Charge</span>
+              <span className="text-slate-500 block">Valid for bookings made this week!</span>
             </div>
-            <div className="pt-2 flex justify-between items-center text-[10px] text-slate-400">
+            <div className="pt-2 flex justify-between items-center text-[10px] text-slate-500">
               <span>Sent at 10:30 AM</span>
-              <span className="text-emerald-400 flex items-center gap-1 font-semibold">
+              <span className="text-emerald-700 flex items-center gap-1 font-semibold">
                 <FaCheckDouble /> Read
               </span>
             </div>

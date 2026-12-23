@@ -5,6 +5,7 @@ import CRMHero from "../../components/features/crm/CRMHero";
 import CRMDefinition from "../../components/features/crm/CRMDefinition";
 import CRMPaperVsDigital from "../../components/features/crm/CRMPaperVsDigital";
 import CRMCoreCapabilities from "../../components/features/crm/CRMCoreCapabilities";
+import CRMVisualHighlight from "../../components/features/crm/CRMVisualHighlight";
 import CRMWorkflow from "../../components/features/crm/CRMWorkflow";
 import CRMRetention from "../../components/features/crm/CRMRetention";
 import CRMWorkshopTypes from "../../components/features/crm/CRMWorkshopTypes";
@@ -20,12 +21,13 @@ export default function CRMLeadManagementFeature() {
       <CRMDefinition />
       <CRMPaperVsDigital />
       <CRMCoreCapabilities />
-      <CRMWorkflow />
-      <CRMRetention />
-      <CRMWorkshopTypes />
-      <CloudAccessCommon bgClass="bg-white" />
-      <TestimonialsGrid bgClass="bg-slate-50" />
-      <CRMFAQ />
+      <CRMVisualHighlight bgClass="bg-slate-50" />
+      <CRMWorkflow bgClass="bg-white" />
+      <CRMRetention bgClass="bg-slate-50" />
+      <CRMWorkshopTypes bgClass="bg-white" />
+      <CloudAccessCommon bgClass="bg-slate-50" />
+      <TestimonialsGrid bgClass="bg-white" />
+      <CRMFAQ className="bg-slate-50" />
       <CRMFinalCTA />
     </PageLayout>
   );

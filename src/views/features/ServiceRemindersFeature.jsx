@@ -2,6 +2,7 @@ import PageLayout from "@/src/components/common/PageLayout";
 import React from "react";
 
 import SRHero from "../../components/features/service-reminders/SRHero";
+import SRVisualHighlight from "../../components/features/service-reminders/SRVisualHighlight";
 import SRDefinition from "../../components/features/service-reminders/SRDefinition";
 import SRManualVsDigital from "../../components/features/service-reminders/SRManualVsDigital";
 import SRCoreCapabilities from "../../components/features/service-reminders/SRCoreCapabilities";
@@ -25,6 +26,7 @@ export default function ServiceRemindersFeature() {
       <SRReminderHistory />
       <SRInsurancePUCTracker />
       <SRWhatsAppIntegration />
+      <SRVisualHighlight bgClass="bg-white" />
       <SRWorkflow />
       <SRWorkshopTypes />
       <CloudAccessCommon bgClass="bg-white" />

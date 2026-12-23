@@ -5,6 +5,7 @@ import GRAHero from "../../components/solutions/garage-reports/GRAHero";
 import GRADefinition from "../../components/solutions/garage-reports/GRADefinition";
 import GRAReportsOverview from "../../components/solutions/garage-reports/GRAReportsOverview";
 import GRADashboard from "../../components/solutions/garage-reports/GRADashboard";
+import GRAVisualHighlight from "../../components/solutions/garage-reports/GRAVisualHighlight";
 import GRASalesRevenue from "../../components/solutions/garage-reports/GRASalesRevenue";
 import GRAInventoryReporting from "../../components/solutions/garage-reports/GRAInventoryReporting";
 import GRAServicePerformance from "../../components/solutions/garage-reports/GRAServicePerformance";
@@ -28,6 +29,7 @@ export default function GarageReportsAnalyticsSoftware() {
       <GRADefinition />
       <GRAReportsOverview />
       <GRADashboard />
+      <GRAVisualHighlight bgClass="bg-slate-50" />
       <GRASalesRevenue />
       <GRAInventoryReporting />
       <GRAServicePerformance />
