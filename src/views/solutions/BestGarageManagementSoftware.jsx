@@ -2,6 +2,7 @@ import PageLayout from "@/src/components/common/PageLayout";
 import React from "react";
 
 import BGSHero from "../../components/solutions/best-garage-software/BGSHero";
+import EcosystemMarquee from "@/src/components/common/EcosystemMarquee";
 import BGSAnswer from "../../components/solutions/best-garage-software/BGSAnswer";
 import BGSChecklist from "../../components/solutions/best-garage-software/BGSChecklist";
 import BGSFeatureCoverage from "../../components/solutions/best-garage-software/BGSFeatureCoverage";
@@ -21,6 +22,7 @@ export default function BestGarageManagementSoftware() {
   return (
     <PageLayout>
       <BGSHero />
+      <EcosystemMarquee bgClass="bg-slate-50" />
       <BGSAnswer />
       <BGSChecklist />
       <BGSFeatureCoverage />

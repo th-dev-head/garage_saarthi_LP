@@ -2,6 +2,7 @@
 
 import PageLayout from "@/src/components/common/PageLayout";
 import WorkshopTimeline from "@/src/components/WorkshopTimeline";
+import EcosystemMarquee from "@/src/components/common/EcosystemMarquee";
 import React, { useEffect } from "react";
 import Link from "next/link";
 import { FaArrowRight } from "react-icons/fa";
@@ -166,6 +167,7 @@ const FeaturesPage = () => {
       </section>
 
       <WorkshopTimeline bgClass="bg-slate-50" />
+      <EcosystemMarquee bgClass="bg-white" />
     </PageLayout>
   );
 };

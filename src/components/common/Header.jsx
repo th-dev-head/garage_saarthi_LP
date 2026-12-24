@@ -47,26 +47,28 @@ const Header = () => {
   ];
 
   const solutionsMegaMenu = {
-    "Core Modules": [
+    "Core Operations": [
       { name: "Appointments & Pickup-Drop", href: "/solutions/garage-appointment-software/" },
       { name: "Job Cards", href: "/solutions/garage-job-card-software/" },
       { name: "Bay Management", href: "/solutions/garage-bay-management-software/" },
-      { name: "GST Billing", href: "/solutions/garage-billing-software/" },
-      { name: "CRM", href: "/solutions/garage-crm-software/" },
-      { name: "ERP", href: "/solutions/garage-erp-software/" },
-      { name: "Inventory", href: "/solutions/garage-inventory-software/" },
-      { name: "Service Reminders", href: "/solutions/service-reminder-software/" },
-      { name: "Customer Engagement", href: "/solutions/garage-customer-engagement-software/" },
-      { name: "WhatsApp Automation", href: "/solutions/garage-whatsapp-notification-software/" },
-      { name: "Automation", href: "/solutions/garage-automation-software/" },
-      { name: "Finance", href: "/solutions/garage-finance-management-software/" },
-      { name: "Accounting", href: "/solutions/garage-accounting-software/" },
-      { name: "Payroll", href: "/solutions/garage-payroll-software/" },
-      { name: "Attendance", href: "/solutions/garage-attendance-software/" },
       { name: "Digital Gate Pass", href: "/solutions/garage-gate-pass-software/" },
       { name: "Test Drive", href: "/solutions/garage-test-drive-software/" },
       { name: "Insurance Claims", href: "/solutions/garage-insurance-claim-software/" },
+      { name: "Inventory", href: "/solutions/garage-inventory-software/" },
+      { name: "ERP", href: "/solutions/garage-erp-software/" },
+      { name: "Automation", href: "/solutions/garage-automation-software/" },
       { name: "AI Garage Copilot", href: "/features/ai/" },
+    ],
+    "Billing, CRM & Staff": [
+      { name: "GST Billing", href: "/solutions/garage-billing-software/" },
+      { name: "Finance", href: "/solutions/garage-finance-management-software/" },
+      { name: "Accounting", href: "/solutions/garage-accounting-software/" },
+      { name: "CRM", href: "/solutions/garage-crm-software/" },
+      { name: "Service Reminders", href: "/solutions/service-reminder-software/" },
+      { name: "Customer Engagement", href: "/solutions/garage-customer-engagement-software/" },
+      { name: "WhatsApp Automation", href: "/solutions/garage-whatsapp-notification-software/" },
+      { name: "Payroll", href: "/solutions/garage-payroll-software/" },
+      { name: "Attendance", href: "/solutions/garage-attendance-software/" },
     ],
     "Workshop Solutions": [
       { name: "Workshop Management", href: "/solutions/workshop-management-software/" },
@@ -80,7 +82,7 @@ const Header = () => {
       { name: "Car Detailing", href: "/solutions/car-detailing-software/" },
       { name: "Fleet Workshop", href: "/solutions/fleet-workshop-software/" },
     ],
-    "Buying & Business": [
+    "Business & Apps": [
       { name: "Best Garage Software", href: "/solutions/best-garage-management-software/" },
       { name: "Best Workshop Software", href: "/solutions/best-workshop-management-software/" },
       { name: "Software India (Garage)", href: "/solutions/garage-management-software-india/" },
@@ -89,8 +91,6 @@ const Header = () => {
       { name: "Multi-Branch", href: "/solutions/multi-branch-garage-software/" },
       { name: "Service History", href: "/solutions/vehicle-service-history-software/" },
       { name: "Reports & Analytics", href: "/solutions/garage-reports-analytics-software/" },
-    ],
-    "Apps & Mobile": [
       { name: "Garage App", href: "/solutions/garage-management-app/" },
       { name: "Workshop App", href: "/solutions/workshop-management-app/" },
     ]
