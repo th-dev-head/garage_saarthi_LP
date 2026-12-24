@@ -688,6 +688,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/resources/blogs/garage-labour-rate-vs-parts-margin-india/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/resources/tools/`,
       lastModified,
       changeFrequency: "monthly",

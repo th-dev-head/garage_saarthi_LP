@@ -7,6 +7,7 @@ import TWDefinition from "../../components/solutions/truck-workshop/TWDefinition
 import TWJobCards from "../../components/solutions/truck-workshop/TWJobCards";
 import TWCustomerVehicle from "../../components/solutions/truck-workshop/TWCustomerVehicle";
 import TWInventory from "../../components/solutions/truck-workshop/TWInventory";
+import TWVisualHighlight from "../../components/solutions/truck-workshop/TWVisualHighlight";
 import TWBillingFinance from "../../components/solutions/truck-workshop/TWBillingFinance";
 import TWServiceAlerts from "../../components/solutions/truck-workshop/TWServiceAlerts";
 import TWStaff from "../../components/solutions/truck-workshop/TWStaff";
@@ -28,17 +29,18 @@ export default function TruckWorkshopSoftware() {
       <TWJobCards />
       <TWCustomerVehicle />
       <TWInventory />
-      <TWBillingFinance />
-      <TWServiceAlerts />
-      <TWStaff />
-      <TWDashboardReports />
-      <TWCloudAccess bgClass="bg-slate-50" />
-      <TWBusinessType />
-      <TWComparison />
-      <TWWhyUs bgClass="bg-white" />
-      <TWTestimonials bgClass="bg-slate-50" />
-      <TWPricing bgClass="bg-white" />
-      <TWFAQ className="bg-slate-50" />
+      <TWVisualHighlight bgClass="bg-slate-50" />
+      <TWBillingFinance bgClass="bg-white" />
+      <TWServiceAlerts bgClass="bg-slate-50" />
+      <TWStaff bgClass="bg-white" />
+      <TWDashboardReports bgClass="bg-slate-50" />
+      <TWCloudAccess bgClass="bg-white" />
+      <TWBusinessType bgClass="bg-slate-50" />
+      <TWComparison bgClass="bg-white" />
+      <TWWhyUs bgClass="bg-slate-50" />
+      <TWTestimonials bgClass="bg-white" />
+      <TWPricing bgClass="bg-slate-50" />
+      <TWFAQ className="bg-white" />
       <TWFinalCTA />
     </PageLayout>
   );

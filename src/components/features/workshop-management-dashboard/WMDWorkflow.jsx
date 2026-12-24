@@ -2,7 +2,7 @@ import React from "react";
 import GradientUnderline from "../../common/GradientUnderline";
 import { FaMobileAlt, FaTools, FaFileInvoiceDollar, FaCheckDouble, FaChartPie } from "react-icons/fa";
 
-export default function WMDWorkflow() {
+export default function WMDWorkflow({ bgClass = "bg-white" }) {
   const steps = [
     {
       num: "01",
@@ -37,7 +37,7 @@ export default function WMDWorkflow() {
   ];
 
   return (
-    <section className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-white flex justify-cente">
+    <section className={`py-16 md:py-24 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
         <div className="text-center max-w-4xl mx-auto mb-16">
           <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block mb-3">

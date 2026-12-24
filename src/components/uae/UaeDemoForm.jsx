@@ -6,6 +6,7 @@ import { FaCheckCircle, FaPaperPlane } from "react-icons/fa";
 import { API_URL } from "@/src/config/env";
 import { trackUaeEvent } from "@/src/utils/pixel";
 import GradientUnderline from "../common/GradientUnderline";
+import CustomSelect from "../common/CustomSelect";
 
 const EMIRATES = [
   "Dubai",
@@ -101,34 +102,34 @@ export default function UaeDemoForm({ bgClass = "bg-white" }) {
       className={`py-16 md:py-24 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}
     >
       <div className="mx-auto max-w-full lg:max-w-5xl w-full">
-        <div className="bg-slate-900 text-white rounded-2xl p-6 md:p-10 lg:p-12 border border-slate-800 shadow-xl grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
+        <div className="bg-slate-50 text-slate-900 rounded-2xl p-6 md:p-10 lg:p-12 border border-slate-200/80 shadow-sm grid grid-cols-1 lg:grid-cols-5 gap-8 items-start">
           <div className="lg:col-span-2 space-y-4">
-            <span className="text-xs uppercase tracking-widest bg-orange-600/30 text-orange-400 px-3 py-1 rounded-full border border-orange-500/20 font-semibold inline-block">
+            <span className="text-xs uppercase tracking-widest bg-[#EFE9E7] text-[#B02E0C] px-3 py-1 rounded-full font-bold inline-block">
               Book a Remote Demo
             </span>
-            <h2 className="text-2xl md:text-3xl font-bold leading-tight">
+            <h2 className="text-2xl md:text-3xl font-bold text-[#111827] leading-tight">
               See GarageSaarthi for Your <GradientUnderline>UAE Workshop</GradientUnderline>
             </h2>
-            <p className="text-slate-300 text-sm leading-relaxed">
+            <p className="text-[#6B7280] text-sm leading-relaxed">
               Schedule a 20-minute live video walkthrough tailored to your garage size, bay workflow, and AED billing needs.
             </p>
-            <div className="pt-2 space-y-2 text-xs text-slate-300">
+            <div className="pt-2 space-y-2 text-xs text-slate-700">
               <p className="flex items-center gap-2">
-                <FaCheckCircle className="text-emerald-400 shrink-0" />
+                <FaCheckCircle className="text-emerald-600 shrink-0" />
                 Remote onboarding &amp; support from our team in India
               </p>
               <p className="flex items-center gap-2">
-                <FaCheckCircle className="text-emerald-400 shrink-0" />
+                <FaCheckCircle className="text-emerald-600 shrink-0" />
                 7-day free trial with full workflow setup help
               </p>
               <p className="flex items-center gap-2">
-                <FaCheckCircle className="text-emerald-400 shrink-0" />
+                <FaCheckCircle className="text-emerald-600 shrink-0" />
                 Works on Web, Android, and iOS
               </p>
             </div>
           </div>
 
-          <div className="lg:col-span-3 bg-white text-slate-900 rounded-2xl p-6 md:p-7">
+          <div className="lg:col-span-3 bg-white text-slate-900 rounded-2xl p-6 md:p-7 border border-slate-200/80 shadow-xs">
             {submitted ? (
               <div className="py-10 text-center space-y-3">
                 <FaCheckCircle className="w-10 h-10 text-emerald-600 mx-auto" />
@@ -186,17 +187,11 @@ export default function UaeDemoForm({ bgClass = "bg-white" }) {
                     <label className="block text-xs font-bold text-slate-700 mb-1">
                       Emirate *
                     </label>
-                    <select
+                    <CustomSelect
                       value={emirate}
-                      onChange={(e) => setEmirate(e.target.value)}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-primary"
-                    >
-                      {EMIRATES.map((em) => (
-                        <option key={em} value={em}>
-                          {em}
-                        </option>
-                      ))}
-                    </select>
+                      onChange={setEmirate}
+                      options={EMIRATES}
+                    />
                   </div>
                 </div>
 
@@ -205,33 +200,21 @@ export default function UaeDemoForm({ bgClass = "bg-white" }) {
                     <label className="block text-xs font-bold text-slate-700 mb-1">
                       Workshop Type *
                     </label>
-                    <select
+                    <CustomSelect
                       value={workshopType}
-                      onChange={(e) => setWorkshopType(e.target.value)}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-primary"
-                    >
-                      {WORKSHOP_TYPES.map((wt) => (
-                        <option key={wt} value={wt}>
-                          {wt}
-                        </option>
-                      ))}
-                    </select>
+                      onChange={setWorkshopType}
+                      options={WORKSHOP_TYPES}
+                    />
                   </div>
                   <div>
                     <label className="block text-xs font-bold text-slate-700 mb-1">
                       Preferred Contact Method *
                     </label>
-                    <select
+                    <CustomSelect
                       value={preferredMethod}
-                      onChange={(e) => setPreferredMethod(e.target.value)}
-                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:border-primary"
-                    >
-                      {CONTACT_METHODS.map((cm) => (
-                        <option key={cm} value={cm}>
-                          {cm}
-                        </option>
-                      ))}
-                    </select>
+                      onChange={setPreferredMethod}
+                      options={CONTACT_METHODS}
+                    />
                   </div>
                 </div>
 

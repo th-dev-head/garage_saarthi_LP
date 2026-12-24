@@ -1,6 +1,7 @@
 'use client';
 
 import PageLayout from "@/src/components/common/PageLayout";
+import WorkshopTimeline from "@/src/components/WorkshopTimeline";
 import React, { useEffect } from "react";
 import Link from "next/link";
 import { FaArrowRight } from "react-icons/fa";
@@ -112,7 +113,7 @@ const FeaturesPage = () => {
         </div>
       </section>
       {/* Categories & Features Grid */}
-      <section className="py-16 px-4 lg:px-15 2xl:px-50">
+      <section className="py-16 px-4 lg:px-15 2xl:px-50 bg-white">
         <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full space-y-16">
           {allFeaturesList.map((cat, idx) => (
             <div key={idx} className="space-y-6">
@@ -163,6 +164,8 @@ const FeaturesPage = () => {
           ))}
         </div>
       </section>
+
+      <WorkshopTimeline bgClass="bg-slate-50" />
     </PageLayout>
   );
 };

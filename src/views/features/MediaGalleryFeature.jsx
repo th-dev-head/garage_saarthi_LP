@@ -4,6 +4,7 @@ import MGHero from "../../components/features/media-gallery/MGHero";
 import MGDefinition from "../../components/features/media-gallery/MGDefinition";
 import MGManualVsDigital from "../../components/features/media-gallery/MGManualVsDigital";
 import MGCoreCapabilities from "../../components/features/media-gallery/MGCoreCapabilities";
+import MGVisualHighlight from "../../components/features/media-gallery/MGVisualHighlight";
 import MGWorkflow from "../../components/features/media-gallery/MGWorkflow";
 import MGWorkshopTypes from "../../components/features/media-gallery/MGWorkshopTypes";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
@@ -18,6 +19,7 @@ export default function MediaGalleryFeature() {
       <MGDefinition />
       <MGManualVsDigital />
       <MGCoreCapabilities />
+      <MGVisualHighlight bgClass="bg-slate-50" />
       <MGWorkflow />
       <MGWorkshopTypes />
       <CloudAccessCommon bgClass="bg-slate-50" />

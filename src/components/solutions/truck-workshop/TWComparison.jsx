@@ -44,7 +44,7 @@ const data = [
   },
 ];
 
-export default function TWComparison() {
+export default function TWComparison({ bgClass = "bg-slate-50" }) {
   return (
     <ComparisonTable
       title="Move from Paper Registers to"
@@ -53,6 +53,7 @@ export default function TWComparison() {
       manualHeader="Manual Truck Workshop"
       digitalHeader="With GarageSaarthi"
       comparisons={data}
+      bgClass={bgClass}
       bgClass="bg-slate-50"
     />
   );

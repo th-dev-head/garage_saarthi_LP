@@ -16,9 +16,9 @@ const types = [
   { icon: <FaRing className="w-6 h-6" />, title: "Tyre Shops", link: "/solutions/workshop-management-software/" },
 ];
 
-export default function WMWorkshopTypes() {
+export default function WMWorkshopTypes({ bgClass = "bg-slate-50" }) {
   return (
-    <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
+    <section className={`py-20 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full">
         <div className="text-center mb-12">
           <h2 className="text-2xl md:text-4xl font-bold text-text-dark mb-4">

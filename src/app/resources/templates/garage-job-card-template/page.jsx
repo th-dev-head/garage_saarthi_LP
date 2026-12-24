@@ -39,16 +39,54 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebPage",
+      "@id": `https://www.garagesaarthi.com/resources/templates/${template.slug}/#webpage`,
+      "name": template.seoTitle,
+      "description": template.seoDescription,
+      "url": `https://www.garagesaarthi.com/resources/templates/${template.slug}/`,
+      "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" },
+    },
+    {
       "@type": "DigitalDocument",
       "@id": `https://www.garagesaarthi.com/resources/templates/${template.slug}/#doc`,
       "name": template.title,
       "description": template.description,
-      "fileFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "fileFormat": "text/csv",
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "USD",
+        "priceCurrency": "INR",
       },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `https://www.garagesaarthi.com/resources/templates/${template.slug}/#faq`,
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How should my workshop team use the Job Card Work Order Template?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Print out standard copies or open the Excel/CSV file at vehicle intake. Service advisors record customer details, vehicle plate, odometer, fuel level, complaints, and itemized parts & labour before getting customer sign-off.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Can I customize the job card fields or add my workshop logo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, you can edit the downloaded spreadsheet in Excel or Google Sheets to add your workshop name, logo, tax fields, and terms. GarageSaarthi also lets you generate branded digital job cards with custom fields on web and mobile.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Can I send this job card or estimate directly to car owners on WhatsApp?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With GarageSaarthi, yes! Create a digital job card, attach vehicle condition photos, and share itemized estimates or PDF bills directly on WhatsApp for fast customer approval.",
+          },
+        },
+      ],
     },
     {
       "@type": "BreadcrumbList",

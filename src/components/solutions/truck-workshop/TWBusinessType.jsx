@@ -26,9 +26,9 @@ const businessTypes = [
   },
 ];
 
-export default function TWBusinessType() {
+export default function TWBusinessType({ bgClass = "bg-white" }) {
   return (
-    <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
+    <section className={`py-20 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">

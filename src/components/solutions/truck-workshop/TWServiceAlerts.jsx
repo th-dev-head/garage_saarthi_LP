@@ -23,9 +23,9 @@ const truckRemindersPanelList = [
   { vehicle: "HR-55-XX-1122 (Trailer)", dueText: "Due: Brake Line Inspection", status: "Due Tomorrow", statusStyle: "bg-emerald-100 text-emerald-800" }
 ];
 
-export default function TWServiceAlerts() {
+export default function TWServiceAlerts({ bgClass = "bg-white" }) {
   return (
-    <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
+    <section className={`py-20 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Visual block - Left Column */}

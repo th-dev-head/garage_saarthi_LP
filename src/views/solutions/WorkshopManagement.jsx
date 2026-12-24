@@ -5,6 +5,7 @@ import WMProblem from "../../components/solutions/workshop/WMProblem";
 import WMProductDefinition from "../../components/solutions/workshop/WMProductDefinition";
 import WMWorkflow from "../../components/solutions/workshop/WMWorkflow";
 import WMFeatureGrid from "../../components/solutions/workshop/WMFeatureGrid";
+import WMVisualHighlight from "../../components/solutions/workshop/WMVisualHighlight";
 import WMWorkshopTypes from "../../components/solutions/workshop/WMWorkshopTypes";
 import WMComparison from "../../components/solutions/workshop/WMComparison";
 import WMAutomation from "../../components/solutions/workshop/WMAutomation";
@@ -26,7 +27,8 @@ const WorkshopManagement = () => {
         <WMProductDefinition />
         <WMWorkflow />
         <WMFeatureGrid />
-        <WMWorkshopTypes />
+        <WMVisualHighlight bgClass="bg-slate-50" />
+        <WMWorkshopTypes bgClass="bg-white" />
         <WMComparison />
         <WMAutomation />
         <WMStaff />

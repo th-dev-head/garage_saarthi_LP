@@ -34,7 +34,7 @@ const transformations = [
   },
 ];
 
-export default function GSIDigitalTransformation() {
+export default function GSIDigitalTransformation({ bgClass = "bg-slate-50" }) {
   return (
     <ComparisonTable
       title="Why Indian Garages Are Moving from"
@@ -43,7 +43,7 @@ export default function GSIDigitalTransformation() {
       manualHeader="Manual Paper & Register Workflow"
       digitalHeader="GarageSaarthi Digital System"
       comparisons={transformations}
-      bgClass="bg-slate-50"
+      bgClass={bgClass}
     />
   );
 }
