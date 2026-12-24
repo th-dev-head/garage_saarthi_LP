@@ -6,6 +6,7 @@ import { getVideosBySlugs } from "@/src/data/videosData";
 import WMDDefinition from "../../components/features/workshop-management-dashboard/WMDDefinition";
 import WMDProblem from "../../components/features/workshop-management-dashboard/WMDProblem";
 import WMDCoreCapabilities from "../../components/features/workshop-management-dashboard/WMDCoreCapabilities";
+import WMDVisualHighlight from "../../components/features/workshop-management-dashboard/WMDVisualHighlight";
 import WMDKPIAnalytics from "../../components/features/workshop-management-dashboard/WMDKPIAnalytics";
 import WMDWorkflow from "../../components/features/workshop-management-dashboard/WMDWorkflow";
 import WMDBusinessTypes from "../../components/features/workshop-management-dashboard/WMDBusinessTypes";
@@ -30,8 +31,9 @@ export default function WorkshopManagementDashboardFeature() {
       <WMDDefinition />
       <WMDProblem />
       <WMDCoreCapabilities />
-      <WMDKPIAnalytics />
-      <WMDWorkflow />
+      <WMDVisualHighlight bgClass="bg-slate-50" />
+      <WMDKPIAnalytics bgClass="bg-white" />
+      <WMDWorkflow bgClass="bg-slate-50" />
       <WMDBusinessTypes />
       <CloudAccessCommon bgClass="bg-white" />
       <TestimonialsGrid bgClass="bg-slate-50" />

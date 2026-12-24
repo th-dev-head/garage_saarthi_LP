@@ -6,6 +6,7 @@ import CADefinition from "../../components/features/ca-access/CADefinition";
 import CAManualVsDigital from "../../components/features/ca-access/CAManualVsDigital";
 import CACoreCapabilities from "../../components/features/ca-access/CACoreCapabilities";
 import CAWorkflow from "../../components/features/ca-access/CAWorkflow";
+import CAVisualHighlight from "../../components/features/ca-access/CAVisualHighlight";
 import CAPortalFeatures from "../../components/features/ca-access/CAPortalFeatures";
 import CAWorkshopTypes from "../../components/features/ca-access/CAWorkshopTypes";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
@@ -21,6 +22,7 @@ export default function CAAccessFeature() {
       <CAManualVsDigital />
       <CACoreCapabilities />
       <CAWorkflow />
+      <CAVisualHighlight bgClass="bg-white" />
       <CAPortalFeatures />
       <CAWorkshopTypes />
       <CloudAccessCommon bgClass="bg-white" />

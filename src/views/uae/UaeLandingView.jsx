@@ -25,6 +25,7 @@ import PromoCTA from "@/src/components/common/PromoCTA";
 import PlayStoreBadge from "@/src/components/common/PlayStoreBadge";
 import AppStoreBadge from "@/src/components/common/AppStoreBadge";
 import UaeDemoForm from "@/src/components/uae/UaeDemoForm";
+import UaeVisualHighlight from "@/src/components/uae/UaeVisualHighlight";
 import { UAE_LANDING_FAQS, UAE_MARKET_CONFIG, UAE_PLANS } from "@/src/data/uaePlans";
 import { subscriptionApi } from "@/src/api/subscription";
 import { FRONTEND_URL } from "@/src/config/env";
@@ -265,8 +266,11 @@ export default function UaeLandingView() {
         </div>
       </section>
 
+      {/* 3.5 UAE Visual Showcase */}
+      <UaeVisualHighlight bgClass="bg-white" />
+
       {/* 4. How It Works */}
-      <section className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
+      <section className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
         <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
           <div className="text-center max-w-3xl mx-auto mb-14 space-y-4">
             <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block">
@@ -281,7 +285,7 @@ export default function UaeLandingView() {
             {workflowSteps.map((st, idx) => (
               <div
                 key={idx}
-                className="bg-slate-50 rounded-2xl p-6 border border-slate-200/80 space-y-2.5"
+                className="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-xs space-y-2.5"
               >
                 <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-[#EFE9E7] text-primary font-extrabold text-xs">
                   {st.step}
@@ -295,7 +299,7 @@ export default function UaeLandingView() {
       </section>
 
       {/* 5. AED Pricing Summary */}
-      <section className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
+      <section className="py-16 md:py-24 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
         <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
             <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block">
@@ -523,8 +527,8 @@ export default function UaeLandingView() {
       </section>
 
       {/* 6. UAE Availability & Remote Onboarding */}
-      <section className="py-12 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
-        <div className="mx-auto max-w-full lg:max-w-5xl w-full bg-slate-50 rounded-2xl p-6 md:p-8 border border-slate-200/80 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <section className="py-12 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
+        <div className="mx-auto max-w-full lg:max-w-5xl w-full bg-white rounded-2xl p-6 md:p-8 border border-slate-200/80 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
           <div className="flex items-start gap-4">
             <div className="w-11 h-11 rounded-xl bg-[#EFE9E7] text-primary flex items-center justify-center shrink-0">
               <FaGlobe className="w-5 h-5" />
@@ -548,7 +552,7 @@ export default function UaeLandingView() {
       </section>
 
       {/* 7. Demo Form */}
-      <UaeDemoForm bgClass="bg-slate-50" />
+      <UaeDemoForm bgClass="bg-white" />
 
       {/* 8. Visible UAE FAQs */}
       <AccordionFAQ
@@ -556,7 +560,7 @@ export default function UaeLandingView() {
         titleHighlight="FAQs"
         subtitle="Clear answers about workflows, AED pricing, remote onboarding, and current capabilities for UAE workshops."
         faqs={UAE_LANDING_FAQS}
-        className="bg-white"
+        className="bg-slate-50"
       />
 
       {/* 9. Final CTA */}

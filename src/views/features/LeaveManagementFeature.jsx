@@ -4,6 +4,7 @@ import PageLayout from "@/src/components/common/PageLayout";
 import LMHero from "../../components/features/leave-management/LMHero";
 import LMDefinition from "../../components/features/leave-management/LMDefinition";
 import LMCoreCapabilities from "../../components/features/leave-management/LMCoreCapabilities";
+import LMVisualHighlight from "../../components/features/leave-management/LMVisualHighlight";
 import LMWorkflow from "../../components/features/leave-management/LMWorkflow";
 import LMWorkshopTypes from "../../components/features/leave-management/LMWorkshopTypes";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
@@ -17,6 +18,7 @@ export default function LeaveManagementFeature() {
       <LMHero />
       <LMDefinition />
       <LMCoreCapabilities />
+      <LMVisualHighlight bgClass="bg-slate-50" />
       <LMWorkflow />
       <LMWorkshopTypes />
       <CloudAccessCommon bgClass="bg-white" />

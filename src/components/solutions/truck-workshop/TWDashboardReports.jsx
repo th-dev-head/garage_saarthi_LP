@@ -25,9 +25,9 @@ const realTimeTruckMetrics = [
   { label: "Stock Alerts", val: "3", valClass: "text-red-600" }
 ];
 
-export default function TWDashboardReports() {
+export default function TWDashboardReports({ bgClass = "bg-white" }) {
   return (
-    <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-white flex justify-center">
+    <section className={`py-20 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           {/* Content - Left Column */}

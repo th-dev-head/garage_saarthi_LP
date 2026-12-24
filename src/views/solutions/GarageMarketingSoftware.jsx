@@ -7,6 +7,7 @@ import GMChallenges from "../../components/solutions/garage-marketing/GMChalleng
 import GMOverview from "../../components/solutions/garage-marketing/GMOverview";
 import GMOffers from "../../components/solutions/garage-marketing/GMOffers";
 import GMWhatsApp from "../../components/solutions/garage-marketing/GMWhatsApp";
+import GMVisualHighlight from "../../components/solutions/garage-marketing/GMVisualHighlight";
 import GMFollowUp from "../../components/solutions/garage-marketing/GMFollowUp";
 import GMRetention from "../../components/solutions/garage-marketing/GMRetention";
 import GMServiceReminder from "../../components/solutions/garage-marketing/GMServiceReminder";
@@ -28,6 +29,7 @@ export default function GarageMarketingSoftware() {
       <GMOverview />
       <GMOffers />
       <GMWhatsApp />
+      <GMVisualHighlight bgClass="bg-slate-50" />
       <GMFollowUp />
       <GMRetention />
       <GMServiceReminder />

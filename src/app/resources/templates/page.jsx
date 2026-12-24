@@ -47,6 +47,36 @@ const jsonLd = {
       "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" },
     },
     {
+      "@type": "FAQPage",
+      "@id": "https://www.garagesaarthi.com/resources/templates/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are these workshop templates free to print and use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, 100% free with no watermark or restriction. You can print them for immediate workshop use or download and modify them for your garage needs.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Can I replace these paper checklists with a digital mobile app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! GarageSaarthi provides digital versions of these templates directly inside our mobile Android and iOS app with photo attachment and customer WhatsApp signatures.",
+          },
+        },
+        {
+          "@type": "Question",
+          "name": "Which formats are available for download?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Templates are available in high-resolution printable PDF formats, optimized for standard A4 paper printers.",
+          },
+        },
+      ],
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {

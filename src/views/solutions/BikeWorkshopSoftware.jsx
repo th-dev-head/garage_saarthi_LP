@@ -5,6 +5,7 @@ import React from "react";
 import BWHero from "../../components/solutions/bike-workshop/BWHero";
 import BWDefinition from "../../components/solutions/bike-workshop/BWDefinition";
 import BWJobCards from "../../components/solutions/bike-workshop/BWJobCards";
+import BWVisualHighlight from "../../components/solutions/bike-workshop/BWVisualHighlight";
 import BWCustomerVehicle from "../../components/solutions/bike-workshop/BWCustomerVehicle";
 import BWInventory from "../../components/solutions/bike-workshop/BWInventory";
 import BWBillingFinance from "../../components/solutions/bike-workshop/BWBillingFinance";
@@ -26,11 +27,12 @@ export default function BikeWorkshopSoftware() {
       <BWHero />
       <BWDefinition />
       <BWJobCards />
-      <BWCustomerVehicle />
-      <BWInventory />
-      <BWBillingFinance />
-      <BWServiceAlerts />
-      <BWStaff />
+      <BWVisualHighlight bgClass="bg-slate-50" />
+      <BWCustomerVehicle bgClass="bg-white" />
+      <BWInventory bgClass="bg-slate-50" />
+      <BWBillingFinance bgClass="bg-white" />
+      <BWServiceAlerts bgClass="bg-slate-50" />
+      <BWStaff bgClass="bg-white" />
       <BWDashboardReports />
       <BWCloudAccess />
       <BWBusinessType />

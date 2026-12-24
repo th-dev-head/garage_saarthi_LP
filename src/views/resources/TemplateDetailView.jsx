@@ -9,6 +9,7 @@ import {
   FaCheckCircle,
   FaPrint,
   FaFilePdf,
+  FaFileExcel,
 } from "react-icons/fa";
 import PageLayout from "@/src/components/common/PageLayout";
 import Button from "@/src/components/common/Button";
@@ -17,23 +18,72 @@ import PlayStoreBadge from "@/src/components/common/PlayStoreBadge";
 import AppStoreBadge from "@/src/components/common/AppStoreBadge";
 import AccordionFAQ from "@/src/components/common/AccordionFAQ";
 import PromoCTA from "@/src/components/common/PromoCTA";
+import FeatureVisualShowcase from "@/src/components/common/FeatureVisualShowcase";
+import jobCardImg from "@/src/assets/optimized/job-card/job-card-workflow.webp";
+import inspectionImg from "@/src/assets/optimized/vehicle-inspection/vehicle-inspection-checklist.webp";
 import { FRONTEND_URL } from "@/src/config/env";
 import { trackEvent } from "@/src/utils/pixel";
 
 export default function TemplateDetailView({ template }) {
   const [downloadSuccess, setDownloadSuccess] = useState(false);
+  const [excelSuccess, setExcelSuccess] = useState(false);
 
   if (!template) return null;
+
+  const isJobCard = template.slug === "garage-job-card-template";
 
   const handleDownload = () => {
     trackEvent("template_download", {
       page_path: `/resources/templates/${template.slug}/`,
       template_name: template.title,
+      format: "pdf_print",
     });
     setDownloadSuccess(true);
+    setExcelSuccess(false);
     setTimeout(() => {
       window.print();
     }, 400);
+  };
+
+  const handleExcelDownload = () => {
+    trackEvent("template_download", {
+      page_path: `/resources/templates/${template.slug}/`,
+      template_name: template.title,
+      format: "csv_excel",
+    });
+    const escapeCsv = (val) => `"${String(val).replace(/"/g, '""')}"`;
+    const rows = isJobCard
+      ? [
+          ["Section", "Field", "Value / Entry", "Notes"],
+          ["Workshop Header", "Workshop Name / Date / Job Card No.", "", ""],
+          ["Customer Details", "Customer Name / Mobile / Email / Address", "", ""],
+          ["Vehicle Details", "Make & Model / Registration No. / VIN / Odometer / Fuel Level", "", ""],
+          ["Complaints", "Customer Stated Complaints", "", ""],
+          ["Diagnostics", "Technician Inspection & Diagnostic Findings", "", ""],
+          ["Parts & Labour", "Item / Part Name", "Qty / Hours", "Unit Price", "Tax %", "Line Total"],
+          ["Parts & Labour", "", "", "", "", ""],
+          ["Parts & Labour", "", "", "", "", ""],
+          ["Parts & Labour", "", "", "", "", ""],
+          ["Summary", "Subtotal / Tax / Discount / Grand Total", "", ""],
+          ["Approval", "Customer Signature & Date", "", "Estimate Authorized"],
+          ["Delivery", "Payment Status / Gate Pass No. / Supervisor Sign", "", ""],
+        ]
+      : [
+          ["#", "Checkpoint / Section", "Status (Pass / Attention / Fail)", "Notes / Photo Taken"],
+          ...(template.keyCheckpoints || []).map((cp, i) => [i + 1, cp, "", ""]),
+        ];
+    const csv = rows.map((r) => r.map(escapeCsv).join(",")).join("\n");
+    const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `${template.slug}.csv`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+    setExcelSuccess(true);
+    setDownloadSuccess(false);
   };
 
   const handleTrialClick = () => {
@@ -47,23 +97,41 @@ export default function TemplateDetailView({ template }) {
     window.open(`${FRONTEND_URL}/signup`, "_blank");
   };
 
-  const templateFaqs = [
-    {
-      question: `How should my workshop team use the ${template.shortTitle}?`,
-      answer:
-        "Print out standard copies and attach them to the vehicle clipboard at intake. Service advisors or lead technicians tick off each checkpoint and have the customer sign during key handover.",
-    },
-    {
-      question: "Can I customize the items or add my workshop branding?",
-      answer:
-        "Yes, you can edit or customize the checklist items to include your shop logo and terms. GarageSaarthi also lets you customize your digital inspection checklist on mobile with custom fields.",
-    },
-    {
-      question: "Can this inspection checklist be sent directly to vehicle owners?",
-      answer:
-        "With GarageSaarthi, yes! Our mobile technician app lets mechanics snap photos of worn brakes or body dents and send a digital interactive inspection report directly to the vehicle owner on WhatsApp.",
-    },
-  ];
+  const templateFaqs = isJobCard
+    ? [
+        {
+          question: "How should my workshop team use the Job Card Work Order Template?",
+          answer:
+            "Print out standard copies or open the Excel/CSV file at vehicle intake. Service advisors record customer details, vehicle plate, odometer, fuel level, complaints, and itemized parts & labour before getting customer sign-off.",
+        },
+        {
+          question: "Can I customize the job card fields or add my workshop logo?",
+          answer:
+            "Yes, you can edit the downloaded spreadsheet in Excel or Google Sheets to add your workshop name, logo, tax fields, and terms. GarageSaarthi also lets you generate branded digital job cards with custom fields on web and mobile.",
+        },
+        {
+          question: "Can I send this job card or estimate directly to car owners on WhatsApp?",
+          answer:
+            "With GarageSaarthi, yes! Create a digital job card, attach vehicle condition photos, and share itemized estimates or PDF bills directly on WhatsApp for fast customer approval.",
+        },
+      ]
+    : [
+        {
+          question: `How should my workshop team use the ${template.shortTitle}?`,
+          answer:
+            "Print out standard copies and attach them to the vehicle clipboard at intake. Service advisors or lead technicians tick off each checkpoint and have the customer sign during key handover.",
+        },
+        {
+          question: "Can I customize the items or add my workshop branding?",
+          answer:
+            "Yes, you can edit or customize the checklist items to include your shop logo and terms. GarageSaarthi also lets you customize your digital inspection checklist on mobile with custom fields.",
+        },
+        {
+          question: "Can this inspection checklist be sent directly to vehicle owners?",
+          answer:
+            "With GarageSaarthi, yes! Our mobile technician app lets mechanics snap photos of worn brakes or body dents and send a digital interactive inspection report directly to the vehicle owner on WhatsApp.",
+        },
+      ];
 
   return (
     <PageLayout>
@@ -144,7 +212,14 @@ export default function TemplateDetailView({ template }) {
                 <p className="text-sm font-bold text-slate-900 mt-0.5">{template.format} ({template.fileSize})</p>
               </div>
 
-              <div className="flex items-center gap-3 w-full sm:w-auto">
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 w-full sm:w-auto">
+                <button
+                  type="button"
+                  onClick={handleExcelDownload}
+                  className="w-full sm:w-auto text-xs font-bold py-3 px-5 rounded-full border border-emerald-600 text-emerald-700 bg-white hover:bg-emerald-50 transition-colors cursor-pointer flex items-center justify-center gap-2"
+                >
+                  <FaFileExcel className="w-3.5 h-3.5" /> Download Excel (.csv)
+                </button>
                 <Button
                   variant="hero"
                   onClick={handleDownload}
@@ -159,6 +234,13 @@ export default function TemplateDetailView({ template }) {
               <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-800 flex items-center gap-2">
                 <FaCheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
                 Opening print dialog. You can save as PDF or print directly on any workshop printer!
+              </div>
+            )}
+
+            {excelSuccess && (
+              <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-semibold text-emerald-800 flex items-center gap-2">
+                <FaCheckCircle className="w-4 h-4 text-emerald-600 shrink-0" />
+                Downloaded {template.slug}.csv — opens cleanly in Microsoft Excel and Google Sheets!
               </div>
             )}
 
@@ -206,13 +288,13 @@ export default function TemplateDetailView({ template }) {
             </div>
 
             {/* Contextual Box */}
-            <div className="p-7 rounded-2xl bg-gradient-to-r from-slate-900 via-slate-800 to-orange-950 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 border border-white/10 shadow-md">
+            <div className="p-7 rounded-2xl bg-slate-50 text-slate-900 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5 border border-slate-200 shadow-xs">
               <div>
-                <span className="text-xs font-bold text-orange-400 uppercase tracking-widest bg-orange-600/30 px-3 py-1 rounded-full border border-orange-500/20 inline-block mb-2">
+                <span className="text-xs font-bold text-[#B02E0C] uppercase tracking-widest bg-[#EFE9E7] px-3 py-1 rounded-full inline-block mb-2">
                   Upgrade to Mobile App
                 </span>
-                <h4 className="text-base sm:text-lg font-bold mt-1">Want to run this inspection digitally on WhatsApp?</h4>
-                <p className="text-xs text-slate-300 mt-1 max-w-md">Eliminate paper waste and get instant digital approvals with photos.</p>
+                <h4 className="text-base sm:text-lg font-bold text-slate-900 mt-1">Want to run this format digitally on WhatsApp?</h4>
+                <p className="text-xs text-slate-600 mt-1 max-w-md">Eliminate paper waste and get instant digital approvals with photos.</p>
               </div>
               <Button
                 variant="hero"
@@ -222,13 +304,93 @@ export default function TemplateDetailView({ template }) {
                 Start Free Trial <FaArrowRight className="w-3 h-3 ml-2" />
               </Button>
             </div>
+
+            {/* Connected Workshop Guides & Software */}
+            <div className="pt-8 border-t border-slate-100">
+              <span className="text-xs uppercase tracking-wider text-primary font-bold bg-[#EFE9E7] px-3 py-1 rounded-full inline-block mb-3">
+                Related Tools &amp; Software
+              </span>
+              <h3 className="text-lg font-bold text-slate-900 mb-4">
+                Turn This Template Into a Complete Workshop Workflow
+              </h3>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+                <Link
+                  href="/solutions/garage-job-card-software/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Garage Job Card Software</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/features/job-card-management/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Job Card UI Features</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/features/vehicle-inspection/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Digital Vehicle Inspection</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/resources/blogs/complete-guide-to-workshop-job-cards/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Complete Job Card Guide</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/resources/tools/workshop-labour-rate-calculator/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>Labour Rate Calculator</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+                <Link
+                  href="/resources/templates/"
+                  className="p-3.5 rounded-xl border border-slate-200 bg-slate-50 hover:border-primary/40 hover:bg-[#EFE9E7]/40 transition-colors font-semibold text-slate-800 flex items-center justify-between gap-2"
+                >
+                  <span>All Free Templates</span>
+                  <FaArrowRight className="w-3 h-3 text-primary shrink-0" />
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
+      {/* 2.5 Visual Digital Upgrade */}
+      <FeatureVisualShowcase
+        variant="split-right"
+        bgClass="bg-white"
+        badge="Go Paperless in 2 Minutes"
+        title={isJobCard ? "Upgrade From Paper Job Cards to Digital Tracking" : "Run Photo-Backed Digital Vehicle Inspections"}
+        description={
+          isJobCard
+            ? "Convert this printable job card template into live mobile job cards with photos, optional Free Text line items, bay tracking, and 1-click GST or AED invoicing."
+            : "Replace clipboard checklists with mobile multi-point inspections, timestamped damage photos, and instant WhatsApp customer summaries."
+        }
+        image={isJobCard ? jobCardImg : inspectionImg}
+        alt={
+          isJobCard
+            ? "3D illustration of GarageSaarthi digital job card workflow replacing paper templates"
+            : "3D illustration of digital vehicle inspection checklist with damage markers and photo capture"
+        }
+        highlights={[
+          "Instant WhatsApp estimate & approval sharing",
+          "Timestamped photo proof attached to every job",
+          "Search past service history by plate in 2 seconds",
+        ]}
+        ctaLabel={isJobCard ? "Explore Job Card Software" : "Explore Inspection Feature"}
+        ctaHref={isJobCard ? "/solutions/garage-job-card-software/" : "/features/vehicle-inspection/"}
+      />
+
       {/* 3. FAQ Section */}
       <AccordionFAQ
-        className="bg-white border-t border-slate-100"
+        className="bg-slate-50 border-t border-slate-100"
         title="Frequently Asked"
         titleHighlight="Questions"
         subtitle="Common questions about using this standardized template."
@@ -238,8 +400,8 @@ export default function TemplateDetailView({ template }) {
       {/* 4. Bottom Promo CTA */}
       <PromoCTA
         title="Ready to Put Your Workshop on Autopilot?"
-        subtitle="Join hundreds of verified workshops across India. Automate job cards, spare parts inventory, and WhatsApp estimates effortlessly."
-        bgClass="bg-slate-50"
+        subtitle="Join workshops managing digital job cards, spare parts inventory, and WhatsApp estimates effortlessly."
+        bgClass="bg-white"
       />
     </PageLayout>
   );

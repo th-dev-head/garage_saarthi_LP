@@ -5,6 +5,7 @@ import React from "react";
 import CDHero from "../../components/solutions/car-detailing/CDHero";
 import CDDefinition from "../../components/solutions/car-detailing/CDDefinition";
 import CDOperations from "../../components/solutions/car-detailing/CDOperations";
+import CDVisualHighlight from "../../components/solutions/car-detailing/CDVisualHighlight";
 import CDJobCards from "../../components/solutions/car-detailing/CDJobCards";
 import CDCustomerVehicle from "../../components/solutions/car-detailing/CDCustomerVehicle";
 import CDCRM from "../../components/solutions/car-detailing/CDCRM";
@@ -27,14 +28,15 @@ export default function CarDetailingSoftware() {
       <CDHero />
       <CDDefinition />
       <CDOperations />
-      <CDJobCards />
-      <CDCustomerVehicle />
-      <CDCRM />
-      <CDBillingFinance />
-      <CDInventory />
-      <CDServiceAlerts />
-      <CDStaff />
-      <CDDashboardReports />
+      <CDVisualHighlight bgClass="bg-slate-50" />
+      <CDJobCards bgClass="bg-white" />
+      <CDCustomerVehicle bgClass="bg-slate-50" />
+      <CDCRM bgClass="bg-white" />
+      <CDBillingFinance bgClass="bg-slate-50" />
+      <CDInventory bgClass="bg-white" />
+      <CDServiceAlerts bgClass="bg-slate-50" />
+      <CDStaff bgClass="bg-white" />
+      <CDDashboardReports bgClass="bg-slate-50" />
       <CDMultiBranch />
       <CDCloudAccess />
       <CDWhyUs />

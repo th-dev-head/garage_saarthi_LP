@@ -6,6 +6,7 @@ import LDefinition from "../../components/features/loans/LDefinition";
 import LManualVsDigital from "../../components/features/loans/LManualVsDigital";
 import LCoreCapabilities from "../../components/features/loans/LCoreCapabilities";
 import LWorkflow from "../../components/features/loans/LWorkflow";
+import LVisualHighlight from "../../components/features/loans/LVisualHighlight";
 import LLoanTools from "../../components/features/loans/LLoanTools";
 import LWorkshopTypes from "../../components/features/loans/LWorkshopTypes";
 import CloudAccessCommon from "../../components/common/CloudAccessCommon";
@@ -21,6 +22,7 @@ export default function LoanManagementFeature() {
       <LManualVsDigital />
       <LCoreCapabilities />
       <LWorkflow />
+      <LVisualHighlight bgClass="bg-white" />
       <LLoanTools />
       <LWorkshopTypes />
       <CloudAccessCommon bgClass="bg-white" />

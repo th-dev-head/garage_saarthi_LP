@@ -8,6 +8,7 @@ import GCEReminders from "../../components/solutions/garage-customer-engagement/
 import GCECommunication from "../../components/solutions/garage-customer-engagement/GCECommunication";
 import GCECRM from "../../components/solutions/garage-customer-engagement/GCECRM";
 import GCEOffers from "../../components/solutions/garage-customer-engagement/GCEOffers";
+import GCEVisualHighlight from "../../components/solutions/garage-customer-engagement/GCEVisualHighlight";
 import GCERetention from "../../components/solutions/garage-customer-engagement/GCERetention";
 import GCEExperience from "../../components/solutions/garage-customer-engagement/GCEExperience";
 import GCEFeedback from "../../components/solutions/garage-customer-engagement/GCEFeedback";
@@ -29,6 +30,7 @@ export default function GarageCustomerEngagementSoftware() {
       <GCECommunication />
       <GCECRM />
       <GCEOffers />
+      <GCEVisualHighlight bgClass="bg-slate-50" />
       <GCERetention />
       <GCEExperience />
       <GCEFeedback />

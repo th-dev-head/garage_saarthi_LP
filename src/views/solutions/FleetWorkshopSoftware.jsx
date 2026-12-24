@@ -8,6 +8,7 @@ import FLProduct from "../../components/solutions/fleet-workshop/FLProduct";
 import FLJobCards from "../../components/solutions/fleet-workshop/FLJobCards";
 import FLCustomerVehicle from "../../components/solutions/fleet-workshop/FLCustomerVehicle";
 import FLServiceAlerts from "../../components/solutions/fleet-workshop/FLServiceAlerts";
+import FLVisualHighlight from "../../components/solutions/fleet-workshop/FLVisualHighlight";
 import FLInventory from "../../components/solutions/fleet-workshop/FLInventory";
 import FLStaff from "../../components/solutions/fleet-workshop/FLStaff";
 import FLBillingFinance from "../../components/solutions/fleet-workshop/FLBillingFinance";
@@ -31,9 +32,10 @@ export default function FleetWorkshopSoftware() {
       <FLJobCards />
       <FLCustomerVehicle />
       <FLServiceAlerts />
-      <FLInventory />
-      <FLStaff />
-      <FLBillingFinance />
+      <FLVisualHighlight bgClass="bg-white" />
+      <FLInventory bgClass="bg-slate-50" />
+      <FLStaff bgClass="bg-white" />
+      <FLBillingFinance bgClass="bg-slate-50" />
       <FLDashboardReports />
       <FLMultiBranch />
       <FLFleetTypes />

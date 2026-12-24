@@ -27,9 +27,9 @@ const billingCards = [
   }
 ];
 
-export default function BWBillingFinance() {
+export default function BWBillingFinance({ bgClass = "bg-slate-50" }) {
   return (
-    <section className="py-20 px-4 lg:px-15 2xl:px-50 bg-slate-50 flex justify-center">
+    <section className={`py-20 px-4 lg:px-15 2xl:px-50 ${bgClass} flex justify-center`}>
       <div className="mx-auto max-w-full lg:max-w-6xl 2xl:max-w-full w-full">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
