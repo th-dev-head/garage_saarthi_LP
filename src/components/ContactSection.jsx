@@ -2,8 +2,8 @@
 
 import React, { useState } from "react";
 import { FaTimes, FaArrowRight } from "react-icons/fa";
-import GformBg from "../assets/optimized/GformBg.webp";
-import BookDemoIcon from "../assets/icons/Bookd.webp";
+import GformBg from "../assets/optimized/garagesaarthi-contact-form-bg.webp";
+import BookDemoIcon from "../assets/icons/book-garage-software-demo.webp";
 import Button from "./common/Button";
 import { API_URL } from "@/src/config/env";
 
