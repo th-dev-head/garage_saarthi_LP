@@ -58,30 +58,6 @@ export default function RootLayout({ children }) {
         <link rel="shortcut icon" href="/garagesarthi.png" />
         <link rel="apple-touch-icon" href="/GS.png" />
 
-        {/* Google Tag Manager */}
-        <Script id="gtm-script" strategy="lazyOnload">
-          {`(function (w, d, s, l, i) {
-            w[l] = w[l] || []; w[l].push({
-              'gtm.start':
-                new Date().getTime(), event: 'gtm.js'
-            }); var f = d.getElementsByTagName(s)[0],
-              j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
-                'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
-          })(window, document, 'script', 'dataLayer', 'GTM-PQL6DKG6');`}
-        </Script>
-
-        {/* Google Ads Tag (gtag.js) */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=AW-18303165940"
-          strategy="lazyOnload"
-        />
-        <Script id="google-ads-script" strategy="lazyOnload">
-          {`window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'AW-18303165940');`}
-        </Script>
-
         {/* Meta Pixel Code */}
         <Script id="meta-pixel" strategy="lazyOnload">
           {`!function (f, b, e, v, n, t, s) {
@@ -177,16 +153,6 @@ export default function RootLayout({ children }) {
             src="https://www.facebook.com/tr?id=1485087049745586&ev=PageView&noscript=1"
             alt=""
           />
-        </noscript>
-
-        {/* Google Tag Manager (noscript) */}
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-PQL6DKG6"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          ></iframe>
         </noscript>
 
         {children}

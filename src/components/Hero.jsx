@@ -54,8 +54,14 @@ const Hero = () => {
         <div className="max-w-5xl mx-auto">
           <h1 className="text-white font-extrabold leading-normal mb-6">
             <span className="block text-3xl md:text-5xl mb-2">Garage Management Software</span>
-            <span className="block text-white text-2xl md:text-4xl font-semibold">for Modern Workshops {visitor.inText}</span>
+            <span className="block text-white text-2xl md:text-4xl font-semibold">for Modern Workshops in India</span>
           </h1>
+
+          {visitor.code && visitor.code !== "IN" && (
+            <p className="inline-block text-orange-200 bg-white/10 border border-white/20 rounded-full px-4 py-1 text-xs md:text-sm font-medium -mt-2 mb-6">
+              Also serving workshops {visitor.inText}
+            </p>
+          )}
 
           <p className="text-white/80 text-base md:text-lg max-w-3xl mx-auto mb-10">
             All-in-one garage management platform for modern workshops to simplify digital job cards, billing, counter sales, inventory, CRM, staff, and service alerts.
