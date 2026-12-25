@@ -422,6 +422,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/features/customer-portal/`,
+      lastModified,
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/features/service-history/`,
       lastModified,
       changeFrequency: "monthly",
@@ -689,6 +695,12 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/blogs/garage-labour-rate-vs-parts-margin-india/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/resources/blogs/reduce-car-service-delivery-delay-workshop/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 0.8,
