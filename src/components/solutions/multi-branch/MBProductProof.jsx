@@ -19,9 +19,9 @@ export default function MBProductProof() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            { title: "Branch Switcher selector", desc: "Toggle view between locations centrally.", img: "/images/branch.webp" },
-            { title: "User Permissions configuration", desc: "Define role accesses by location.", img: "/images/permissions.webp" },
-            { title: "Consolidated Branch reports", desc: "Compare sales stats across outlets.", img: "/images/report.webp" }
+            { title: "Branch Switcher selector", desc: "Toggle view between locations centrally.", img: "/images/multi-branch-garage-management.webp" },
+            { title: "User Permissions configuration", desc: "Define role accesses by location.", img: "/images/garage-role-based-permissions.webp" },
+            { title: "Consolidated Branch reports", desc: "Compare sales stats across outlets.", img: "/images/multi-branch-workshop-reports.webp" }
           ].map((item, idx) => (
             <div key={idx} className="bg-white border border-slate-200/50 rounded-xl p-6 shadow-sm flex flex-col justify-between">
               <div className="mb-6 flex items-center justify-center overflow-hidden relative">

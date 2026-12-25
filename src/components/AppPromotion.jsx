@@ -3,8 +3,8 @@
 import { FRONTEND_URL } from "@/src/config/env";
 import React from 'react';
 import { FaArrowRight } from 'react-icons/fa';
-import MockupBg from '../assets/icons/MockupDashboard.webp';
-import AppHand from '../assets/icons/Appdl.webp';
+import MockupBg from '../assets/icons/workshop-dashboard-mockup-bg.webp';
+import AppHand from '../assets/icons/garagesaarthi-mobile-app-preview.webp';
 import Button from './common/Button';
 import PlayStoreBadge from './common/PlayStoreBadge';
 import AppStoreBadge from './common/AppStoreBadge';

@@ -2,8 +2,8 @@
 
 import { useRouter } from 'next/navigation';
 import { FaArrowRight } from "react-icons/fa";
-import DemoImg from '../assets/icons/Demo.webp';
-import MockupBg from '../assets/icons/MockupDashboard.webp';
+import DemoImg from '../assets/icons/garagesaarthi-dashboard-preview.webp';
+import MockupBg from '../assets/icons/workshop-dashboard-mockup-bg.webp';
 import Button from './common/Button';
 
 const SmartDashboard = () => {

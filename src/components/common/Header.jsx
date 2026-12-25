@@ -112,6 +112,7 @@ const Header = () => {
     ],
     "Customer & Vehicle": [
       { name: "Appointments & Pickup-Drop", href: "/features/appointments/" },
+      { name: "Customer Portal (OTP)", href: "/features/customer-portal/" },
       { name: "CRM & Lead Management", href: "/features/crm/" },
       { name: "Customer Management", href: "/features/customers/" },
       { name: "Vehicle Management", href: "/features/vehicles/" },

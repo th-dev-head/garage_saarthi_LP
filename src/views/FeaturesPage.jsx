@@ -70,6 +70,7 @@ const allFeaturesList = [
     category: "CRM & Customer Experience",
     items: [
       { title: "Appointments & Pickup-Drop", description: "Online customer booking calendar, doorstep vehicle pickup & drop with Google Maps driver navigation.", icon: ClockIcon, href: "/features/appointments/" },
+      { title: "Customer Portal", description: "Passwordless OTP login, multi-vehicle Document Vault, nearby garage booking, pickup tracking, and PDF invoices.", icon: PortalIcon, href: "/features/customer-portal/" },
       { title: "CRM & Lead Management", description: "Empower your team with effective lead management tools.", icon: PortalIcon, href: "/features/crm/" },
       { title: "WhatsApp Notifications", description: "Auto-send bookings, service alerts, and invoice links directly to customer WhatsApp.", icon: WhatsAppIcon, href: "/features/automation/" },
       { title: "Occasion Greetings", description: "Auto-send Birthday & Anniversary WhatsApp wishes with custom discount coupons.", icon: GreetingIcon, href: "/features/automation/" },

@@ -5,7 +5,7 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { FaPlay, FaTimes, FaArrowRight } from "react-icons/fa";
 import Button from "./common/Button";
-import HeroBg from "../assets/optimized/GimageBg.webp";
+import HeroBg from "../assets/optimized/garagesaarthi-workshop-hero-bg.webp";
 import { trackEvent } from "../utils/pixel";
 import { useVisitorCountry } from "@/src/hooks/useVisitorCountry";
 

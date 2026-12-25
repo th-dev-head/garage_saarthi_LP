@@ -10,6 +10,7 @@ GarageSaarthi is an all-in-one garage management software platform built for aut
 - [GST Billing & Quotations](https://www.garagesaarthi.com/features/billing/) – Auto-generate GST-compliant invoices, regular and insurance quotations, and 1-click convert to invoice.
 - [Inventory Management](https://www.garagesaarthi.com/solutions/garage-inventory-software/) – Track spare parts stock levels, godown transfers, barcodes, and reorder alerts.
 - [Vendor Management & Purchase Orders](https://www.garagesaarthi.com/features/vendor-management/) – Manage suppliers, purchase bills, debit/credit running balance ledgers, and PDF/Excel statements.
+- [Customer Portal](https://www.garagesaarthi.com/features/customer-portal/) – Self-service vehicle owner portal with OTP login, multi-vehicle Document Vault (RC, Insurance, PUC, Warranty expiry alerts), masked OTP vehicle claim, nearest-first garage discovery, pickup/drop booking, and field-stripped Job Cards & PDF invoices.
 - [Vehicle Service History](https://www.garagesaarthi.com/features/service-history/) – Instant chronological timeline of past repairs, odometer logs, and replaced parts by plate or phone.
 - [Test Drive Logs](https://www.garagesaarthi.com/features/test-drive/) – Record start/return odometer readings, assigned driver, and road-test notes linked to job cards.
 - [Service Reminder Software](https://www.garagesaarthi.com/solutions/service-reminder-software/) – Auto-send WhatsApp/SMS reminders for next service due.

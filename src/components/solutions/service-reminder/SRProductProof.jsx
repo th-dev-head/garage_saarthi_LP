@@ -19,9 +19,9 @@ export default function SRProductProof() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            { title: "Service Alerts Dashboard", desc: "Organized next due calendar lists.", img: "/images/serviceAlert.webp" },
-            { title: "WhatsApp Alert Templates", desc: "Customized customer message verification.", img: "/images/whatsAppTemplates.webp" },
-            { title: "Bulk Invite Customers", desc: "Synchronized historical maintenance sheets and invitations.", img: "/images/bulkInviteCustomers.webp" }
+            { title: "Service Alerts Dashboard", desc: "Organized next due calendar lists.", img: "/images/garage-service-due-alerts.webp" },
+            { title: "WhatsApp Alert Templates", desc: "Customized customer message verification.", img: "/images/garage-whatsapp-reminder-templates.webp" },
+            { title: "Bulk Invite Customers", desc: "Synchronized historical maintenance sheets and invitations.", img: "/images/garage-bulk-customer-invite.webp" }
           ].map((item, idx) => (
             <div key={idx} className="bg-slate-50 border border-slate-200/50 rounded-xl p-6 shadow-sm flex flex-col justify-between">
               <div className="bg-slate-100 rounded-2xl aspect-[4/3] mb-6 flex items-center justify-center border border-slate-200/60 overflow-hidden relative">
