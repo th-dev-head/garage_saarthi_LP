@@ -6,7 +6,7 @@ const waMessagingTypes = [
   {
     icon: FaCalendarCheck,
     title: "Appointment & Pickup-Drop Confirmations",
-    desc: "Auto-send booking confirmations with date, time slot, driver contact, and Google Maps live pickup tracking link to customer WhatsApp."
+    desc: "Send booking confirmations with date, time slot, and driver contact details directly to customer WhatsApp."
   },
   {
     icon: FaClipboardCheck,

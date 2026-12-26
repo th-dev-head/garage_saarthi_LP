@@ -1,9 +1,9 @@
 import ServiceReminderSoftware from "@/src/views/solutions/ServiceReminderSoftware";
 
 export const metadata = {
-  title: "Service Reminder & WhatsApp Alert Software | GarageSaarthi",
+  title: "Service Reminder Software & Follow-Ups | GarageSaarthi",
   description:
-    "Automate vehicle service due reminders & WhatsApp maintenance notifications. Bring back repeat car & bike customers effortlessly. Start a 7-day free trial.",
+    "Service reminder software for auto repair shops & garages. Track due dates, follow-up notes & recurring service schedules. Start a 7-day free trial.",
   keywords:
     "service reminder software, vehicle service reminder software, car service reminder software, garage service reminder software, workshop service reminder software, service reminder system, WhatsApp service reminder software, service reminder app, automated service reminder software, customer reminder software, sent service reminder history, workshop reminder dispatch log, automated whatsapp reminder history",
   alternates: {
@@ -118,6 +118,22 @@ const jsonLd = {
           acceptedAnswer: {
             "@type": "Answer",
             text: "Yes, the system is fully optimized for motorcycle service centers, independent bike garages, and multi-brand service outlets.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How can repair shops track service reminder follow-ups with software?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Service advisors view upcoming due dates on the Service Alerts dashboard, log call back notes, update response statuses, and schedule follow-up dates—with direct access to WhatsApp templates in Service Reminders.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "How does GarageSaarthi remind customers about upcoming service due dates?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Inside any Job Card, staff can set a Next Service Date (such as 3 or 6 months) with the due KM recorded. Upcoming due vehicles appear in Service Alerts so staff can send a 1-click WhatsApp reminder.",
           },
         },
       ],

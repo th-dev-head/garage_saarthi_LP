@@ -11,7 +11,7 @@ import { trackEvent } from "@/src/utils/pixel";
 const srHeroBlocks = [
   { label: "CUSTOMER & VEHICLE", title: "Ramesh Patel • Honda City", sub: "GJ 05 CD 5678 (45,000 KM)" },
   { label: "REMINDER TYPE", title: "6-Month Periodic Oil & Filter Service Due", titleClass: "text-xs font-bold text-amber-400 block" },
-  { label: "AUTOMATED ACTION", title: "WhatsApp Alert Sent with Booking Link ✅", titleClass: "text-xs text-emerald-400 font-semibold block" }
+  { label: "ONE-CLICK ACTION", title: "WhatsApp Reminder Ready to Send ✅", titleClass: "text-xs text-emerald-400 font-semibold block" }
 ];
 
 export default function SRHero() {
@@ -46,7 +46,7 @@ export default function SRHero() {
               </span>
             </h1>
             <p className="text-slate-300 text-sm md:text-base max-w-xl leading-relaxed">
-              Never let a customer forget their periodic vehicle maintenance. Automatically send timely service due alerts, inspection reminders, and insurance expiry notifications directly to WhatsApp.
+              Never let a customer forget their periodic vehicle maintenance. Track upcoming service due dates, inspection reminders, and insurance expiry alerts, and send 1-click WhatsApp messages straight to customers.
             </p>
 
             <div className="flex flex-wrap gap-4 items-center pt-4">

@@ -21,7 +21,7 @@ export default function AppointmentsFAQ() {
     {
       question: "Are customers notified via WhatsApp when an appointment is booked?",
       answer:
-        "Yes! GarageSaarthi automatically sends a WhatsApp confirmation message to the customer with the date, time slot, service requested, and assigned driver details.",
+        "Yes! GarageSaarthi can send a WhatsApp confirmation message with the date, time slot, service requested, and assigned driver details (requires WhatsApp templates to be enabled and sufficient wallet credits).",
     },
     {
       question: "Can I switch between Calendar View and List View?",

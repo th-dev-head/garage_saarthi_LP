@@ -13,8 +13,8 @@ export default function CustomersEvidenceStrip() {
     },
     {
       icon: FaClock,
-      value: "35%",
-      label: "Faster Bay Billing",
+      value: "Fast",
+      label: "Digital Bay Billing",
       detail: "Direct catalog lookup and labor rates eliminate estimation delays.",
     },
     {

@@ -44,8 +44,12 @@ export default function GCFAQ() {
       answer: "Yes, you can track service calendars and coordinate next-due notifications."
     },
     {
+      question: "What should I look for in a lead tracking app for a car repair shop?",
+      answer: "Look for a lead tracking app built for workshops that logs phone, WhatsApp, and walk-in enquiries, links each lead to a vehicle registration number, sets follow-up reminders, tracks quote-to-job-card conversion, and works on both Android/iOS mobile and web."
+    },
+    {
       question: "Is GarageSaarthi CRM available on mobile?",
-      answer: "Yes. We maintain a live mobile apps on Google Play Store & Apple App Store."
+      answer: "Yes. We maintain live mobile apps on Google Play Store & Apple App Store."
     },
     {
       question: "Is GarageSaarthi only a CRM software?",

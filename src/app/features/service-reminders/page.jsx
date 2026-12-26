@@ -1,9 +1,9 @@
 import ServiceRemindersFeature from "@/src/views/features/ServiceRemindersFeature";
 
 export const metadata = {
-  title: "Automated Garage Service Reminders | GarageSaarthi",
+  title: "WhatsApp Service Updates & Notifications | GarageSaarthi",
   description:
-    "Never miss a vehicle maintenance due date. Automatically send WhatsApp service reminders, oil change due alerts, and booking links with GarageSaarthi software.",
+    "Send WhatsApp service reminders and car repair status updates to customers. Built for car and bike garages. Start your 7-day free trial.",
   keywords:
     "garage service reminder software, vehicle service reminder software, automated service reminders, car service due alerts, bike service reminder software, workshop service reminders, WhatsApp service reminders India, customer retention software for garages, vehicle maintenance alerts, sent service reminder history, workshop reminder audit log, whatsapp reminder dispatch history, automated cron reminder tracking, insurance puc expiry reminder history, garage insurance renewal follow up, puc expiry tracker software, workshop customer follow up log",
   alternates: {
@@ -14,7 +14,7 @@ export const metadata = {
     type: "website",
     title: "Automated Garage Service Reminders & WhatsApp Alerts | GarageSaarthi",
     description:
-      "Never miss a vehicle maintenance due date. Automatically send WhatsApp service reminders, oil change due alerts, and booking links with GarageSaarthi software.",
+      "Send WhatsApp service reminders and car repair status updates to customers. Built for car and bike garages. Start your 7-day free trial.",
     url: "https://www.garagesaarthi.com/features/service-reminders/",
     siteName: "GarageSaarthi",
     images: [
@@ -31,7 +31,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Automated Garage Service Reminders & WhatsApp Alerts | GarageSaarthi",
     description:
-      "Never miss a vehicle maintenance due date. Automatically send WhatsApp service reminders, oil change due alerts, and booking links with GarageSaarthi software.",
+      "Send WhatsApp service reminders and car repair status updates to customers. Built for car and bike garages. Start your 7-day free trial.",
     images: ["https://www.garagesaarthi.com/garagesaarthi-service-reminders-og.webp"],
   },
 };
@@ -43,7 +43,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://www.garagesaarthi.com/features/service-reminders",
       "name": "Automated Garage Service Reminders & WhatsApp Alerts | GarageSaarthi",
-      "description": "Never miss a vehicle maintenance due date. Automatically send WhatsApp service reminders, oil change due alerts, and booking links with GarageSaarthi software.",
+      "description": "Send WhatsApp service reminders and car repair status updates to customers. Built for car and bike garages. Start your 7-day free trial.",
       "url": "https://www.garagesaarthi.com/features/service-reminders",
       "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" }
     },
@@ -53,7 +53,7 @@ const jsonLd = {
       "name": "Automated Garage Service Reminders & WhatsApp Alerts | GarageSaarthi",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
-      "description": "Never miss a vehicle maintenance due date. Automatically send WhatsApp service reminders, oil change due alerts, and booking links with GarageSaarthi software.",
+      "description": "Send WhatsApp service reminders and car repair status updates to customers. Built for car and bike garages. Start your 7-day free trial.",
       "url": "https://www.garagesaarthi.com/features/service-reminders",
       "offers": {
         "@type": "Offer",
@@ -89,7 +89,7 @@ const jsonLd = {
           name: "How does GarageSaarthi calculate service due dates?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "GarageSaarthi calculates next service dates automatically whenever a job card is closed or invoice generated. You can configure standard intervals like 3 months, 6 months, or specific KM readings.",
+            text: "Set a Next Service Date (such as 3 or 6 months) with the due KM recorded inside any Job Card. GarageSaarthi can send a WhatsApp reminder automatically on the service due date, and staff can also send one in 1 click. Requires WhatsApp templates to be enabled and sufficient wallet credits.",
           },
         },
         {
@@ -105,7 +105,15 @@ const jsonLd = {
           name: "Can I customize the WhatsApp message sent to customers?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes! You can fully customize message text templates, insert custom discount codes, add booking links, and attach garage contact details.",
+            text: "Yes! You can customize message text templates, include vehicle and due details, and attach your garage contact information before sending in one click.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Can workshops send WhatsApp service reminder messages for both cars and two-wheelers?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. GarageSaarthi supports both automatic due-date WhatsApp reminders and 1-click staff reminders for car and bike workshops (requires WhatsApp templates to be enabled and sufficient wallet credits). Explore Service Reminder Software for the full workshop overview.",
           },
         },
       ],

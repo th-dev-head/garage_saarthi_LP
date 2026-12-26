@@ -53,6 +53,18 @@ export default function GIFAQ() {
       )
     },
     {
+      question: "Does GarageSaarthi work as a workshop stock management system for parts tracking?",
+      answer: (
+        <>
+          Yes. Track spare parts across Shop and Godown locations, monitor low-stock alerts, scan barcodes, and deduct parts automatically on job cards and counter sales. Explore{" "}
+          <Link href="/features/inventory/" className="text-primary hover:underline font-semibold">
+            Inventory Management
+          </Link>{" "}
+          for UI details.
+        </>
+      )
+    },
+    {
       question: "Is GarageSaarthi suitable for car workshop inventory management?",
       answer: (
         <>

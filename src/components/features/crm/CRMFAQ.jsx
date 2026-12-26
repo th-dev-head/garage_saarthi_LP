@@ -13,7 +13,7 @@ export default function CRMFAQ({ className = "bg-slate-50" }) {
     },
     {
       question: "Can I send service reminders automatically on WhatsApp?",
-      answer: "Yes! GarageSaarthi automatically tracks vehicle service intervals (e.g. 90 days or 5,000 km) and sends automated WhatsApp reminder alerts with booking links directly to vehicle owners."
+      answer: "Yes! GarageSaarthi tracks vehicle service intervals (e.g. 90 days or 5,000 km) and sends automated WhatsApp reminder alerts to vehicle owners when WhatsApp reminders are enabled."
     },
     {
       question: "Can I view complete vehicle repair history for a customer?",

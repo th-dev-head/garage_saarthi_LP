@@ -11,7 +11,7 @@ const srCoreCapabilities = [
   {
     icon: FaComments,
     title: "Direct WhatsApp Delivery",
-    desc: "Send personalized reminder texts with vehicle details, offer coupons, and direct booking links straight to WhatsApp."
+    desc: "Send personalized 1-click reminder messages with vehicle details, service due info, and your garage contact details over WhatsApp."
   },
   {
     icon: FaCar,

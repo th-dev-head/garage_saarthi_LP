@@ -89,7 +89,7 @@ const jsonLd = {
           name: "How does GarageSaarthi help prevent bank EMI bounce charges?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "GarageSaarthi sends automated advance WhatsApp and push notifications 3 days before your bank loan auto-debit dates, reminding you to ensure sufficient account balance.",
+            text: "GarageSaarthi helps you track upcoming EMI due dates and outstanding loan balances directly on your dashboard.",
           },
         },
         {

@@ -69,7 +69,7 @@ export default function CRMRetention({ bgClass = "bg-slate-50" }) {
             ))}
           </div>
           <div className="text-center text-[11px] text-slate-400 mt-2">
-            GarageSaarthi automatically sends retention alerts — no manual effort needed.
+            GarageSaarthi tracks due dates and sends retention alerts on WhatsApp when enabled.
           </div>
         </div>
       </div>

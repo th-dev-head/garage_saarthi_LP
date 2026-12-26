@@ -5,7 +5,7 @@ export const metadata = {
   description:
     "Manage garage leads, customers, follow-ups and customer records with GarageSaarthi CRM software for automotive workshops. Start a 7-day free trial.",
   keywords:
-    "garage crm software, garage crm, garage customer management software, workshop crm software, workshop crm, automobile crm software, automotive crm software, auto repair crm software, auto workshop crm software, vehicle workshop crm software, car garage crm software, garage lead management software, garage customer follow up software, garage customer tracking software, garage customer database software, garage client management software, automotive customer management software, customer relationship management software for garage, workshop customer management software, mechanic customer management software, garage customer record software, garage customer history software, garage customer communication software, garage customer engagement software, workshop lead management software, vehicle owner management software, customer retention software for garages, crm software for car workshop, crm software for auto repair shop, crm for automobile workshop",
+    "lead tracking app for car repair shop, car repair lead tracking app, auto repair lead tracker, garage crm software, garage crm, garage customer management software, workshop crm software, workshop crm, automobile crm software, automotive crm software, auto repair crm software, auto workshop crm software, vehicle workshop crm software, car garage crm software, garage lead management software, garage customer follow up software, garage customer tracking software, garage customer database software, garage client management software, automotive customer management software, customer relationship management software for garage, workshop customer management software, mechanic customer management software, garage customer record software, garage customer history software, garage customer communication software, garage customer engagement software, workshop lead management software, vehicle owner management software, customer retention software for garages, crm software for car workshop, crm software for auto repair shop, crm for automobile workshop",
   alternates: {
     canonical: "https://www.garagesaarthi.com/solutions/garage-crm-software/",
   },
@@ -119,6 +119,14 @@ const jsonLd = {
                       "acceptedAnswer": {
                             "@type": "Answer",
                             "text": "Yes. Keep customer profiles, contact numbers, and invoice histories synchronized in a secure cloud database."
+                      }
+                },
+                {
+                      "@type": "Question",
+                      "name": "What should I look for in a lead tracking app for a car repair shop?",
+                      "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Look for a lead tracking app built for workshops that logs phone, WhatsApp, and walk-in enquiries, links each lead to a vehicle registration number, sets follow-up reminders, tracks quote-to-job-card conversion, and works on both Android/iOS mobile and web."
                       }
                 }
           ]

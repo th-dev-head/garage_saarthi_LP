@@ -34,7 +34,7 @@ export default function MCPaperVsDigital() {
     <ComparisonTable
       title="Manual Labor Guesswork vs"
       titleHighlight="GarageSaarthi Clocking"
-      subtitle="See how switching to real-time technician time logging increases workshop bay throughput by 35% and prevents unbilled labor leakage:"
+      subtitle="See how switching to real-time technician time logging improves workshop bay visibility and helps prevent unbilled labor leakage:"
       manualHeader="Manual Guesswork"
       digitalHeader="GarageSaarthi Mechanic Clocking"
       comparisons={comparisonData}

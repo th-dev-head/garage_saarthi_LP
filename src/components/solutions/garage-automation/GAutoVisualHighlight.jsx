@@ -7,7 +7,7 @@ export default function GAutoVisualHighlight({ bgClass = "bg-white" }) {
     <FeatureVisualShowcase
       variant="split-right"
       bgClass={bgClass}
-      badge="Hands-Free Operations"
+      badge="Streamlined Operations"
       title="Run Your Entire Workshop Workflow on Autopilot"
       description="Stop chasing mechanics for updates and manually calling customers. Automated job-card triggers, WhatsApp alerts, and smart stock reminders keep every bay moving."
       image={automationImg}

@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 import AccordionFAQ from "../../common/AccordionFAQ";
 
 export default function SRFAQ() {
@@ -36,12 +37,28 @@ export default function SRFAQ() {
       answer: "Yes, it serves as a vehicle maintenance reminder system for garages. However, it is not a consumer app for individual car owners; it is a B2B platform for workshop management."
     },
     {
+      question: "How can repair shops track service reminder follow-ups with software?",
+      answer: (
+        <>
+          Service advisors view upcoming due dates on the Service Alerts dashboard, log call back notes, update response statuses, and schedule follow-up dates—with direct access to WhatsApp templates in{" "}
+          <Link href="/features/service-reminders/" className="text-primary font-semibold hover:underline">
+            Service Reminders
+          </Link>
+          .
+        </>
+      )
+    },
+    {
+      question: "How does GarageSaarthi remind customers about upcoming service due dates?",
+      answer: "Inside any Job Card, staff can set a Next Service Date (such as 3 or 6 months) with the due KM recorded. Upcoming due vehicles appear in Service Alerts so staff can send a 1-click WhatsApp reminder."
+    },
+    {
       question: "Is there a service reminder app for garages?",
-      answer: "Yes. We maintain a live mobile apps on Google Play Store & Apple App Store, alongside our main web-based platform."
+      answer: "Yes. We maintain live mobile apps on Google Play Store & Apple App Store, alongside our main web-based platform."
     },
     {
       question: "Does GarageSaarthi offer automated service reminders?",
-      answer: "It automatically populates upcoming service alerts on your dashboard based on invoice dates. Sending the actual WhatsApp template requires a quick click confirmation from your staff."
+      answer: "GarageSaarthi can send a WhatsApp reminder automatically on the service due date, and staff can also send one in 1 click. Requires WhatsApp templates to be enabled and sufficient wallet credits."
     },
     {
       question: "How much does GarageSaarthi service reminder software cost?",
