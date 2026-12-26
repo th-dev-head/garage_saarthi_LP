@@ -46,7 +46,7 @@ export default function CRMHero() {
               </span>
             </h1>
             <p className="text-slate-300 text-sm md:text-base max-w-xl leading-relaxed">
-              Capture customer inquiries, track repair leads, automate service follow-ups, and build lasting customer relationships. Increase workshop repeat visits by 35% with GarageSaarthi CRM.
+              Capture customer inquiries, track repair leads, manage service follow-ups, and build lasting customer relationships to improve repeat visits with GarageSaarthi CRM.
             </p>
 
             <div className="flex flex-wrap gap-4 items-center pt-4">

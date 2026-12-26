@@ -125,6 +125,14 @@ const jsonLd = {
             text: "Yes! GarageSaarthi supports standard USB and wireless 2.4GHz / Bluetooth barcode scanner guns with rapid scan detection, as well as live mobile camera scanning.",
           },
         },
+        {
+          "@type": "Question",
+          name: "Does GarageSaarthi work as a workshop stock management system for parts tracking?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Track spare parts across Shop and Godown locations, monitor low-stock alerts, scan barcodes, and deduct parts automatically on job cards and counter sales. Explore Inventory Management for UI details.",
+          },
+        },
       ],
     },
   ],

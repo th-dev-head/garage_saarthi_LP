@@ -36,13 +36,6 @@ const reviews = [
     location: "West Bengal ",
     initials: "HL",
     text: "The GST billing feature is very simple to use. Generating invoices takes seconds and sending them straight to WhatsApp is very convenient. Our billing flow has never been this smooth."
-  },
-  {
-    name: "Aditya Bhusan Rout",
-    role: "Owner, Bikemech",
-    location: "Odisha",
-    initials: "ABR",
-    text: "Customer service reminders are brilliant. It automatically sends service alerts, which has increased our repeat customers by 30%. Very happy with the platform!"
   }
 ];
 

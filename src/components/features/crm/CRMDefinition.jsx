@@ -6,7 +6,7 @@ export default function CRMDefinition() {
     { title: "🎯 Lead Tracking", desc: "Capture phone & walk-in leads", color: "text-primary" },
     { title: "🔔 Follow-up Alerts", desc: "Automated WhatsApp reminders", color: "text-orange-600" },
     { title: "📜 History Linked", desc: "Past repair records in 1 click", color: "text-emerald-600" },
-    { title: "📈 Retention Boost", desc: "35% higher repeat visits", color: "text-amber-600" }
+    { title: "📈 Retention Boost", desc: "Consistent repeat follow-ups", color: "text-amber-600" }
   ];
 
   return (

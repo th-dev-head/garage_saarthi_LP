@@ -102,7 +102,7 @@ const jsonLd = {
           name: "Does the system automatically notify customers on WhatsApp?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes! When a booking is created or updated, GarageSaarthi automatically sends a WhatsApp confirmation message with the date, time slot, and assigned driver details.",
+            text: "Yes! When a booking is created or updated, GarageSaarthi can send a WhatsApp confirmation message with the date, time slot, and assigned driver details (requires WhatsApp templates to be enabled and sufficient wallet credits).",
           },
         },
         {

@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     question: "Does GarageSaarthi send service reminders to customers?",
-    answer: "Yes. You can set next service due dates for each vehicle. GarageSaarthi automatically sends service reminder notifications to customers, helping you bring them back before they forget.",
+    answer: "Yes. You can set Next Service Dates for each vehicle. GarageSaarthi can send a WhatsApp reminder automatically on the service due date, and staff can also send one in 1 click (requires WhatsApp templates to be enabled and sufficient wallet credits).",
   },
   {
     question: "Can my CA access GarageSaarthi for accounting?",

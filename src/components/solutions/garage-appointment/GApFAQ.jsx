@@ -21,7 +21,7 @@ export default function GApFAQ() {
     {
       question: "Does the system automatically notify customers on WhatsApp?",
       answer:
-        "Yes! When a booking is created or updated, GarageSaarthi automatically sends a WhatsApp confirmation message with the date, time slot, and assigned driver details.",
+        "Yes! When a booking is created or updated, GarageSaarthi can send a WhatsApp confirmation message with the date, time slot, and assigned driver details (requires WhatsApp templates to be enabled and sufficient wallet credits).",
     },
     {
       question: "Can appointments be converted to job cards without retyping?",

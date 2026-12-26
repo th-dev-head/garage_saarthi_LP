@@ -15,7 +15,7 @@ const srWorkflowSteps = [
   {
     step: "03",
     title: "WhatsApp Dispatch",
-    desc: "Personalized WhatsApp reminder messages with booking links and seasonal discounts are sent directly to the customer's phone."
+    desc: "Staff review upcoming alerts and send personalized 1-click WhatsApp reminder messages directly to the customer's phone."
   },
   {
     step: "04",
@@ -41,7 +41,7 @@ export default function SRWorkflow() {
             5 Simple Steps to <GradientUnderline>Automated Workshop Follow-Ups</GradientUnderline>
           </h2>
           <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-            From vehicle checkout to the next scheduled service visit — completely hands-free.
+            From vehicle checkout to the next scheduled service visit — organized in one workflow.
           </p>
         </div>
 

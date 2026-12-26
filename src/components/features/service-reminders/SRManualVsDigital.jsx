@@ -16,12 +16,12 @@ export default function SRManualVsDigital() {
     {
       label: "Appointment Booking",
       manual: "Verbal phone calls leading to missed schedule slots",
-      digital: "Instant online booking links included in reminder message"
+      digital: "1-click WhatsApp templates ready with vehicle & due details"
     },
     {
       label: "Repeat Retention",
       manual: "Lost revenue due to irregular customer visits",
-      digital: "Up to 35% higher repeat visits and steady monthly revenue"
+      digital: "More consistent repeat visits and predictable follow-ups"
     }
   ];
 

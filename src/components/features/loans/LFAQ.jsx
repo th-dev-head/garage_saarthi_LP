@@ -5,7 +5,7 @@ export default function LFAQ() {
   const faqs = [
     {
       question: "How does GarageSaarthi help prevent bank EMI bounce charges?",
-      answer: "GarageSaarthi sends automated advance WhatsApp and push notifications 3 days before your bank loan auto-debit dates, reminding you to ensure sufficient account balance."
+      answer: "GarageSaarthi helps you track upcoming EMI due dates and outstanding loan balances directly on your dashboard."
     },
     {
       question: "Can I track equipment financing like hydraulic lifts and OBD scanners?",

@@ -3,7 +3,7 @@ import WhatsAppAutomationFeature from "@/src/views/features/WhatsAppAutomationFe
 export const metadata = {
   title: "WhatsApp Automation & Digital Billing | GarageSaarthi",
   description:
-    "Send automated WhatsApp job card estimates, digital PDF invoices, UPI payment links, and service due alerts directly to customers with GarageSaarthi software.",
+    "Send automated WhatsApp job card estimates, digital PDF invoices, and service due alerts directly to customers with GarageSaarthi software.",
   keywords:
     "garage WhatsApp automation software, workshop WhatsApp alerts, WhatsApp job card software, digital PDF bill WhatsApp, garage customer messaging software, workshop bill on WhatsApp, WhatsApp service reminders, auto repair shop WhatsApp alerts India, whatsapp vehicle inward acknowledgement receipt, insurance expiry reminder whatsapp, puc certificate reminder whatsapp, birthday anniversary greeting whatsapp garage",
   alternates: {
@@ -14,7 +14,7 @@ export const metadata = {
     type: "website",
     title: "Garage WhatsApp Automation & Digital Billing Software | GarageSaarthi",
     description:
-      "Send automated WhatsApp job card estimates, digital PDF invoices, UPI payment links, and service due alerts directly to customers with GarageSaarthi software.",
+      "Send automated WhatsApp job card estimates, digital PDF invoices, and service due alerts directly to customers with GarageSaarthi software.",
     url: "https://www.garagesaarthi.com/features/automation/",
     siteName: "GarageSaarthi",
     images: [
@@ -31,7 +31,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Garage WhatsApp Automation & Digital Billing Software | GarageSaarthi",
     description:
-      "Send automated WhatsApp job card estimates, digital PDF invoices, UPI payment links, and service due alerts directly to customers with GarageSaarthi software.",
+      "Send automated WhatsApp job card estimates, digital PDF invoices, and service due alerts directly to customers with GarageSaarthi software.",
     images: ["https://www.garagesaarthi.com/garagesaarthi-whatsapp-automation-og.webp"],
   },
 };
@@ -43,7 +43,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://www.garagesaarthi.com/features/automation",
       "name": "Garage WhatsApp Automation & Digital Billing Software | GarageSaarthi",
-      "description": "Send automated WhatsApp job card estimates, digital PDF invoices, UPI payment links, and service due alerts directly to customers with GarageSaarthi software.",
+      "description": "Send automated WhatsApp job card estimates, digital PDF invoices, and service due alerts directly to customers with GarageSaarthi software.",
       "url": "https://www.garagesaarthi.com/features/automation",
       "isPartOf": { "@id": "https://www.garagesaarthi.com/#website" }
     },
@@ -53,7 +53,7 @@ const jsonLd = {
       "name": "Garage WhatsApp Automation & Digital Billing Software | GarageSaarthi",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web, Android",
-      "description": "Send automated WhatsApp job card estimates, digital PDF invoices, UPI payment links, and service due alerts directly to customers with GarageSaarthi software.",
+      "description": "Send automated WhatsApp job card estimates, digital PDF invoices, and service due alerts directly to customers with GarageSaarthi software.",
       "url": "https://www.garagesaarthi.com/features/automation",
       "offers": {
         "@type": "Offer",

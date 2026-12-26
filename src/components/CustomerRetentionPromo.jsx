@@ -45,7 +45,7 @@ export default function CustomerRetentionPromo() {
               />
             </div>
             <div>
-              <h3 className="text-xl font-bold text-[#111827] mb-2">Boost Retention by 35%</h3>
+              <h3 className="text-xl font-bold text-[#111827] mb-2">Improve Follow-Ups for Repeat Business</h3>
               <p className="text-[#6B7280] text-sm leading-relaxed mb-4">
                 Organized customer records combined with vehicle history timelines let you target customers with precision. Send upcoming service follow-ups right on time and boost your workshop&apos;s repeat bookings.
               </p>

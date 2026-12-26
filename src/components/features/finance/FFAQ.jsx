@@ -9,7 +9,7 @@ export default function FFAQ() {
     },
     {
       question: "Can I track customer pending balances (Udhar)?",
-      answer: "Yes. You can record partial payments and log customer balance dues. You can also send automated WhatsApp payment reminders with payment links."
+      answer: "Yes. You can record partial payments, log customer balance dues, and send WhatsApp payment reminders with invoice PDFs."
     },
     {
       question: "Can I manage spare parts distributor credit accounts?",

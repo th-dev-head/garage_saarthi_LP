@@ -105,7 +105,7 @@ const jsonLd = {
           name: "Can I send service reminders automatically on WhatsApp?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes! GarageSaarthi automatically tracks vehicle service intervals (e.g. 90 days or 5,000 km) and sends automated WhatsApp reminder alerts with booking links directly to vehicle owners.",
+            text: "Yes! GarageSaarthi tracks vehicle service intervals (e.g. 90 days or 5,000 km) and sends automated WhatsApp reminder alerts to vehicle owners when WhatsApp reminders are enabled.",
           },
         },
       ],

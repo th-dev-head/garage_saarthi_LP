@@ -5,7 +5,7 @@ const srWhyPillars = [
   { title: "⏰ Automated Scheduling", titleClass: "text-primary font-bold block mb-1", desc: "Auto calculates next service date" },
   { title: "💬 1-Click WhatsApp Alerts", titleClass: "text-orange-600 font-bold block mb-1", desc: "Send pre-formatted reminder notes" },
   { title: "📅 Booking Calendar Sync", titleClass: "text-emerald-600 font-bold block mb-1", desc: "Direct customer slot booking" },
-  { title: "📈 +35% Repeat Retention", titleClass: "text-amber-600 font-bold block mb-1", desc: "Bring existing clients back regularly" }
+  { title: "📈 Repeat Retention", titleClass: "text-amber-600 font-bold block mb-1", desc: "Improve follow-ups for repeat business" }
 ];
 
 export default function SRDefinition() {
@@ -24,7 +24,7 @@ export default function SRDefinition() {
               <strong>Service Reminder Software</strong> automatically tracks periodic maintenance schedules (3-month, 6-month, or KM intervals) based on customer invoice history.
             </p>
             <p className="text-slate-600 text-sm md:text-base leading-relaxed">
-              Instead of manually scrolling through Excel sheets or missing follow-ups, your workshop system sends automated WhatsApp messages, keeping your service bays continuously filled.
+              Instead of manually scrolling through Excel sheets or missing follow-ups, your workshop system tracks due dates in Service Alerts and sends WhatsApp reminders when enabled.
             </p>
           </div>
 
