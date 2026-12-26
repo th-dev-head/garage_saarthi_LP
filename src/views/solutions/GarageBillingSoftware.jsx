@@ -24,12 +24,12 @@ export default function GarageBillingSoftware() {
   return (
     <PageLayout>      
       <GBHero />
+      <GBVisualHighlight bgClass="bg-slate-50" />
       <GBProblemDefinition />
       <GBProductDefinition />
       <GBFeatures />
       <GBWorkflow />
       <GBGSTBilling />
-      <GBVisualHighlight bgClass="bg-slate-50" />
       <GBBusinessType />
       <GBCloudAccess />
       <GBInventoryConnection />

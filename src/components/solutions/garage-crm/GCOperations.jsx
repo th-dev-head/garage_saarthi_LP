@@ -44,7 +44,7 @@ export default function GCOperations() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {modules.map((m, idx) => (
-            <div key={idx} className="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-150 flex flex-col justify-between">
+            <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow duration-150 flex flex-col justify-between">
               <div>
                 <h3 className="text-sm font-bold text-text-dark mb-2">{m.name}</h3>
                 <p className="text-xs text-slate-500 mb-6 leading-relaxed">{m.desc}</p>
@@ -52,7 +52,7 @@ export default function GCOperations() {
               <Link
                 href={m.link}
                 onClick={() => handleFeatureClick(m.name)}
-                className="flex items-center gap-1 text-xs text-primary font-bold hover:underline mt-auto self-start"
+                className="inline-flex items-center gap-1.5 text-xs leading-none text-primary font-bold hover:underline mt-auto self-start"
               >
                 Explore Feature
                 <FaArrowRight className="w-2.5 h-2.5" />
