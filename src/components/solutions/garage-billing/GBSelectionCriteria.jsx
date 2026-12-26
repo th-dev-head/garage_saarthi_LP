@@ -1,5 +1,5 @@
 import React from "react";
-import { FaQuestionCircle } from "react-icons/fa";
+import { FaCheckCircle } from "react-icons/fa";
 import GradientUnderline from "../../common/GradientUnderline";
 
 export default function GBSelectionCriteria() {
@@ -31,7 +31,7 @@ export default function GBSelectionCriteria() {
           {points.map((p, idx) => (
             <div key={idx} className="bg-slate-50 border border-slate-200/80 rounded-2xl p-6 shadow-sm">
               <h3 className="text-sm font-bold text-text-dark mb-2 flex items-center gap-2">
-                <FaQuestionCircle className="text-primary w-4 h-4" />
+                <FaCheckCircle className="text-primary w-4 h-4 shrink-0" />
                 {p.title}
               </h3>
               <p className="text-xs text-slate-500 leading-relaxed">{p.desc}</p>

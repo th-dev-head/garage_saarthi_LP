@@ -706,6 +706,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/resources/blogs/manage-insurance-claim-job-cards-garage-india/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/resources/tools/`,
       lastModified,
       changeFrequency: "monthly",

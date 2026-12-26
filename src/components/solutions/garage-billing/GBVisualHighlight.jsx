@@ -1,6 +1,6 @@
 import React from "react";
 import FeatureVisualShowcase from "../../common/FeatureVisualShowcase";
-import financeImg from "../../../assets/optimized/home/finance-billing-ca.webp";
+import billingInvoiceImg from "../../../assets/optimized/billing/garage-billing-invoice.webp";
 
 export default function GBVisualHighlight({ bgClass = "bg-white" }) {
   return (
@@ -10,7 +10,7 @@ export default function GBVisualHighlight({ bgClass = "bg-white" }) {
       badge="Zero Billing Errors"
       title="Speed Up Checkout & Stop Unbilled Spare Parts"
       description="Convert completed job cards and Regular or Insurance quotations into GST-compliant bills in one click, share instant PDF invoices on WhatsApp, and track UPI, card, and cash settlements cleanly."
-      image={financeImg}
+      image={billingInvoiceImg}
       alt="Garage GST billing software converting job cards and quotations to invoices with UPI tracking"
       highlights={[
         "Regular & Insurance quotations with 1-click convert to invoice",

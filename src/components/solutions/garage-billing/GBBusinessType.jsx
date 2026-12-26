@@ -39,7 +39,7 @@ export default function GBBusinessType() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {workshopTypes.map((type, idx) => (
-            <div key={idx} className="bg-white border border-slate-200/80 rounded-2xl p-6 flex flex-col justify-between hover:shadow-sm transition-shadow duration-150">
+            <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow duration-150">
               <div>
                 <h3 className="text-sm font-bold text-text-dark mb-2">{type.title}</h3>
                 <p className="text-xs text-slate-500 mb-6 leading-relaxed">{type.desc}</p>
