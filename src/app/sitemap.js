@@ -718,6 +718,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/resources/blogs/get-more-google-reviews-car-workshop-india/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/resources/tools/`,
       lastModified,
       changeFrequency: "monthly",
