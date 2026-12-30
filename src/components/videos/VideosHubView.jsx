@@ -11,13 +11,13 @@ export default function VideosHubView() {
         <div className="mx-auto max-w-4xl text-center">
           <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-orange-200">
             <FaPlayCircle className="w-3.5 h-3.5" />
-            English &amp; Hindi Tutorials
+            Video Tutorials
           </span>
           <h1 className="mt-4 text-3xl md:text-5xl font-bold leading-tight text-white">
             GarageSaarthi Video Tutorials &amp; Guides
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-sm sm:text-base text-slate-200">
-            Watch official step-by-step videos in English and Hindi covering account creation, login, dashboard overview, and AI workshop assistance.
+            Watch official step-by-step videos covering account creation, login, dashboard overview, and AI workshop assistance.
           </p>
         </div>
       </section>
@@ -50,7 +50,7 @@ export default function VideosHubView() {
                       {video.topic}
                     </span>
                     <span className="text-xs font-semibold text-slate-500">
-                      English &amp; हिंदी
+                      Product Guide
                     </span>
                   </div>
                   <h2 className="mt-3 text-xl font-bold text-[#111827] group-hover:text-[#B02E0C] transition">

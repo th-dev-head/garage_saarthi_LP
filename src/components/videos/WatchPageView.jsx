@@ -1,14 +1,13 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
-import { FaArrowRight, FaPlayCircle, FaCheckCircle } from "react-icons/fa";
+import { FaArrowRight, FaPlayCircle } from "react-icons/fa";
 import PageLayout from "@/src/components/common/PageLayout";
 import Button from "@/src/components/common/Button";
 
 export default function WatchPageView({ video, relatedVideos = [] }) {
-  const [lang, setLang] = useState("en");
-  const currentMedia = video[lang] || video.en;
+  const currentMedia = video.en;
 
   return (
     <PageLayout>
@@ -20,31 +19,6 @@ export default function WatchPageView({ video, relatedVideos = [] }) {
               <FaPlayCircle className="w-3.5 h-3.5" />
               {video.badge}
             </span>
-
-            <div
-              className="inline-flex items-center rounded-full border border-white/15 bg-white/10 p-1 backdrop-blur-sm"
-              role="group"
-              aria-label="Select video language"
-            >
-              {[
-                { code: "en", label: "English" },
-                { code: "hi", label: "हिंदी" },
-              ].map((option) => (
-                <button
-                  key={option.code}
-                  type="button"
-                  aria-pressed={lang === option.code}
-                  onClick={() => setLang(option.code)}
-                  className={`rounded-full px-5 py-1.5 text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
-                    lang === option.code
-                      ? "bg-[#B02E0C] text-white shadow-xs"
-                      : "text-slate-200 hover:text-white"
-                  }`} 
-                >
-                  {option.label}
-                </button>
-              ))}
-            </div>
           </div>
 
           <h1 className="mt-3 text-3xl md:text-4xl font-bold leading-tight text-white">
@@ -97,7 +71,7 @@ export default function WatchPageView({ video, relatedVideos = [] }) {
               Step-by-Step Guide
             </h2>
             <p className="mt-2 text-sm sm:text-base text-[#6B7280]">
-              Follow these steps while watching the {video.topic.toLowerCase()} video in English or Hindi.
+              Follow these steps while watching the {video.topic.toLowerCase()} video.
             </p>
           </div>
 
@@ -122,13 +96,6 @@ export default function WatchPageView({ video, relatedVideos = [] }) {
                 </div>
               </div>
             ))}
-          </div>
-
-          <div className="mt-8 flex items-center gap-2 text-sm text-slate-600">
-            <FaCheckCircle className="w-4 h-4 text-[#B02E0C] shrink-0" />
-            <span>
-              Available in both English and Hindi — switch languages anytime using the toggle above the video player.
-            </span>
           </div>
         </div>
       </section>
@@ -170,7 +137,7 @@ export default function WatchPageView({ video, relatedVideos = [] }) {
                       {item.heading}
                     </h3>
                     <span className="mt-auto pt-3 inline-flex items-center gap-1.5 text-xs font-bold text-[#B02E0C]">
-                      <span>English &amp; Hindi</span>
+                      <span>Watch Video</span>
                       <FaArrowRight className="w-3 h-3" />
                     </span>
                   </div>

@@ -37,7 +37,7 @@ export default function GarageAutomationSoftware() {
         videos={aiVideos}
         badge="AI Video Tutorial"
         heading="See GarageSaarthi AI Assistant in Action"
-        subheading="Watch how automated workshop workflows pair with natural-language AI insights over live job cards, dues, and stock alerts — available in English and Hindi."
+        subheading="Watch how automated workshop workflows pair with natural-language AI insights over live job cards, dues, and stock alerts."
         bgClass="bg-white"
       />
       <GAServiceReminders />

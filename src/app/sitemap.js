@@ -724,6 +724,12 @@ export default function sitemap() {
       priority: 0.8,
     },
     {
+      url: `${baseUrl}/resources/blogs/recover-pending-credit-payments-auto-workshop/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
+    {
       url: `${baseUrl}/resources/tools/`,
       lastModified,
       changeFrequency: "monthly",

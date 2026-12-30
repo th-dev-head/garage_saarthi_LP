@@ -12,7 +12,7 @@ const DemoVideoSection = ({ bgClass = "bg-slate-50" }) => {
       videos={videos}
       badge="Dashboard Overview"
       heading="See GarageSaarthi Dashboard in Action"
-      subheading="Watch a complete walkthrough of live job cards, daily revenue, pending dues, spare parts stock, and staff tracking — available in English and Hindi."
+      subheading="Watch a complete walkthrough of live job cards, daily revenue, pending dues, spare parts stock, and staff tracking."
       bgClass={bgClass}
     />
   );
