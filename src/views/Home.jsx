@@ -35,7 +35,7 @@ const Home = ({ showGettingStartedVideos = false }) => {
           videos={gettingStartedVideos}
           badge="Getting Started"
           heading="Create Your Account & Login in Minutes"
-          subheading="Watch step-by-step setup and login tutorials in English or Hindi right after downloading the app."
+          subheading="Watch step-by-step setup and login tutorials right after downloading the app."
           bgClass="bg-slate-50"
           showTabs
         />

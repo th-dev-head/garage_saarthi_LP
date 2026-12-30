@@ -1,28 +1,64 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { FaTimes, FaArrowRight } from "react-icons/fa";
 import GformBg from "../assets/optimized/garagesaarthi-contact-form-bg.webp";
 import BookDemoIcon from "../assets/icons/book-garage-software-demo.webp";
 import Button from "./common/Button";
 import { API_URL } from "@/src/config/env";
+import { useVisitorCountry } from "@/src/hooks/useVisitorCountry";
+import { COUNTRY_DIAL_CODES, getDialCodeByCountry } from "@/src/data/countryDialCodes";
+import CustomSelect from "./common/CustomSelect";
+
+const DIAL_CODE_OPTIONS = COUNTRY_DIAL_CODES.map((c) => ({
+  value: c.code,
+  label: `${c.code} (${c.dialCode})`,
+  dialCode: c.dialCode,
+}));
 
 const ContactSection = () => {
+  const visitor = useVisitorCountry();
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [countryIso, setCountryIso] = useState("IN");
+  const [hasCustomDialCode, setHasCustomDialCode] = useState(false);
   const [mobile, setMobile] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState("");
   const [submittedMobile, setSubmittedMobile] = useState("");
 
+  const selectedCountry = DIAL_CODE_OPTIONS.find((c) => c.value === countryIso);
+  const dialCode = selectedCountry ? selectedCountry.dialCode : "";
+
+  useEffect(() => {
+    if (!hasCustomDialCode && visitor?.code) {
+      const detectedDial = getDialCodeByCountry(visitor.code);
+      if (detectedDial) {
+        setCountryIso(String(visitor.code).trim().toUpperCase());
+      } else {
+        setCountryIso("");
+      }
+    }
+  }, [visitor?.code, hasCustomDialCode]);
+
   const handleBookDemo = async (e) => {
     e.preventDefault();
+    if (!dialCode) {
+      setSubmitError("Please select your country dial code.");
+      return;
+    }
     setIsSubmitting(true);
     setSubmitError("");
 
     const formData = new FormData(e.target);
+    const cleanDigits = (formData.get("mobile") || mobile || "")
+      .toString()
+      .replace(/\D/g, "");
+    const fullMobile = `${dialCode} ${cleanDigits}`.trim();
+
     const payload = {
       fullName: (formData.get("full_name") || "").toString().trim(),
-      mobile: (formData.get("mobile") || mobile || "").toString().trim(),
+      mobile: fullMobile,
+      countryCode: dialCode,
       garageName: (formData.get("garage_name") || "").toString().trim(),
       message: (formData.get("message") || "").toString().trim(),
       source: "Landing Page Demo Form",
@@ -50,7 +86,7 @@ const ContactSection = () => {
       const data = await response.json();
 
       if (response.ok && data?.success) {
-        setSubmittedMobile(mobile);
+        setSubmittedMobile(fullMobile);
         setIsModalOpen(true);
         e.target.reset();
         setMobile("");
@@ -115,25 +151,36 @@ const ContactSection = () => {
               />
             </div>
 
-            {/* Phone Number - Full Width */}
+            {/* Phone Number - Full Width with Country Dial Code */}
             <div className="mb-4">
               <label className="text-white text-xs mb-1 block">Phone Number</label>
-              <input
-                type="tel"
-                name="mobile"
-                required
-                value={mobile}
-                onChange={(e) => setMobile(e.target.value)}
-                onKeyDown={(e) => {
-                  if (!/[0-9]/.test(e.key) && !["Backspace", "Delete", "Tab", "ArrowLeft", "ArrowRight"].includes(e.key)) {
-                    e.preventDefault();
-                  }
-                }}
-                placeholder="Phone Number"
-                pattern="[0-9]{10}"
-                maxLength={10}
-                className="w-full rounded-xl px-4 py-3 text-sm bg-white outline-none"
-              />
+              <div className="flex items-stretch w-full rounded-xl bg-white">
+                <CustomSelect
+                  value={countryIso}
+                  onChange={(val) => {
+                    setCountryIso(val);
+                    setHasCustomDialCode(true);
+                    setSubmitError("");
+                  }}
+                  options={DIAL_CODE_OPTIONS}
+                  placeholder="Code"
+                  className="!w-[115px] shrink-0"
+                  buttonClassName="!rounded-r-none !rounded-l-xl !border-0 !border-r !border-slate-200 !bg-slate-100 !py-3 !px-2.5 !ring-0 font-medium"
+                  listClassName="!max-h-[188px] !w-44"
+                />
+                <input
+                  type="tel"
+                  name="mobile"
+                  required
+                  value={mobile}
+                  onChange={(e) => setMobile(e.target.value.replace(/\D/g, ""))}
+                  placeholder="Phone Number"
+                  pattern="[0-9]{6,15}"
+                  title="Enter 6 to 15 digits"
+                  maxLength={15}
+                  className="flex-1 min-w-0 rounded-r-xl px-3 py-3 text-sm bg-white outline-none"
+                />
+              </div>
             </div>
 
             {/* Garage/Workshop Name - Full Width */}
@@ -217,7 +264,7 @@ const ContactSection = () => {
                 Your demo is successfully booked
               </h3>
               <p className="text-gray-600 text-sm md:text-md 2xl:text-xl max-w-xl 2xl:max-w-2xl leading-relaxed">
-                You will receive a response regarding your GarageSaarthi registration demo on your Mobile Number <span className="font-bold text-[#0F172A]">+91 {submittedMobile}</span>
+                You will receive a response regarding your GarageSaarthi registration demo on your Mobile Number <span className="font-bold text-[#0F172A]">{submittedMobile}</span>
               </p>
             </div>
           </div>

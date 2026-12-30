@@ -25,7 +25,7 @@ export default function WorkshopManagementDashboardFeature() {
         videos={dashboardVideos}
         badge="Dashboard Walkthrough"
         heading="Watch the Dashboard Overview Tutorial"
-        subheading="Learn how to track live job cards, revenue collections, staff attendance, and spare parts stock in English or Hindi."
+        subheading="Learn how to track live job cards, revenue collections, staff attendance, and spare parts stock."
         bgClass="bg-slate-50"
       />
       <WMDDefinition />

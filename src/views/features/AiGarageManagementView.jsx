@@ -24,7 +24,7 @@ export default function AiGarageManagementView() {
         videos={aiVideos}
         badge="AI Video Tutorial"
         heading="Watch How to Use GarageSaarthi AI Assistant"
-        subheading="See how workshop owners ask natural-language questions over live job cards, dues, and stock alerts — available in English and Hindi."
+        subheading="See how workshop owners ask natural-language questions over live job cards, dues, and stock alerts."
         bgClass="bg-slate-50"
       />
       <AiCapabilities />

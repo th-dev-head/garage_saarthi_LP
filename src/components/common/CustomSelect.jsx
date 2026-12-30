@@ -9,6 +9,8 @@ export default function CustomSelect({
   options = [],
   placeholder = "Select an option",
   className = "",
+  buttonClassName = "",
+  listClassName = "",
 }) {
   const [open, setOpen] = useState(false);
   const wrapperRef = useRef(null);
@@ -46,7 +48,7 @@ export default function CustomSelect({
           open
             ? "border-[#B02E0C] ring-2 ring-[#B02E0C]/15"
             : "border-slate-300 hover:border-slate-400"
-        }`}
+        } ${buttonClassName}`}
       >
         <span className={`truncate ${selected ? "text-slate-900" : "text-slate-400"}`}>
           {selected ? selected.label : placeholder}
@@ -61,7 +63,7 @@ export default function CustomSelect({
       {open && (
         <ul
           role="listbox"
-          className="absolute z-50 mt-1.5 w-full max-h-60 overflow-y-auto rounded-xl border border-slate-200 bg-white py-1.5 shadow-lg"
+          className={`absolute z-50 mt-1.5 w-full max-h-60 overflow-y-auto rounded-xl border border-slate-200 bg-white py-1.5 shadow-lg ${listClassName}`}
         >
           {normalized.map((opt) => {
             const isSelected = opt.value === value;

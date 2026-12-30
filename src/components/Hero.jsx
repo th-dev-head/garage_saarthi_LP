@@ -3,7 +3,7 @@
 import { FRONTEND_URL } from "@/src/config/env";
 import React, { useState, useEffect } from "react";
 import Image from "next/image";
-import { FaPlay, FaTimes, FaArrowRight } from "react-icons/fa";
+import { FaPlay, FaTimes, FaArrowRight, FaWhatsapp } from "react-icons/fa";
 import Button from "./common/Button";
 import HeroBg from "../assets/optimized/garagesaarthi-workshop-hero-bg.webp";
 import { trackEvent } from "../utils/pixel";
@@ -11,7 +11,22 @@ import { useVisitorCountry } from "@/src/hooks/useVisitorCountry";
 
 const Hero = () => {
   const [showVideo, setShowVideo] = useState(false);
+  const [showWhatsapp, setShowWhatsapp] = useState(true);
   const visitor = useVisitorCountry();
+
+  const whatsappUrl = `https://wa.me/917574045260?text=${encodeURIComponent(
+    "Hi GarageSaarthi team, I visited your website (Landing Page) and would like to know more about GarageSaarthi."
+  )}`;
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setShowWhatsapp(window.scrollY < 100);
+    };
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   useEffect(() => {
     if (showVideo) {
@@ -104,8 +119,8 @@ const Hero = () => {
             </button>
             <iframe
               className="w-full h-full"
-              src="https://www.youtube.com/embed/Csp1EhRFKnE?autoplay=1"
-              title="YouTube video player"
+              src="https://www.youtube.com/embed/UkcMfS-dvrM?autoplay=1"
+              title="GarageSaarthi Dashboard Explained"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
@@ -113,6 +128,22 @@ const Hero = () => {
           </div>
         </div>
       )}
+
+      {/* Subtle Home-Top WhatsApp Button (hides on scroll) */}
+      <a
+        href={whatsappUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with GarageSaarthi on WhatsApp"
+        className={`fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full bg-white/95 backdrop-blur-sm border border-slate-200/90 px-3.5 py-2 text-xs sm:text-sm font-medium text-slate-700 shadow-md hover:border-[#25D366]/60 hover:text-slate-900 hover:shadow-lg transition-all duration-300 ${
+          showWhatsapp && !showVideo
+            ? "opacity-100 translate-y-0"
+            : "opacity-0 translate-y-2 pointer-events-none"
+        }`}
+      >
+        <FaWhatsapp className="w-4 h-4 text-[#25D366] shrink-0" />
+        <span>WhatsApp</span>
+      </a>
     </section>
   );
 };
