@@ -14,7 +14,7 @@ export async function fetchPublishedBlogsForBuild(contextLabel) {
     process.env.STRICT_BLOG_BUILD === "true" || (!isLocalApi && !isNoIndexEnv);
 
   try {
-    const res = await fetch(`${API_URL}/blogs?limit=all`, {
+    const res = await fetch(`${API_URL}/blogs?limit=all&nocache=1&t=${Date.now()}`, {
       headers: { "x-lp-build": "1" },
     });
     if (!res.ok) {
