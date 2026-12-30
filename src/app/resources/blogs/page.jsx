@@ -1,4 +1,8 @@
+/* eslint-disable react-refresh/only-export-components */
+/* global process */
 import BlogsListView from "@/src/views/resources/BlogsListView";
+import { BLOGS_DATA } from "@/src/data/resourcesData";
+import { fetchPublishedBlogsForBuild } from "@/src/utils/buildBlogs";
 
 export const metadata = {
   title: "Garage Management Blog & Growth Guides | GarageSaarthi",
@@ -73,14 +77,48 @@ const jsonLd = {
   ],
 };
 
-export default function BlogsPage() {
+async function getInitialBlogs() {
+  const data = await fetchPublishedBlogsForBuild("resources/blogs/page.jsx");
+  if (Array.isArray(data) && data.length > 0) {
+    const apiBlogs = data.map((b) => ({
+      id: b._id,
+      slug: b.slug,
+      title: b.title,
+      shortTitle: b.shortTitle || b.title,
+      category: b.category,
+      readTime: b.readTime || "5 min read",
+      publishedDate: b.publishedAt
+        ? new Date(b.publishedAt).toLocaleDateString("en-IN", {
+            day: "numeric",
+            month: "short",
+            year: "numeric",
+          })
+        : "Recent",
+      excerpt: b.excerpt,
+      coverImage: b.coverImage || null,
+      author: b.author || {
+        name: "GarageSaarthi Editorial Team",
+        role: "Automotive Operations Specialist",
+        avatar: "GS",
+      },
+    }));
+    const apiSlugs = new Set(apiBlogs.map((b) => b.slug));
+    const remainingSeed = BLOGS_DATA.filter((b) => !apiSlugs.has(b.slug));
+    return [...apiBlogs, ...remainingSeed];
+  }
+  return BLOGS_DATA;
+}
+
+export default async function BlogsPage() {
+  const initialBlogs = await getInitialBlogs();
+
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <BlogsListView />
+      <BlogsListView initialBlogs={initialBlogs} />
     </>
   );
 }

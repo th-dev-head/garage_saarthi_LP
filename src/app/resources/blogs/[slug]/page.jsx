@@ -1,7 +1,10 @@
+/* eslint-disable react-refresh/only-export-components */
+/* global process */
 import { notFound } from "next/navigation";
 import BlogDetailView from "@/src/views/resources/BlogDetailView";
 import { BLOGS_DATA } from "@/src/data/resourcesData";
 import { API_URL } from "@/src/config/env";
+import { fetchPublishedBlogsForBuild } from "@/src/utils/buildBlogs";
 
 /**
  * Fetch blog by slug from seed data or backend API
@@ -64,22 +67,13 @@ async function getBlogBySlug(slug) {
  */
 export async function generateStaticParams() {
   const seedSlugs = BLOGS_DATA.map((b) => ({ slug: b.slug }));
-  try {
-    const res = await fetch(`${API_URL}/blogs?limit=all`, {
-      headers: { "x-lp-build": "1" },
-    });
-    if (res.ok) {
-      const json = await res.json();
-      if (json.success && Array.isArray(json.data)) {
-        const apiSlugs = json.data.map((b) => ({ slug: b.slug }));
-        const allSlugs = Array.from(
-          new Set([...seedSlugs.map((s) => s.slug), ...apiSlugs.map((s) => s.slug)])
-        );
-        return allSlugs.map((slug) => ({ slug }));
-      }
-    }
-  } catch {
-    // API might not be running during build
+  const data = await fetchPublishedBlogsForBuild("resources/blogs/[slug]/page.jsx");
+  if (Array.isArray(data) && data.length > 0) {
+    const apiSlugs = data.map((b) => ({ slug: b.slug }));
+    const allSlugs = Array.from(
+      new Set([...seedSlugs.map((s) => s.slug), ...apiSlugs.map((s) => s.slug)])
+    );
+    return allSlugs.map((slug) => ({ slug }));
   }
   return seedSlugs;
 }
