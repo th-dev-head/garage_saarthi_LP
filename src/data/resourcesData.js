@@ -25,9 +25,9 @@ export const BLOGS_DATA = [
     },
     excerpt:
       "Master the math behind auto repair shop profitability. Learn how to calculate parts markup, technician effective labour rate, overhead absorption, and target 25%+ net margins.",
-    seoTitle: "How to Calculate Garage Profit Margin & Parts Markup (Guide)",
+    seoTitle: "Garage Profit Margin Formula & Calculator | GarageSaarthi",
     seoDescription:
-      "Step-by-step formula to calculate auto repair shop profit margin, spare parts markup, labour rate & net profit—plus a free calculator. Read the full guide.",
+      "Calculate garage profit margin, spare parts markup & labour rate with step-by-step formulas and a free online calculator. Boost net workshop profit.",
     keywords: [
       "garage profit margin",
       "auto repair shop markup",

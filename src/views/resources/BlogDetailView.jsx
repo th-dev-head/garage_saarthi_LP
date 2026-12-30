@@ -202,6 +202,23 @@ export default function BlogDetailView({ blog, relatedBlogs = [] }) {
                 </button>
               </div>
             </div>
+            {blog.relatedTool && (
+              <div className="rounded-xl border border-orange-200 bg-orange-50/70 px-4 py-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <div className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-800">
+                  <FaCalculator className="w-4 h-4 text-[#B02E0C] shrink-0" />
+                  <span>
+                    <strong className="font-semibold">Free Tool:</strong>{" "}
+                    {blog.relatedTool.title}
+                  </span>
+                </div>
+                <Link
+                  href={blog.relatedTool.href}
+                  className="text-xs font-bold text-[#B02E0C] hover:underline inline-flex items-center gap-1 shrink-0"
+                >
+                  Open Calculator <FaArrowRight className="w-3 h-3" />
+                </Link>
+              </div>
+            )}
             {blog.contentSections && blog.contentSections.length > 0 ? (
               blog.contentSections.map((section) => (
                 <div key={section.id} id={section.id} className="scroll-mt-28 space-y-4">

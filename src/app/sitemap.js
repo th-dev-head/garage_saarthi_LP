@@ -1,11 +1,13 @@
+import { fetchPublishedBlogsForBuild } from "@/src/utils/buildBlogs";
+
 export const dynamic = "force-static";
 
 /** @type {import('next').MetadataRoute.Sitemap} */
-export default function sitemap() {
+export default async function sitemap() {
   const baseUrl = "https://www.garagesaarthi.com";
   const lastModified = new Date();
 
-  return [
+  const staticEntries = [
     // Primary Pages
     {
       url: `${baseUrl}/`,
@@ -792,4 +794,24 @@ export default function sitemap() {
       priority: 0.3,
     },
   ];
+
+  const seenUrls = new Set(staticEntries.map((entry) => entry.url));
+  const apiBlogs = await fetchPublishedBlogsForBuild("sitemap.js");
+
+  if (Array.isArray(apiBlogs)) {
+    for (const b of apiBlogs) {
+      if (!b?.slug) continue;
+      const url = `${baseUrl}/resources/blogs/${b.slug}/`;
+      if (seenUrls.has(url)) continue;
+      seenUrls.add(url);
+      staticEntries.push({
+        url,
+        lastModified: b.publishedAt ? new Date(b.publishedAt) : lastModified,
+        changeFrequency: "monthly",
+        priority: 0.8,
+      });
+    }
+  }
+
+  return staticEntries;
 }

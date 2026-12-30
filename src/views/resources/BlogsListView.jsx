@@ -39,26 +39,25 @@ const CATEGORY_FILTERS = [
   { id: "Inventory & Spares", label: "Inventory" },
 ];
 
-function getCategoryIcon(category) {
+function renderCategoryIcon(category, className) {
   switch (category) {
     case "Operations & Workflow":
-      return FaWrench;
+      return <FaWrench className={className} />;
     case "Profitability & Finance":
-      return FaChartBar;
+      return <FaChartBar className={className} />;
     case "Compliance & Tax":
-      return FaFileInvoice;
+      return <FaFileInvoice className={className} />;
     case "Marketing & Growth":
-      return FaMapMarkerAlt;
+      return <FaMapMarkerAlt className={className} />;
     case "Inventory & Spares":
-      return FaBoxOpen;
+      return <FaBoxOpen className={className} />;
     default:
-      return FaClipboardList;
+      return <FaClipboardList className={className} />;
   }
 }
 
 function BlogCardMedia({ blog, className = "", iconClassName = "w-10 h-10", index = 0 }) {
   const [imgError, setImgError] = useState(false);
-  const Icon = getCategoryIcon(blog.category);
   const hasImage = Boolean(blog.coverImage) && !imgError;
 
   if (hasImage) {
@@ -87,9 +86,10 @@ function BlogCardMedia({ blog, className = "", iconClassName = "w-10 h-10", inde
     >
       <div className="absolute -top-10 -right-10 w-36 h-36 bg-white/10 rounded-full blur-2xl pointer-events-none" />
       <div className="absolute -bottom-10 -left-10 w-32 h-32 bg-black/15 rounded-full blur-2xl pointer-events-none" />
-      <Icon
-        className={`${iconClassName} text-white/95 drop-shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300`}
-      />
+      {renderCategoryIcon(
+        blog.category,
+        `${iconClassName} text-white/95 drop-shadow-sm relative z-10 group-hover:scale-110 transition-transform duration-300`
+      )}
     </div>
   );
 }
@@ -136,10 +136,12 @@ function getPaginationItems(currentPage, totalPages) {
   return items;
 }
 
-export default function BlogsListView() {
+export default function BlogsListView({ initialBlogs = BLOGS_DATA }) {
   const [selectedTag, setSelectedTag] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
-  const [blogsList, setBlogsList] = useState(BLOGS_DATA);
+  const [blogsList, setBlogsList] = useState(
+    Array.isArray(initialBlogs) && initialBlogs.length > 0 ? initialBlogs : BLOGS_DATA
+  );
   const [currentPage, setCurrentPage] = useState(1);
 
   useEffect(() => {
@@ -549,6 +551,30 @@ export default function BlogsListView() {
                 Next <FaChevronRight className="w-2.5 h-2.5" />
               </button>
             </div>
+          )}
+
+          {/* Complete Article Index (ensures all paginated blogs remain crawlable in static HTML) */}
+          {blogsList.length > ITEMS_PER_PAGE && (
+            <nav
+              aria-label="All Workshop Guides"
+              className="mt-14 pt-8 border-t border-slate-200"
+            >
+              <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500 mb-4">
+                All Workshop Guides ({blogsList.length})
+              </h2>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2.5">
+                {blogsList.map((b) => (
+                  <li key={b.slug}>
+                    <Link
+                      href={`/resources/blogs/${b.slug}/`}
+                      className="text-xs sm:text-sm text-slate-700 hover:text-[#B02E0C] hover:underline line-clamp-1 transition-colors"
+                    >
+                      {b.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           )}
         </div>
       </section>
