@@ -9,8 +9,9 @@ import { API_URL } from "@/src/config/env";
 export async function fetchPublishedBlogsForBuild(contextLabel) {
   const isLocalApi =
     API_URL.includes("localhost") || API_URL.includes("127.0.0.1");
+  const isNoIndexEnv = process.env.NEXT_PUBLIC_NO_INDEX === "true";
   const requireBlogApi =
-    !isLocalApi || process.env.STRICT_BLOG_BUILD === "true";
+    process.env.STRICT_BLOG_BUILD === "true" || (!isLocalApi && !isNoIndexEnv);
 
   try {
     const res = await fetch(`${API_URL}/blogs?limit=all`, {
